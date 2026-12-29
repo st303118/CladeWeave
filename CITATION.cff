@@ -4,6 +4,7 @@ type: software
 title: "CladeWeave"
 version: "1.0.0-beta.1"
 license: MIT
+doi: "10.5281/zenodo.25770842"
 authors:
   - family-names: "Tiwari"
     given-names: "Sunil"

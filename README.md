@@ -4,7 +4,7 @@
 
 CladeWeave compares transcripts with protein and nucleotide references, keeps track of competing matches and tests for differential expression (DE) within lineages. It can assemble paired reads with Trinity or use a transcriptome you already have. Recovery candidates remain visible in the output tables and stay out of DE tests.
 
-[Sunil Tiwari](https://github.com/st303118) · **v1.0.0-beta.1** · [MIT License](LICENSE) · [Citation](CITATION.cff) · [Changes](CHANGELOG.md) · [Validation](VALIDATION.md)
+[Sunil Tiwari](https://github.com/st303118) · **v1.0.0-beta.1** · [MIT License](LICENSE) · [Citation](CITATION.cff) · [DOI 10.5281/zenodo.25770842](https://doi.org/10.5281/zenodo.25770842) · [Changes](CHANGELOG.md) · [Validation](VALIDATION.md)
 
 [Install](#install-on-linux-or-macos) · [Try the demo](#first-run) · [Prepare your files](#prepare-your-project) · [Run your data](#choose-a-starting-point) · [Read the results](#read-the-results)
 
