@@ -4,7 +4,7 @@ Use this workflow for paired short reads from independent biological samples. It
 
 ## Test the paired-read workflow
 
-Start in the repository root on a Linux compute node with the [dependencies below](#prepare-the-inputs). Use a working path without spaces. This example generates its own six libraries, two reference panels and a small artificial taxonomy. It runs the same two modes as the [preassembled example](README.md#test-both-modes-from-an-assembly), this time starting with paired reads.
+Start in the repository root on a Linux compute node. [Install and activate the pinned environment](README.md#install-on-linux) or provide the [dependencies below](#prepare-the-inputs). Use a working path without spaces. This example generates its own six libraries, two reference panels and a small artificial taxonomy. It runs the same two modes as the [preassembled example](README.md#test-both-modes-from-an-assembly), this time starting with paired reads.
 
 ```sh
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
@@ -14,11 +14,12 @@ python3 -B strand_check.py --sheet artificial/samples.tsv --reference artificial
 python3 -B raw_workflow.py run --sheet artificial/samples.tsv --strand RF \
   --orientation mix_strand/orientation.json --panels artificial --taxonomy artificial \
   --target green_plants --rank class --taxid 9000011 --mode both \
-  --threads 16 --workers 2 --memory 20 --out normalized_run
+  --threads 16 --workers 2 --memory 20 \
+  --dispatcher "$CLADEWEAVE_ENV/bin/ParaFly.openmp" --out normalized_run
 python3 -B community/raw/score_fixture.py artificial normalized_run normalized_score
 ```
 
-The test on SOL used 16 CPUs, 52 GiB of allocated memory and an additional `--dispatcher` argument pointing to the site's verified OpenMP ParaFly executable. Without that argument Trinity uses its own local scheduler. The 20 GiB setting in the command is Trinity's memory suggestion. The fixture's RF strand and artificial taxon IDs apply only to these test libraries.
+The installer builds and tests ParaFly with OpenMP so Trinity can assemble multiple components in parallel. For a manual installation, supply your own tested ParaFly path or omit `--dispatcher` to use Trinity's built-in scheduler. The example requests 16 threads and suggests 20 GiB to Trinity. Allow additional memory for other programs. Use the RF strand and artificial taxon IDs only with the example data.
 
 Compare `normalized_score/controls.tsv` and `normalized_score/controls.json` with the [control results](community/raw/README.md#controlled-mixture). Check the number of distinct templates and any missing templates. Inspect the two report directories under `normalized_run/analysis/`. Trinity can return contigs in a different order.
 
@@ -65,12 +66,13 @@ export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 python3 -B raw_workflow.py run --sheet samples.tsv --strand RF \
   --orientation strand/orientation.json --panels panels --taxonomy taxonomy \
   --mode both --target green_plants --rank class --taxid 3398 \
-  --threads 16 --workers 2 --memory 40 --out run01
+  --threads 16 --workers 2 --memory 40 \
+  --dispatcher "$CLADEWEAVE_ENV/bin/ParaFly.openmp" --out run01
 ```
 
 Use `--mode exploratory` without `--target` or `--taxid` for an unknown community. Use `--mode focal` for the selected lineage alone. Both modes share the same pooled assembly, search evidence, full-reference quantifications and rank assignments. When no independent coding reference exists, omit `--orientation` and supply the documented library type. The receipt will record that it was declared.
 
-`--threads` sets the CPU budget. `--workers` limits simultaneous libraries or model fits. `--memory` is Trinity's memory suggestion in GiB. Allocate additional memory for other programs and the search indexes. Resource needs depend on library size and diversity. A site with a separately tested ParaFly binary can supply its path with `--dispatcher`. This still runs on the allocated node.
+`--threads` sets the CPU budget. `--workers` limits simultaneous libraries or model fits. `--memory` is Trinity's memory suggestion in GiB. Allocate additional memory for other programs and the search indexes. Resource needs depend on library size and diversity. All workers run on the allocated node.
 
 ## Checkpoints
 
@@ -78,7 +80,8 @@ The same workflow can be split across jobs. Start classification and quantificat
 
 ```sh
 python3 -B raw_workflow.py assemble --sheet samples.tsv --strand RF \
-  --orientation strand/orientation.json --threads 16 --workers 2 --memory 40 --out assembly
+  --orientation strand/orientation.json --threads 16 --workers 2 --memory 40 \
+  --dispatcher "$CLADEWEAVE_ENV/bin/ParaFly.openmp" --out assembly
 python3 -B raw_workflow.py quantify --assembly assembly --out quant --threads 16 --workers 2
 python3 -B classify.py --fasta assembly/trinity_out.Trinity.fasta --panels panels \
   --taxonomy taxonomy --mode both --target green_plants --threads 16 --out classification

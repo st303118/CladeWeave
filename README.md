@@ -16,7 +16,21 @@ Download **Code → Download ZIP** from GitHub, extract the archive and open a t
 | [Classify an artificial assembly and fit both expression models](#test-both-modes-from-an-assembly) | Python, DIAMOND, minimap2, Salmon and R with DESeq2, edgeR and statmod |
 | [Start from paired reads](RAW_READS.md#test-the-paired-read-workflow) | The same tools plus fastp and a complete Trinity installation on a compute node |
 
-The examples generate or include all test inputs. They use no outside reference downloads.
+The examples include or generate all test inputs. For your own study, supply your reads or assembly and [build reference panels](community/fine/REPRODUCE.md#build-references-for-new-data).
+
+## Install on Linux
+
+On **Linux x86_64** with glibc 2.28 or later, start in a fresh Bash shell in the CladeWeave folder. You’ll need internet access and about 10 GB of free disk space during setup. The installer uses curl, GNU tar, bzip2 and GNU coreutils. Choose a new directory outside the checkout, with no spaces in its path. On a cluster, run the installer on a compute node and choose a location you can use in later jobs.
+
+```bash
+bash install.sh "$HOME/cladeweave-env"
+source "$HOME/cladeweave-env/activate.sh"
+python3 -B environment/verify.py
+```
+
+Run the first command once. In each new terminal or batch job, run the `source` line before using CladeWeave. The installer downloads micromamba, Python, R, the Bioconductor packages, Trinity and the other programs listed above. It needs no administrator access or existing Conda installation. [Package locks and installation notes](environment/README.md) cover version checks and troubleshooting.
+
+Run [both modes from an assembly](#test-both-modes-from-an-assembly) or [start with paired reads](RAW_READS.md#test-the-paired-read-workflow). Both tests use six artificial libraries. On other platforms, you can run the [small example](#try-a-small-example) with Python alone.
 
 ## Choose a starting point
 
@@ -26,8 +40,6 @@ The examples generate or include all test inputs. They use no outside reference 
 | An assembled transcriptome in FASTA format | [Classify transcripts with two reference panels](CLASSIFY.md) |
 | A transcriptome and per-library abundance estimates | [Test expression within a lineage](LINEAGE_DE.md) |
 | Existing taxonomic assignments | [Try the example below](#try-a-small-example) |
-
-For new analyses, see [reference setup](community/fine/REPRODUCE.md#build-references-for-new-data) and the [software requirements](RAW_READS.md#prepare-the-inputs). Reference databases and raw libraries are external inputs.
 
 CladeWeave retains every transcript in the catalog. Only primary assignments supported at the requested rank enter expression tests. Coding candidates, recovery candidates and unresolved sequences remain separate. Changes in species composition can affect relative expression within a lineage, especially at broader ranks.
 
@@ -59,7 +71,7 @@ The test suite skips search tests when their tools are unavailable. With DIAMOND
 
 ## Test both modes from an assembly
 
-Use a shell where the external programs are on PATH and R can load its packages. The [paired-read guide](RAW_READS.md#prepare-the-inputs) lists the versions tested on Linux. For this example, skip Trinity and fastp.
+Run these commands after [activating the environment](#install-on-linux). If you manage your own tools, use the [versions listed in the guide](RAW_READS.md#prepare-the-inputs). This example skips Trinity and fastp.
 
 ```sh
 python3 -B check_environment.py
