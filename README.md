@@ -14,13 +14,16 @@ Download **Code → Download ZIP** from GitHub, extract the archive and open a t
 |---|---|
 | [Read a small table of saved calls](#try-a-small-example) | Python 3.9 or later, standard library only |
 | [Classify an artificial assembly and fit both expression models](#test-both-modes-from-an-assembly) | Python, DIAMOND, minimap2, Salmon and R with DESeq2, edgeR and statmod |
-| [Start from paired reads](RAW_READS.md#test-the-paired-read-workflow) | The same tools plus fastp and a complete Trinity installation on a compute node |
+| [Start from paired reads](RAW_READS.md#test-the-paired-read-workflow) | The same tools plus fastp and a complete Trinity installation |
 
 The examples include or generate all test inputs. For your own study, supply your reads or assembly and [build reference panels](community/fine/REPRODUCE.md#build-references-for-new-data).
 
-## Install on Linux
+## Install on Linux or macOS
 
-On **Linux x86_64** with glibc 2.28 or later, start in a fresh Bash shell in the CladeWeave folder. You’ll need internet access and about 10 GB of free disk space during setup. The installer uses curl, GNU tar, bzip2 and GNU coreutils. Choose a new directory outside the checkout, with no spaces in its path. On a cluster, run the installer on a compute node and choose a location you can use in later jobs.
+Open a fresh terminal in the CladeWeave folder. Choose a new directory outside the checkout, with no spaces in its path. Allow 12 GB of free disk space for setup and additional space for your data. The installer needs internet access.
+
+- **macOS**. On Apple silicon, use a native terminal. If `xcode-select -p` fails, run `xcode-select --install` and finish installing Apple's Command Line Tools first. Intel Mac builds are experimental. They have separate package locks and have not been tested on Intel hardware.
+- **Linux x86_64**. Use glibc 2.28 or later, curl, GNU tar, bzip2 and GNU coreutils. On a cluster, install on a compute node and choose a location available to subsequent jobs.
 
 ```bash
 bash install.sh "$HOME/cladeweave-env"
@@ -28,9 +31,9 @@ source "$HOME/cladeweave-env/activate.sh"
 python3 -B environment/verify.py
 ```
 
-Run the first command once. In each new terminal or batch job, run the `source` line before using CladeWeave. The installer downloads micromamba, Python, R, the Bioconductor packages, Trinity and the other programs listed above. It needs no administrator access or existing Conda installation. [Package locks and installation notes](environment/README.md) cover version checks and troubleshooting.
+Run the first command once. A successful installation prints the activation command. In each new terminal or batch job, run the `source` line before using CladeWeave. The installer downloads micromamba, Python, R, the Bioconductor packages, Trinity and the other programs listed above. It needs no administrator access or existing Conda installation. [Package locks and installation notes](environment/README.md) cover version checks and troubleshooting.
 
-Run [both modes from an assembly](#test-both-modes-from-an-assembly) or [start with paired reads](RAW_READS.md#test-the-paired-read-workflow). Both tests use six artificial libraries. On other platforms, you can run the [small example](#try-a-small-example) with Python alone.
+Run [both modes from an assembly](#test-both-modes-from-an-assembly) or [start with paired reads](RAW_READS.md#test-the-paired-read-workflow). Both tests use six small artificial libraries. Use a compute node for large assemblies that exceed the memory available on your Mac. On other platforms, you can run the [small example](#try-a-small-example) with Python alone.
 
 ## Choose a starting point
 
@@ -71,7 +74,7 @@ The test suite skips search tests when their tools are unavailable. With DIAMOND
 
 ## Test both modes from an assembly
 
-Run these commands after [activating the environment](#install-on-linux). If you manage your own tools, use the [versions listed in the guide](RAW_READS.md#prepare-the-inputs). This example skips Trinity and fastp.
+Run these commands after [activating the environment](#install-on-linux-or-macos). If you manage your own tools, use the [versions listed in the guide](RAW_READS.md#prepare-the-inputs). This example skips Trinity and fastp.
 
 ```sh
 python3 -B check_environment.py
@@ -124,7 +127,7 @@ The combined classifier records four evidence tiers. Their measured error rates 
 
 ## Check this build
 
-Run `python3 -B check_release.py` to verify the saved benchmark tables offline. To refit the two public studies from their saved matrices, follow [the refit commands](community/raw/REPRODUCE.md#offline-checks). [Reproduction instructions](community/fine/REPRODUCE.md) cover the independent study fits and known-effect trials. See the [development history](CHANGELOG.md).
+Run `python3 -B check_release.py` to verify the saved benchmark tables offline. To refit the public plant and diatom studies from their saved matrices, use the [cross-platform comparison](environment/README.md#compare-public-refits) or the [original Linux numerical check](community/raw/REPRODUCE.md#offline-checks). [Reproduction instructions](community/fine/REPRODUCE.md) cover the independent study fits and known-effect trials. See the [development history](CHANGELOG.md).
 
 ## Public benchmarks
 

@@ -1,6 +1,7 @@
 """Check an activated installation against both explicit lock files."""
 import json
 import os
+import platform
 from pathlib import Path
 import shutil
 import subprocess
@@ -57,26 +58,49 @@ Path(me + ".done").touch(exist_ok=False)
     print("ParaFly: two simultaneous workers, zero commands on restart")
 
 
+def layout(system, machine):
+    if system == "Linux" and machine == "x86_64":
+        return "linux-64", "stack", "stack", "salmon"
+    if system == "Darwin" and machine in ("arm64", "x86_64"):
+        target = "osx-arm64" if machine == "arm64" else "osx-64"
+        return target, "assembly", "models", "assembly"
+    raise SystemExit(f"Unsupported environment: {system} {machine}")
+
+
 def verify(root):
-    for name in ("salmon", "stack"):
-        check_metadata(root / name, HERE / f"{name}-linux-64.lock.txt")
+    target, assembly, models, salmon = layout(platform.system(), platform.machine())
+    for name in sorted({assembly, models, salmon}):
+        check_metadata(root / name, HERE / f"{name}-{target}.lock.txt")
     commands = ["python3", "diamond", "minimap2", "salmon", "fastp", "Trinity",
                 "Rscript", "java", "perl", "jellyfish", "samtools", "bowtie2", "ParaFly"]
+    locations = dict.fromkeys(("diamond", "minimap2", "fastp", "Rscript"), models)
+    locations["salmon"] = salmon
     for name in commands:
-        expected = root / ("salmon" if name == "salmon" else "stack")
+        expected = root / locations.get(name, assembly)
         path = shutil.which(name)
         if not path or expected not in Path(path).resolve().parents:
             raise SystemExit(f"Expected {name} from {expected}, found {path}")
-    if Path(sys.prefix).resolve() != root / "stack":
+    if Path(sys.prefix).resolve() != root / assembly:
         raise SystemExit("Activate the CladeWeave environment before checking it.")
     if subprocess.check_output(["salmon", "--version"], text=True).strip() != "salmon 1.10.3":
         raise SystemExit("Trinity requires the pinned Salmon executable.")
+    if target.startswith("osx-"):
+        # Trinity's normalization step loads the threaded Perl and DB_File
+        # bindings together. Finding the Perl executable alone misses ABI errors.
+        with tempfile.TemporaryDirectory() as work:
+            subprocess.run(["perl", "-Mthreads", "-MDB_File", "-e", """
+                tie my %db, 'DB_File', 'test.db', O_RDWR|O_CREAT, 0600, $DB_HASH or die $!;
+                $db{key} = 'value';
+                die 'DB_File read failed' unless $db{key} eq 'value';
+                untie %db;
+            """], cwd=work, check=True, timeout=20)
+        print("Trinity: threaded Perl and DB_File read/write passed")
     check_dispatcher(root / "bin" / "ParaFly.openmp")
     subprocess.run(["Rscript", "--vanilla", "-e", """
         pkgs <- c("DESeq2", "edgeR", "statmod")
         paths <- normalizePath(find.package(pkgs))
-        stopifnot(all(startsWith(paths, paste0(Sys.getenv("CLADEWEAVE_ENV"), "/stack/"))))
-    """], check=True)
+        stopifnot(all(startsWith(paths, paste0(commandArgs(TRUE)[1], "/"))))
+    """, str(root / models)], check=True)
 
 
 if __name__ == "__main__":

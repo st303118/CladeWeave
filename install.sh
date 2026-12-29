@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
-# Install CladeWeave's Linux dependencies in a new, user-owned directory.
+# Install CladeWeave's dependencies in a new, user-owned directory.
 set -euo pipefail
 
 die() { printf '%s\n' "$*" >&2; exit 1; }
 [[ $# == 1 && -n $1 ]] || die 'Usage: bash install.sh /path/to/new-directory'
+if [[ $(uname -s) == Darwin ]]; then
+    exec /bin/bash "$(dirname "$0")/environment/install-macos.sh" "$1"
+fi
 [[ $(uname -s) == Linux && $(uname -m) == x86_64 ]] ||
-    die 'The packaged environment requires Linux x86_64. See README.md for other options.'
+    die 'Use Linux x86_64 or macOS on Apple silicon or Intel.'
 export PATH=/usr/bin:/bin
 for tool in curl tar bzip2 sha256sum realpath getconf; do
     command -v "$tool" >/dev/null || die "Missing prerequisite: $tool"

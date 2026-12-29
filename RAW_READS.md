@@ -4,7 +4,7 @@ Use this workflow for paired short reads from independent biological samples. It
 
 ## Test the paired-read workflow
 
-Start in the repository root on a Linux compute node. [Install and activate the pinned environment](README.md#install-on-linux) or provide the [dependencies below](#prepare-the-inputs). Use a working path without spaces. This example generates its own six libraries, two reference panels and a small artificial taxonomy. It runs the same two modes as the [preassembled example](README.md#test-both-modes-from-an-assembly), this time starting with paired reads.
+Start in the repository root on macOS or Linux. [Install and activate the pinned environment](README.md#install-on-linux-or-macos) or provide the [dependencies below](#prepare-the-inputs). Use a working path without spaces. This example generates its own six libraries, two reference panels and a small artificial taxonomy. It runs the same two modes as the [preassembled example](README.md#test-both-modes-from-an-assembly), this time starting with paired reads.
 
 ```sh
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
@@ -14,14 +14,14 @@ python3 -B strand_check.py --sheet artificial/samples.tsv --reference artificial
 python3 -B raw_workflow.py run --sheet artificial/samples.tsv --strand RF \
   --orientation mix_strand/orientation.json --panels artificial --taxonomy artificial \
   --target green_plants --rank class --taxid 9000011 --mode both \
-  --threads 16 --workers 2 --memory 20 \
+  --threads 2 --workers 1 --memory 2 \
   --dispatcher "$CLADEWEAVE_ENV/bin/ParaFly.openmp" --out normalized_run
 python3 -B community/raw/score_fixture.py artificial normalized_run normalized_score
 ```
 
-The installer builds and tests ParaFly with OpenMP so Trinity can assemble multiple components in parallel. For a manual installation, supply your own tested ParaFly path or omit `--dispatcher` to use Trinity's built-in scheduler. The example requests 16 threads and suggests 20 GiB to Trinity. Allow additional memory for other programs. Use the RF strand and artificial taxon IDs only with the example data.
+The installer builds and tests ParaFly with OpenMP so Trinity can assemble multiple components in parallel. For a manual installation, supply your own tested ParaFly path or omit `--dispatcher` to use Trinity's built-in scheduler. This small test uses two threads and processes one library at a time. The 2 GiB setting is a suggestion to Trinity, not a limit on total memory use. Use the RF strand and artificial taxon IDs only with the example data.
 
-Compare `normalized_score/controls.tsv` and `normalized_score/controls.json` with the [control results](community/raw/README.md#controlled-mixture). Check the number of distinct templates and any missing templates. Inspect the two report directories under `normalized_run/analysis/`. Trinity can return contigs in a different order.
+Compare `normalized_score/controls.tsv` and `normalized_score/controls.json` with the [control results](community/raw/README.md#controlled-mixture). Check the number of distinct templates and any missing templates. Inspect the two report directories under `normalized_run/analysis/`. Trinity can return contigs in a different order. The Apple silicon test recovered all 76 templates and all planted changes. In both modes, edgeR also called one unchanged template. DESeq2 had no extra calls. The archived table describes a separate Linux run.
 
 ## Prepare the inputs
 

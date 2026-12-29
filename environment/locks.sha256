@@ -1,2 +1,6 @@
+a4da645dfaa5b8b94ed847fb34fa48fa827419a52f3279f889d3f47a5c27d8cf  assembly-osx-64.lock.txt
+fe534eaffdb97f53a49ef549eb606ae914bf04fe1ceccedaff6dbc382f0fc2ec  assembly-osx-arm64.lock.txt
+add1e118a4079b2e0aa4c0a2a7048bd584f841296e97a05907b5d7de3262f742  models-osx-64.lock.txt
+7ec2c3e88e6df16d1e1fd3a70102176fdc4cc683c8482a62e60fd4cd62915eaa  models-osx-arm64.lock.txt
 0cfeaae301284966dc40cb6a2c08bf7d9d39419cdc6ac88345b03c23d17a8701  salmon-linux-64.lock.txt
 fc18d6ff4a0a4674e241389b5ec9c679d3f3e29f74db4c6ccf24913b0db44cc0  stack-linux-64.lock.txt

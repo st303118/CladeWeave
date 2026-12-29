@@ -2,7 +2,7 @@
 
 ## 0.12.0-dev
 
-Added a [Linux installer](README.md#install-on-linux) and package locks for both modes, including the paired-read workflow.
+Added a [Linux and macOS installer](README.md#install-on-linux-or-macos) and package locks for both modes, including the paired-read workflow. The Mac installer checks threaded Perl database access and builds a parallel Trinity dispatcher with Apple’s compiler.
 
 Added [paired-read processing](RAW_READS.md) from FASTQ to expression reports, a strand check against independent coding sequences, checkpoints for cluster jobs and [paired-read validation](community/raw/README.md). Only primary assignments at the selected rank enter expression tests.
 
