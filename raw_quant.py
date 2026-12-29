@@ -1,4 +1,4 @@
-"""Quantify each cleaned paired library against the complete Trinity FASTA."""
+"""Quantify each cleaned paired library against the complete transcript FASTA."""
 import concurrent.futures as cf
 import math
 import os
@@ -13,19 +13,27 @@ FINAL = 'trinity_out.Trinity.fasta'
 QUANT_FILES = ('quant.sf', 'aux_info/meta_info.json', 'lib_format_counts.json')
 
 
+def reference_name(a):
+    return 'input.fasta' if a.get('kind') == 'provided' else FINAL
+
+
 def checked(folder):
     """Check an assembly before reuse. A failed or incomplete run is never resumed."""
     a = ra.validate_assembly(folder)
     files = a['outputs']
     needed = {'samples.tsv', 'qc.tsv', FINAL, 'trinity_out/Trinity.tmp.fasta',
               FINAL + '.gene_trans_map', 'start.json', 'trim.json', 'trinity.log'}
+    fasta = reference_name(a)
+    if fasta != FINAL:
+        require(a['inputs'].get('provided') == a['final'], 'Missing provided reference identity')
+        needed = {'samples.tsv','qc.tsv',fasta,'start.json','trim.json'}
     names = [s['sample'] for s in de.table(folder/'samples.tsv')]
     require(names and len(set(names)) == len(names) and all(ra.ID.fullmatch(n) for n in names)
             and names == [x['sample'] for x in a['summary']], 'Assembly library mismatch')
     for s in names:
         needed.update('qc/'+s+'/'+k for k in ['R1.fq.gz','R2.fq.gz','qc.json','ids.tsv.gz','fastp.json','fastp.html'])
-    require(needed == set(files) and files[FINAL] == a['final']['sha256']
-            and a['final'] == ra.reference(folder/FINAL), 'Missing or different reference')
+    require(needed == set(files) and files[fasta] == a['final']['sha256']
+            and a['final'] == ra.reference(folder/fasta), 'Missing or different reference')
     require(ra.load(folder/'trim.json')['summary'] == a['summary'] and
             ra.load(folder/'start.json')['inputs'] == a['inputs'], 'Assembly metadata mismatch')
     return a
@@ -72,7 +80,7 @@ def quantify(assembly, out, threads, workers=1):
     require(1 <= workers <= threads <= int(os.getenv('SLURM_CPUS_PER_TASK', threads)), 'Invalid thread budget')
     source = digest(assembly/'assembly.json')
     a = checked(assembly)
-    fasta = assembly/FINAL
+    fasta = assembly/reference_name(a)
     orient = ra.TYPES[a['inputs']['orientation']['strand']]
     ref = {k:len(s) for k,s in sequences(fasta)}
     tools = ra.versions(['salmon'])

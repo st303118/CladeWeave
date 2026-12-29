@@ -1,8 +1,10 @@
 """Assign taxonomic ranks and test relative expression within a lineage."""
 import argparse
 import csv
+import hashlib
 import json
 import math
+import struct
 import subprocess
 import sys
 from pathlib import Path
@@ -11,6 +13,7 @@ from itertools import zip_longest
 from collections import Counter, defaultdict
 import confidence
 import nucleotide
+import sample_design
 import transfer
 from envrna import write_tsv, read_text, sequences
 from search import require, digest, staging
@@ -22,9 +25,9 @@ LIMITS={'genus':(.96,95), 'family':(.88,82), 'order':(.84,72), 'class':(.80,60),
 MODEL=Path(__file__).with_name('lineage_fit.R')
 RANKS=tuple(LIMITS)
 
-def table(path):
+def table(path, *, quoting=csv.QUOTE_MINIMAL):
     with read_text(path) as f:
-        reader=csv.DictReader(f,delimiter='\t')
+        reader=csv.DictReader(f,delimiter='\t',quoting=quoting)
         require(reader.fieldnames and len(set(reader.fieldnames))==len(reader.fieldnames),'Invalid header')
         for r in reader:
             require(None not in r and None not in r.values(),'Ragged input')
@@ -177,17 +180,22 @@ def adjust(rows):
         out[i]=upper
     return out
 
-def results(folder,mode,rank,out,baseline):
+def results(folder,mode,rank,out,baseline,contrasts=None):
     require(mode in ('focal','exploratory'),'Unknown mode')
     groups={r['group']:r for r in table(folder/'groups.tsv')}
     by=defaultdict(list)
     seen=set()
-    for r in table(folder/'tests.tsv'):
+    for r in table(folder/'tests.tsv',quoting=csv.QUOTE_NONE):
         g=r['group']
         key=r['id'],r['contrast'],r['method']
         require(g in groups and groups[g]['fitted']=='1' and key not in seen,'Inconsistent fit')
         seen.add(key)
         by[(r['method'],r['contrast'])].append(r)
+    sample_design.check_conditions([baseline,*{c for _,c in by}])
+    if contrasts is not None:
+        expected={(m,c) for m in ('QL','Wald') for c in contrasts} if any(
+            g['fitted']=='1' for g in groups.values()) else set()
+        require(by.keys()==expected,'Model contrasts or methods differ from the sample design')
     totals=[]
     def emit():
         for (method,contrast),block in sorted(by.items()):
@@ -204,32 +212,86 @@ def results(folder,mode,rank,out,baseline):
     write_tsv(out/'de.tsv','id rank taxid baseline contrast method log2FoldChange p within_group_bh report_bh significant'.split(),emit())
     write_tsv(out/'summary.tsv','method baseline contrast eligible tested significant'.split(),totals)
 
+def validate_matrices(names,features,counts,lengths):
+    """Compare paired numeric profiles before rounding, independent of column order."""
+    profiles={name:hashlib.sha256() for name in names}
+    require(len(profiles)==len(names)>0 and features,'Missing features or duplicate sample columns')
+    for path,is_length in [(counts,False),(lengths,True)]:
+        remaining=set(features)
+        with read_text(path) as handle:
+            rows=csv.reader(handle,delimiter='\t',quoting=csv.QUOTE_NONE)
+            header=next(rows,[])
+            require(len(header)==len(names)+1 and header[0]=='id' and set(header[1:])==profiles.keys(),
+                    f'Sample columns must match the sample sheet exactly in {path}')
+            columns=[(name,profiles[name]) for name in header[1:]]
+            for row in rows:
+                require(len(row)==len(header) and row[0] in remaining,
+                        f'Invalid row or duplicate transcript at {path} line {rows.line_num}')
+                remaining.remove(row[0])
+                for (name,profile),value in zip(columns,row[1:]):
+                    try:
+                        x=float(value)
+                    except ValueError:
+                        x=math.nan
+                    if not math.isfinite(x) or not (x>0 if is_length else 0<=x<=2147483647):
+                        raise ValueError(f'Invalid estimate for {name}, transcript {row[0]} in {path}')
+                    # Equal numeric values must compare equal even for -0, 0.0 and 0e0.
+                    profile.update(struct.pack('!d',x or 0.0))
+        require(not remaining,f'Missing transcripts in {path}')
+    seen={}
+    for name,profile in profiles.items():
+        key=profile.digest()
+        require(key not in seen,f'Identical count and effective-length profiles for {seen.get(key)} and {name}. '
+                'Review sample independence before fitting.')
+        seen[key]=name
+
+
 def fit(assignments,rank,mode,samples,counts,lengths,out,taxid=None,workers=1):
     require(workers>0,'Provide at least one worker')
-    paths={'samples':samples,'counts':counts,'lengths':lengths,'assignments':assignments/'assignments.tsv',
-           'rank_receipt':assignments/'run.json','model':MODEL,'driver':Path(__file__)}
+    sheet_hash=digest(samples)
+    rows=sample_design.read_samples(samples)
+    baseline,*contrasts=sample_design.design(rows)
+    paths={'counts':counts,'lengths':lengths,'assignments':assignments/'assignments.tsv',
+           'rank_receipt':assignments/'run.json','model':MODEL,'driver':Path(__file__),
+           'sample_design':sample_design.SOURCE}
     inputs={k:digest(v) for k,v in paths.items()}
+    paths['samples']=samples
+    inputs['samples']=sheet_hash
     with staging(out) as tmp:
+        canonical=tmp/'samples.tsv'
+        write_tsv(canonical,sample_design.FIELDS,([r['sample'],r['condition']] for r in rows))
+        design_hash=digest(canonical)
         write_tsv(tmp/'labels.tsv',['id','channel','group'],labels(assignments,rank,mode,taxid))
-        subprocess.run(['Rscript','--vanilla',MODEL,tmp/'labels.tsv',samples,counts,lengths,tmp/'fit',str(workers)],check=True)
-        baseline=next(table(samples))['condition']
-        results(tmp/'fit',mode,rank,tmp,baseline)
-        require(inputs=={k:digest(v) for k,v in paths.items()},'Analysis input changed')
-        save(tmp/'run.json',dict(version=VERSION,mode=mode,rank=rank,taxid=taxid,baseline=baseline,inputs=inputs,
+        validate_matrices([r['sample'] for r in rows],{r['id'] for r in table(tmp/'labels.tsv')},counts,lengths)
+        subprocess.run(['Rscript','--vanilla',MODEL,tmp/'labels.tsv',canonical,counts,lengths,tmp/'fit',str(workers)],check=True)
+        results(tmp/'fit',mode,rank,tmp,baseline,contrasts)
+        require(design_hash==digest(canonical) and inputs=={k:digest(v) for k,v in paths.items()},'Analysis input changed')
+        save(tmp/'run.json',dict(version=VERSION,mode=mode,rank=rank,taxid=taxid,baseline=baseline,contrasts=contrasts,inputs=inputs,
               adjustment='across fitted groups by method and contrast' if mode=='exploratory' else 'within target by method and contrast',
               scope='relative transcript abundance within the assigned lineage, sensitive to species turnover',
               outputs={str(p.relative_to(tmp)):digest(p) for p in tmp.rglob('*') if p.is_file()}))
 
 def matrices(samples,quant,out):
     """Collect one existing Salmon quant.sf per library, maintaining identical ID and length sets."""
-    names=[r['sample'] for r in table(samples)]
-    require(names and len(set(names))==len(names) and all(n and Path(n).name==n and n not in ('.','..') for n in names),'Sample IDs')
-    ref={}
+    sheet_hash=digest(samples)
+    names=[r['sample'] for r in sample_design.read_samples(samples)]
+    paths={name:quant/name/'quant.sf' for name in names}
+    identities={}
+    contents={}
     files={}
+    for name,source in paths.items():
+        require(source.is_file(),f'Missing quant.sf for sample {name}')
+        stat=source.stat()
+        key=stat.st_dev,stat.st_ino
+        require(key not in identities,f'Reused quant.sf for samples {identities.get(key)} and {name}')
+        identities[key]=name
+        h=digest(source)
+        require(h not in contents,f'Duplicate quant.sf contents for samples {contents.get(h)} and {name}')
+        contents[h]=name
+        files[name]=h
+    ref={}
     columns=[]
-    for name in names:
-        source=quant/name/'quant.sf'
-        files[name]=digest(source)
+    for name,source in paths.items():
         col={}
         for r in table(source):
             k=r['Name']
@@ -238,12 +300,15 @@ def matrices(samples,quant,out):
             require(all(math.isfinite(x) for x in vals) and vals[0]>=0 and vals[1]>0,'Invalid estimate')
             col[k]=(int(r['Length']),r['NumReads'],r['EffectiveLength'])
         if not columns:ref={k:v[0] for k,v in col.items()}
-        require(ref and files[name]==digest(source) and {k:v[0] for k,v in col.items()}==ref,'Quantification sets differ')
+        require(ref and {k:v[0] for k,v in col.items()}==ref,f'Quantification sets differ at sample {name}')
         columns.append(col)
     with staging(out) as tmp:
         for i,field in enumerate(['NumReads','EffectiveLength'],1):
             write_tsv(tmp/(field+'.tsv'),['id']+names,([k]+[c[k][i] for c in columns] for k in ref))
-        save(tmp/'run.json',dict(version=VERSION,samples=digest(samples),quant=files,outputs={p.name:digest(p) for p in tmp.iterdir()}))
+        validate_matrices(names,ref,tmp/'NumReads.tsv',tmp/'EffectiveLength.tsv')
+        require(sheet_hash==digest(samples) and all(files[n]==digest(p) for n,p in paths.items()),'Quantification input changed')
+        save(tmp/'run.json',dict(version=VERSION,samples=sheet_hash,quant=files,sample_design=digest(sample_design.SOURCE),
+              outputs={p.name:digest(p) for p in tmp.iterdir()}))
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)

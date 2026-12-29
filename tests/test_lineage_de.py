@@ -84,11 +84,11 @@ class Tests(unittest.TestCase):
             d=Path(t)
             s=d/'samples.tsv'
             s.write_text('sample\tcondition\ns1\tbase\ns2\ty\n')
-            for k in ['s1','s2']:
+            for k,n in [('s1','3.5'),('s2','4.5')]:
                 (d/k).mkdir()
-                (d/k/'quant.sf').write_text('Name\tLength\tEffectiveLength\tTPM\tNumReads\nq\t200\t101\t1\t3.5\n')
+                (d/k/'quant.sf').write_text(f'Name\tLength\tEffectiveLength\tTPM\tNumReads\nq\t200\t101\t1\t{n}\n')
             L.matrices(s,d,d/'out')
-            self.assertEqual(list(L.table(d/'out/NumReads.tsv')),[{'id':'q','s1':'3.5','s2':'3.5'}])
+            self.assertEqual(list(L.table(d/'out/NumReads.tsv')),[{'id':'q','s1':'3.5','s2':'4.5'}])
             for wrong in ('101\t1\t-1','nan\t1\t5'):
                 (d/'s1/quant.sf').write_text('Name\tLength\tEffectiveLength\tTPM\tNumReads\nq\t200\t'+wrong+'\n')
                 with self.assertRaises(ValueError):L.matrices(s,d,d/'reject')

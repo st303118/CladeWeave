@@ -2,149 +2,231 @@
 
 **RNA-seq analysis for non-model eukaryotes in mixed samples**
 
-CladeWeave compares assembled transcripts with protein and nucleotide references, records competing matches and tests for differential expression within taxonomic lineages. Use **focal mode** to study a group chosen in advance or **exploratory mode** when the sample composition is unknown. Running both modes uses the same sequence evidence.
+CladeWeave compares transcripts with protein and nucleotide references, keeps track of competing matches and tests for differential expression (DE) within lineages. It can assemble paired reads with Trinity or use a transcriptome you already have. Recovery candidates remain visible in the output tables and stay out of DE tests.
 
-**Software author** [Sunil Tiwari](https://github.com/st303118) · **Development version** 0.12.0-dev · [Citation](CITATION.cff) · [Changes](CHANGELOG.md)
+[Sunil Tiwari](https://github.com/st303118) · **v1.0.0-beta** · [Citation](CITATION.cff) · [Changes](CHANGELOG.md) · [Validation](VALIDATION.md)
 
-## First run
+[Install](#install-on-linux-or-macos) · [Try the demo](#first-run) · [Prepare your files](#prepare-your-project) · [Run your data](#choose-a-starting-point) · [Read the results](#read-the-results)
 
-Download **Code → Download ZIP** from GitHub, extract the archive and open a terminal in `CladeWeave-main`. With Git, clone the repository and work in `CladeWeave`. Run the commands below from the folder containing `envrna.py`. Use a different output directory for each run.
+```mermaid
+flowchart TD
+    A[Paired FASTQ] --> B[fastp QC and trimming]
+    B -->|No assembly yet| C[Trinity pooled assembly]
+    C --> D[Shared transcript FASTA]
+    F[Existing transcript FASTA] --> D
+    D --> G[Protein and nucleotide searches]
+    R[Two reference panels and taxonomy] --> G
+    G --> H[Classify every transcript]
+    H --> I[Primary calls supported at the chosen rank]
+    H --> J[Coding, recovery and unresolved records]
+    B --> K[Salmon per library]
+    D --> K
+    K --> M[Counts and effective lengths]
+    L[Existing Salmon quant.sf files] --> M
+    I --> N[Within-lineage DE if sample design permits]
+    M --> N
+    H --> O[HTML report and tables]
+    J --> O
+    N --> O
+```
 
-| What you want to check | What you need |
-|---|---|
-| [Read a small table of saved calls](#try-a-small-example) | Python 3.9 or later, standard library only |
-| [Classify an artificial assembly and fit both expression models](#test-both-modes-from-an-assembly) | Python, DIAMOND, minimap2, Salmon and R with DESeq2, edgeR and statmod |
-| [Start from paired reads](RAW_READS.md#test-the-paired-read-workflow) | The same tools plus fastp and a complete Trinity installation |
-
-The examples include or generate all test inputs. For your own study, supply your reads or assembly and [build reference panels](community/fine/REPRODUCE.md#build-references-for-new-data).
+A FASTA alone is enough for classification. For expression tests, supply independent samples and either their paired reads or their Salmon estimates. You edit your sample sheet and command options. The standard workflows require no changes to Python, R or shell scripts.
 
 ## Install on Linux or macOS
 
-Open a fresh terminal in the CladeWeave folder. Choose a new directory outside the checkout, with no spaces in its path. Allow 12 GB of free disk space for setup and additional space for your data. The installer needs internet access.
-
-- **macOS**. On Apple silicon, use a native terminal. If `xcode-select -p` fails, run `xcode-select --install` and finish installing Apple's Command Line Tools first. Intel Mac builds are experimental. They have separate package locks and have not been tested on Intel hardware.
-- **Linux x86_64**. Use glibc 2.28 or later, curl, GNU tar, bzip2 and GNU coreutils. On a cluster, install on a compute node and choose a location available to subsequent jobs.
+1. Download the release archive and extract it. Open a terminal in the extracted directory containing `install.sh` and `cladeweave`. If you use Git and have repository access, you can instead run `git clone --branch v1.0.0-beta https://github.com/st303118/CladeWeave.git`, then `cd CladeWeave`.
+2. Allow 12 GB for installation, plus space for reads, reference databases and results. Choose a new installation directory outside the checkout. Use paths without spaces. On a cluster, work on a compute node with an internet connection and a location accessible to later jobs.
+3. On Apple silicon use a native terminal. If `xcode-select -p` fails, install the Command Line Tools with `xcode-select --install` first. Intel Mac support is experimental. On Linux use x86_64 with glibc 2.28 or newer, curl, GNU tar, bzip2 and GNU coreutils.
 
 ```bash
 bash install.sh "$HOME/cladeweave-env"
 source "$HOME/cladeweave-env/activate.sh"
-python3 -B environment/verify.py
+./cladeweave --version
+./cladeweave check
 ```
 
-Run the first command once. A successful installation prints the activation command. In each new terminal or batch job, run the `source` line before using CladeWeave. The installer downloads micromamba, Python, R, the Bioconductor packages, Trinity and the other programs listed above. It needs no administrator access or existing Conda installation. [Package locks and installation notes](environment/README.md) cover version checks and troubleshooting.
+Install once. In each new shell or batch script, return to the CladeWeave directory and repeat the `source` line. If a ZIP extraction lost the executable flag, run `chmod +x cladeweave`. [Installation details and troubleshooting](environment/README.md)
 
-Run [both modes from an assembly](#test-both-modes-from-an-assembly) or [start with paired reads](RAW_READS.md#test-the-paired-read-workflow). Both tests use six small artificial libraries. Use a compute node for large assemblies that exceed the memory available on your Mac. On other platforms, you can run the [small example](#try-a-small-example) with Python alone.
+## First run
+
+```bash
+./cladeweave demo --out ../cw-demo
+```
+
+The demo generates six artificial paired libraries, assembles them, classifies the transcripts and tests two lineages. It includes its own reference files. Open `../cw-demo/results/report.html` in a browser. Compare the results with `../cw-demo/score/controls.tsv`, which links assembled transcripts to their known sources. The mixture has six planted changes per class. Some unchanged transcripts can also pass the statistical cutoff.
+
+For a worked example with public FASTQ files, follow the [Arabidopsis and diatom instructions](VALIDATION.md#repeat-the-public-example).
+
+## Prepare your project
+
+Run the commands below from the CladeWeave directory. Keep your inputs outside it. Create only the files for your starting point. Each run needs a **new** output directory.
+
+```bash
+mkdir -p ../study/reads
+cp examples/reads.csv ../study/reads.csv
+cp examples/conditions.csv ../study/conditions.csv
+```
+
+```text
+parent/
+├── CladeWeave/                 run commands here
+└── study/
+    ├── reads.csv               for paired FASTQ files
+    ├── reads/
+    │   ├── C1_R1.fastq.gz
+    │   ├── C1_R2.fastq.gz
+    │   └── ...                 both mates for each remaining sample
+    ├── transcripts.fa          if already assembled
+    ├── conditions.csv          only for existing Salmon estimates
+    ├── salmon/
+    │   ├── C1/quant.sf
+    │   └── ...                 one directory per sample
+    ├── refs/                   created by the reference builder
+    └── results/                created by your first analysis
+```
+
+### 1. Prepare the appropriate sheet
+
+For paired reads, edit [reads.csv](examples/reads.csv). Replace the example labels, experimental units and filenames with your own. Keep the header and column order.
+
+```csv
+sample,condition,unit,R1,R2
+C1,control,flask1,reads/C1_R1.fastq.gz,reads/C1_R2.fastq.gz
+C2,control,flask2,reads/C2_R1.fastq.gz,reads/C2_R2.fastq.gz
+C3,control,flask3,reads/C3_R1.fastq.gz,reads/C3_R2.fastq.gz
+T1,treated,flask4,reads/T1_R1.fastq.gz,reads/T1_R2.fastq.gz
+T2,treated,flask5,reads/T2_R1.fastq.gz,reads/T2_R2.fastq.gz
+T3,treated,flask6,reads/T3_R1.fastq.gz,reads/T3_R2.fastq.gz
+```
+
+Paths in the sheet are relative to the sheet's directory. Absolute paths also work. Supply synchronized, inward-facing, four-line Phred+33 FASTQs, plain or gzip compressed. Combine technical lanes by mate in the same order before preparing the sheet. Each `unit` represents a separate biological sample.
+
+For saved Salmon estimates, edit [conditions.csv](examples/conditions.csv) instead. Its only columns are `sample,condition`. Each sample must match the name of a directory under `salmon/`. All estimates must come from the exact transcript FASTA you provide. The importer checks identifiers and lengths. Equal lengths cannot establish identical sequence content.
+
+Both sheet formats accept comma-separated `.csv` or tab-separated `.tsv` files. Use unquoted fields. Start labels with a letter or digit and use only letters, digits, dots, underscores and hyphens. Keep sample names unique even if case is ignored.
+
+**The first condition is the baseline.** Here the model estimates treated relative to control. With a third condition, the model compares it with control as well. Each condition needs at least three independent samples. Use an appropriate external design for paired observations, repeated measures, batch effects or interactions. For classification alone, skip the sheet.
+
+### 2. Prepare references
+
+```bash
+./cladeweave refs build --out ../study/refs
+./cladeweave refs verify --refs ../study/refs
+```
+
+This downloads coding sequences from seven versioned NCBI assemblies. It creates two nested sets of nucleotide and protein FASTAs, a taxonomy and a record of the build. Reuse this folder across runs. The compact set is for testing and has limited taxonomic coverage. For a field study, select relevant relatives and competing organisms, then follow the [custom and offline reference guide](REFERENCES.md). Missing competitors can inflate support for a lineage.
+
+### 3. Choose a mode and a rank
+
+| Question | Options to use |
+|---|---|
+| Which lineages have support in this sample? | `--mode exploratory` (default). Omit target and taxid. |
+| How does expression change in one prespecified group? | `--mode focal --target green_plants --rank class --taxid 3398` |
+| Can I see the target and all eligible groups together? | Use `--mode both` with the same target, rank and taxid. The searches run once. |
+
+Replace `green_plants` with an exact label from [lineages.tsv](lineages.tsv). Set `--taxid` to a taxon **at your chosen rank** within that broad group, using the same taxonomy as the panels. For example, the diatom test uses `--target stramenopiles --rank class --taxid 33849`. Choose genus, family, order, class (default) or phylum. A broad match can lack enough support for a finer assignment.
+
+### 4. Check the strand for paired reads
+
+Choose `RF` if read 1 is antisense to the RNA, `FR` if read 1 is sense, or `U` for an unstranded protocol. Check the library preparation record before using the RF examples below. If you have independently oriented coding sequences, you can also run the following check.
+
+```bash
+./cladeweave strand --samples ../study/reads.csv \
+  --reference ../study/sense_cds.fa --out ../study/strand
+```
+
+Review the calls for every sample. Add `--orientation ../study/strand/orientation.json` to a read-based run to enforce agreement with the declared strand. Investigate conflicts or insufficient evidence before proceeding. [Strand details](RAW_READS.md#check-the-strand)
 
 ## Choose a starting point
 
-| What you have | Where to start |
-|---|---|
-| Paired FASTQ files from independent samples | [Check and trim reads, assemble with Trinity and quantify with Salmon](RAW_READS.md) |
-| An assembled transcriptome in FASTA format | [Classify transcripts with two reference panels](CLASSIFY.md) |
-| A transcriptome and per-library abundance estimates | [Test expression within a lineage](LINEAGE_DE.md) |
-| Existing taxonomic assignments | [Try the example below](#try-a-small-example) |
+Choose **one** of these commands. Replace paths, strand and lineage settings as appropriate. The examples share an output name so that the paths below work for any route. Choose a different `--out` for a second run.
 
-CladeWeave retains every transcript in the catalog. Only primary assignments supported at the requested rank enter expression tests. Coding candidates, recovery candidates and unresolved sequences remain separate. Changes in species composition can affect relative expression within a lineage, especially at broader ranks.
+### A. Paired reads, no assembly
 
-## Validation
-
-The [paired-read trials](community/raw/README.md) use small subsets of 14 public libraries and a two-lineage mixture with known changes. Each public study had enough counts to test one class. The mixture tests the adjustment across two classes. Download the repository and open the [paired-read report](community/raw/report.html) locally to inspect the library counts.
-
-The [model comparison](community/fine/README.md) covers two RNA-seq cohorts and 640 simulations. The reporting default is robust edgeR quasi-likelihood, with DESeq2 Wald tests for sensitivity. The methods can disagree. The [reference coverage tests](community/coverage/README.md) show how missing close relatives affect rank assignments.
-
-## Try a small example
-
-This example imports existing evidence for six artificial sequences. It exercises the reports without running alignments or expression models.
-
-```sh
-python3 envrna.py --mode catalog --fasta examples/assembly.fa --out demo/catalog
-
-python3 envrna.py --mode exploratory --fasta examples/assembly.fa \
-  --evidence examples/calls.tsv --out demo/exploratory
-
-python3 envrna.py --mode focal --target red_algae --fasta examples/assembly.fa \
-  --evidence examples/calls.tsv --target-hits examples/hits.tsv --out demo/focal
-
-python3 -B -m unittest discover -s tests -v
+```bash
+./cladeweave run --samples ../study/reads.csv --strand RF \
+  --refs ../study/refs --mode both --target green_plants --rank class --taxid 3398 \
+  --threads 8 --workers 2 --memory 24 --out ../study/results
 ```
 
-Open `demo/focal/report.html` and `demo/exploratory/report.html`. Both reports should show one red-algal transcript, one green-algal transcript and four unresolved transcripts. Three sequences have a recorded red-algal match. Only one has agreement across sources. The focal report shows the competing calls in `target_support.tsv`.
+fastp cleans each library. Trinity builds one pooled transcriptome. Salmon quantifies each cleaned library against the full assembly. The same transcript IDs connect expression estimates to taxonomic assignments.
 
-The test suite skips search tests when their tools are unavailable. With DIAMOND and minimap2 on your PATH, run `python3 -B check_release.py --search-tools` to include them and check the saved benchmarks.
+### B. Transcript FASTA only
+
+```bash
+./cladeweave run --fasta ../study/transcripts.fa --refs ../study/refs \
+  --mode exploratory --threads 4 --out ../study/results
+```
+
+Supply an uncompressed nucleotide FASTA with unique identifiers before the first space of each header. This route produces classifications and a report without running expression models. A target-filtered FASTA cannot reveal sequences removed earlier.
+
+### C. Existing transcriptome and paired reads
+
+```bash
+./cladeweave run --fasta ../study/transcripts.fa --samples ../study/reads.csv \
+  --strand RF --refs ../study/refs --mode both --target green_plants \
+  --rank class --taxid 3398 --threads 8 --workers 2 --out ../study/results
+```
+
+This runs read QC, trimming, Salmon, classification and DE. It skips Trinity. A genome FASTA with introns cannot substitute for a transcriptome.
+
+### D. Transcriptome and existing Salmon results
+
+```bash
+./cladeweave run --fasta ../study/transcripts.fa --samples ../study/conditions.csv \
+  --quant ../study/salmon --refs ../study/refs --mode exploratory \
+  --rank class --threads 4 --out ../study/results
+```
+
+This imports counts and effective lengths from each `quant.sf`. Save these files with the FASTA and sample sheet. Fresh Salmon estimates can change some significance calls, even with the same reads. [See the comparison across platforms](VALIDATION.md#reproducing-a-model-fit).
+
+### What to change
+
+| Setting | Where to change it | When it matters |
+|---|---|---|
+| Samples, groups, baseline | Edit the appropriate CSV and put a baseline sample first | Expression analysis |
+| Read quality | `--min-length` (default 40), `--clip-r1` and `--clip-r2` (default 0) | Clip 5′ bases only when the protocol or QC supports it |
+| Compute resources | `--threads` (default 2), `--workers` (default 1) | Workers share the CPU budget. Keep workers ≤ threads ≤ allocated CPUs. |
+| Assembly | `--memory` in GiB (default 8), `--kmer-min` (default 1), `--no-normalize` | Trinity only. Memory is a suggestion. Reserve extra memory for other processes. |
+| Reference coverage | `--refs`, optionally `--taxonomy` for external panels | Point to your validated reference directories |
+| Output | `--out` | Use a fresh, space-free path. Check disk space and file quota before assembly. |
+
+For help, run `./cladeweave run --help` or `./cladeweave refs build --help`. On a cluster, submit the command in your own batch script. CladeWeave uses one node and does not submit jobs itself.
+
+## Read the results
+
+Open `../study/results/report.html` in a browser. The charts work offline. Keep the folder together so the links to source tables still work. A completed `run` writes `run.json` last. If a run stops, check the final error and the log for that step before trying again.
+
+| Path under `results/` | What to inspect |
+|---|---|
+| `classification/summary/transcripts.tsv` | One row per input transcript, including coding, recovery and unresolved candidates |
+| `analysis/ranks/assignments.tsv` | Competing evidence, rank-specific taxids and reasons for abstention |
+| `assembly/qc.tsv` and `quant/quant.tsv` | Read retention and mapping by sample for read-based runs |
+| `assembly/trinity_out.Trinity.fasta` | Final transcriptome if Trinity ran |
+| `analysis/representation.tsv` | Estimated fragments per channel and lineage when quantification is available |
+| `analysis/focal_report/summary.tsv` and `analysis/exploratory_report/summary.tsv` | Eligible, tested and significant counts for each fitted group and method |
+| `analysis/MODE_report/paired.tsv` and `skipped.tsv` | Individual effects and adjusted P values, or groups skipped with reasons. Replace MODE with focal or exploratory. |
+| `analysis/analysis.json` | Mode status, including absence of focal assignments |
+
+Only primary calls supported at the chosen rank enter DE. A transcript needs at least 10 rounded estimated counts in as many libraries as the smallest condition contains. A lineage needs at least 20 eligible transcripts and at least 10 with positive counts in all samples. Skipped groups have no test result.
+
+The primary test uses edgeR quasi-likelihood. DESeq2 Wald results show sensitivity to model choice. Positive log₂ fold changes indicate higher relative expression than the baseline. At adjusted *P* < 0.05, focal mode corrects within the selected taxon and exploratory mode across the fitted taxa, separately for each method and contrast. A call can therefore change between modes. These estimates describe expression within an assigned lineage. A shift in species composition can also affect them.
+
+To make another copy of a report after moving a run, use a new filename.
+
+```bash
+./cladeweave report ../study/results --out ../study/results/review.html
+```
+
+## Additional workflows
+
+- [Run individual steps, use checkpoints or assemble without DE](RAW_READS.md#checkpoints)
+- [Reuse searches or examine species and strain evidence](CLASSIFY.md)
+- [Set up custom panels and taxonomy](REFERENCES.md)
+- [Inspect lineage models and compare ranks](LINEAGE_DE.md)
+- [Use external annotations or run a small Python-only example](EXAMPLES.md)
+- [Review the beta tests and their limitations](VALIDATION.md)
 
 ## Test both modes from an assembly
 
-Run these commands after [activating the environment](#install-on-linux-or-macos). If you manage your own tools, use the [versions listed in the guide](RAW_READS.md#prepare-the-inputs). This example skips Trinity and fastp.
-
-```sh
-python3 -B check_environment.py
-python3 -B examples/check_modes.py --out work/preassembled --threads 4
-```
-
-The example builds an artificial FASTA and six paired libraries. Salmon quantifies all 76 transcripts. Each mode then runs its own protein and nucleotide searches, assigns ranks and fits edgeR and DESeq2. The reference panels omit four transcripts on purpose. They should stay outside the expression tests.
-
-Look in `work/preassembled/` for `check.json`, `commands.log` and the `focal/` and `exploratory/` directories. Each mode writes a classification table in `classification/summary/transcripts.tsv` and expression results in `report/paired.tsv`.
-
-| Example | Transcripts tested per method | Planted changes |
-|---|---:|---:|
-| Focal, one class | 36 | 6 |
-| Exploratory, both classes | 72 | 12 |
-
-The check compares 72 shared rows (36 transcripts × two methods) for effect size, raw P value and within-class adjustment. Exploratory mode adjusts across both classes, so its final adjusted P values may differ. The check reports additional calls on unchanged transcripts as `extra`. A single example cannot establish a false discovery rate.
-
-## Imported evidence
-
-### Input formats
-
-- **FASTA**. Use unique first words in the headers. The reader accepts wrapped sequences, either case and standard IUPAC nucleotide symbols. It rejects gaps, empty records and duplicate IDs. Use the same FASTA for search, quantification and reporting. Pass its original file digest with `--fasta-sha256` to detect changes even when IDs and lengths match.
-- **Evidence**. Use a tab-separated table with one row per FASTA record, in any order. Start with `transcript_id` and `length_nt`. Include one or more `call:SOURCE` fields. Optional `fragments:SAMPLE` columns contain nonnegative estimated fragments assigned to each transcript. Each represented sample must have a positive total. Never substitute TPM or percentages. Use `info:NAME` for annotations, conflicts or other metadata. FASTA and tables may be gzipped with extension `.gz`.
-- **Focal mode**. Give an exact, case-sensitive group name. The optional `--target-hits` table lists transcripts with any supporting match to the target. Use the four columns in `examples/hits.tsv`. List each ID once and combine sources in the last field. This separate list does not change comparative calls.
-
-Lineage calls must already use one common set of nonoverlapping categories. Reconcile synonyms, mixed ranks and taxon IDs upstream. Do not combine a species from one database with a higher rank from another. Missing values must be explicit. Use `no_hit` when nothing matched, `unresolved` when no call could be made and `mixed` or `unknown_or_mixed` for ambiguous evidence. Never provide a preselected target list as a taxonomic database.
-
-### Reading the imported evidence
-
-| Evidence in the call columns | Output |
-|---|---|
-| At least two distinct named lineages | Conflict, unresolved |
-| Mixed evidence without a conflict | Ambiguous, unresolved |
-| One named lineage repeated across sources | Agreement |
-| One named call and no other named or mixed calls | Single source |
-| No named or mixed calls | No hit if all searches report no hit, otherwise no call |
-
-The program does not weight sources or infer independence. These categories describe imported evidence. Neither agreement nor a single match establishes high confidence, species identity or physical association. Organelle and other review flags are retained as metadata. The import step leaves those flags for review.
-
-- `catalog.tsv.gz` retains every ID, length, imported field, lineage, evidence category and role. The original sequences remain in the source FASTA.
-- `lineages.tsv` counts each transcript once. When fragment estimates are available, `samples.tsv` uses each sample's sum of assigned estimates as the denominator. No measure of organism abundance or unmapped reads can be inferred from this table.
-- `target_support.tsv` and `target_evidence.tsv.gz` show how the focal evidence compares with the optional any-match list. The detailed table includes any transcript with a focal call or an entry on that list.
-- `manifest.json` records file checksums, version, mode, summary statistics and warnings. `report.html` works offline.
-
-## Scope
-
-Exploratory profiling can be one step in a eukaryotic metatranscriptomics study when the sampling design captures a community. For RNA extracted from a selected organism, describe the other signals as co-extracted RNA. Library preparation, database representation, assembly choices and shared sequences affect what is detected. A target-only assembly cannot recover excluded lineages.
-
-The combined classifier records four evidence tiers. Their measured error rates depend on the reference panel and the organisms under study. The generic import path above keeps the classifications supplied by the user.
-
-## Check this build
-
-Run `python3 -B check_release.py` to verify the saved benchmark tables offline. To refit the public plant and diatom studies from their saved matrices, use the [cross-platform comparison](environment/README.md#compare-public-refits) or the [original Linux numerical check](community/raw/REPRODUCE.md#offline-checks). [Reproduction instructions](community/fine/REPRODUCE.md) cover the independent study fits and known-effect trials. See the [development history](CHANGELOG.md).
-
-## Public benchmarks
-
-[Results, gene-level truth labels and reproduction instructions](benchmarks/README.md) cover four public eukaryotic genomes, two protein panels and separate full-length and short-fragment tests. The expanded reference improved recovery substantially. Neither panel reliably recovers all red-algal sequences.
-
-## Additional guides and benchmarks
-
-- [Field validation](community/field/report.html)
-- [Controlled mixtures](community/lineage/report.html)
-- [Rank comparison](community/lineage/README.md)
-- [Strain comparison](community/strains/report.html)
-- [Multi-strain validation](community/strains/README.md)
-- [Close relatives and differential expression](community/relatives/README.md)
-- [Earlier species tests](community/origin/README.md)
-- [Single-panel classifier](COMMUNITY.md)
-- [Recover additional candidates](SENSITIVITY.md)
-- [Protein-only annotation](ANNOTATION.md)
-- [Mixed-community tests](community/README.md)
-- [New species test](community/transfer/README.md)
-- [Mixed transcripts and DE readiness](community/mixtures/README.md)
+For a second installation test that skips Trinity and fastp, run `python3 -B examples/check_modes.py --out work/preassembled --threads 4`. It generates its own assembly and six libraries. [Expected results and other examples](EXAMPLES.md#test-both-modes-from-an-assembly)

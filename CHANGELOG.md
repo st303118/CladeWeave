@@ -1,5 +1,13 @@
 # Development history
 
+## 1.0.0-beta
+
+- Added one command for paired reads, preassembled FASTAs and imported Salmon estimates. Added [CSV templates and worked commands](README.md#prepare-your-project).
+- Added a [reference builder](REFERENCES.md) with online and offline inputs and checks for two nested panels.
+- Added offline HTML summaries of classifications, library QC, expression estimates and model comparisons.
+- Tightened sample, duplicate-input and condition checks. Reports now show the tested denominator for each model. [Archived benchmarks](archive/README.md) retain their original source checks.
+- [Validation results](VALIDATION.md) cover the two modes on Linux and macOS.
+
 ## 0.12.0-dev
 
 Added a [Linux and macOS installer](README.md#install-on-linux-or-macos) and package locks for both modes, including the paired-read workflow. The Mac installer checks threaded Perl database access and builds a parallel Trinity dispatcher with Apple’s compiler.

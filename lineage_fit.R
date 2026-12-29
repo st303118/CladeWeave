@@ -31,10 +31,13 @@ check(identical(names(labels), c("id", "channel", "group")) &&
 assigned <- nzchar(labels$group)
 check(all(labels$channel[assigned] == "primary") &&
       all(grepl("^[1-9][0-9]*$", labels$group[assigned])), "Invalid taxon ID or non-primary assignment")
+design_id <- function(x) all(grepl("^[A-Za-z0-9][A-Za-z0-9_.-]*$", x))
 check(identical(names(samples), c("sample", "condition")) &&
-      valid(samples$sample) && !anyDuplicated(samples$sample) && valid(samples$condition),
+      design_id(samples$sample) && !anyDuplicated(tolower(samples$sample)) &&
+      !any(tolower(samples$sample) == "id") && design_id(samples$condition),
       "Invalid sample sheet")
 arms <- unique(samples$condition)
+check(!anyDuplicated(tolower(arms)), "Condition labels must be distinct ignoring case")
 check(length(arms) >= 2L && min(table(samples$condition)) >= 3L,
       "Provide at least two conditions with three independent samples each")
 min_samples <- min(table(samples$condition))
@@ -54,12 +57,21 @@ matrix_for <- function(path, lengths = FALSE) {
         check(all(m > 0), "Effective lengths must be positive")
     } else {
         check(all(m >= 0 & m <= .Machine$integer.max), "Counts outside the supported range")
-        m <- round(m)
     }
     m
 }
 counts <- matrix_for(args[3])
 eff <- matrix_for(args[4], lengths = TRUE)
+# Some benchmark drivers invoke R directly. Compare unrounded profiles only
+# when totals agree. Equal counts or equal lengths alone are insufficient.
+totals <- colSums(counts)
+for (j in which(duplicated(totals))) {
+    for (i in which(totals[seq_len(j - 1L)] == totals[j])) {
+        check(!identical(counts[, i], counts[, j]) || !identical(eff[, i], eff[, j]),
+              paste("Identical count and effective-length profiles for", samples$sample[i], "and", samples$sample[j]))
+    }
+}
+counts <- round(counts)
 
 fit_group <- function(ix) {
     group <- labels$group[ix[1]]

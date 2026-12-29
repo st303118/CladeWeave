@@ -1,0 +1,79 @@
+{
+  "schema": "cladeweave-cds-v1",
+  "sources": [
+    {
+      "panel": "base",
+      "assembly": "GCF_000091205.1",
+      "directory": "GCF_000091205.1_ASM9120v1",
+      "taxid": 280699,
+      "organism": "Cyanidioschyzon merolae strain 10D",
+      "lineage": "Rhodophyta",
+      "bytes": 2510840,
+      "sha256": "62eb1b63a9b3575f54030bb7a7e788a81de17d1dbdcbae0d3a79ede56f35abfc"
+    },
+    {
+      "panel": "base",
+      "assembly": "GCF_000092065.1",
+      "directory": "GCF_000092065.1_ASM9206v1",
+      "taxid": 436017,
+      "organism": "Ostreococcus lucimarinus CCE9901",
+      "lineage": "green_plants",
+      "bytes": 3141102,
+      "sha256": "306b2513f63107499f6d6840a706f88b78a4fe96fe4130f0862dafdf6c8a30d4"
+    },
+    {
+      "panel": "base",
+      "assembly": "GCF_000146045.2",
+      "directory": "GCF_000146045.2_R64",
+      "taxid": 559292,
+      "organism": "Saccharomyces cerevisiae S288C",
+      "lineage": "fungi",
+      "bytes": 3026445,
+      "sha256": "462f7658206ed614caeb045c54f3a3fa8ee7f176a88269155de851bbb8834f6a"
+    },
+    {
+      "panel": "base",
+      "assembly": "GCF_000150955.2",
+      "directory": "GCF_000150955.2_ASM15095v2",
+      "taxid": 556484,
+      "organism": "Phaeodactylum tricornutum CCAP 1055/1",
+      "lineage": "stramenopiles",
+      "bytes": 4938751,
+      "sha256": "89a4d999f9796e3445371e3689019c07c77abbb8ecefeb175caddcde8b00b9ef"
+    },
+    {
+      "panel": "base",
+      "assembly": "GCF_000001735.4",
+      "directory": "GCF_000001735.4_TAIR10.1",
+      "taxid": 3702,
+      "organism": "Arabidopsis thaliana",
+      "lineage": "green_plants",
+      "bytes": 14914632,
+      "sha256": "1c1230071139410faf6b5fce6d5d7ef2f7919ebebd0da45176d3cc8539a5bf45"
+    },
+    {
+      "panel": "broad",
+      "assembly": "GCF_000350225.1",
+      "directory": "GCF_000350225.1_ASM35022v2",
+      "taxid": 2769,
+      "organism": "Chondrus crispus",
+      "lineage": "Rhodophyta",
+      "bytes": 3548390,
+      "sha256": "d309cdcd21c214109334c3d465b4124ee8ee14ceca07683602d0a0a5e9f6abbb"
+    },
+    {
+      "panel": "broad",
+      "assembly": "GCF_000090985.2",
+      "directory": "GCF_000090985.2_ASM9098v2",
+      "taxid": 296587,
+      "organism": "Micromonas commoda",
+      "lineage": "green_plants",
+      "bytes": 4866542,
+      "sha256": "837a98846ac4004f882f185e6315ab245264b8621ad6d1ac33b433ec6382c89a"
+    }
+  ],
+  "taxonomy": {
+    "nodes.dmp": "1bf3c94044cabba16595b8c1db125beb8c7215e52333284cd93a5a82bc44ef10",
+    "merged.dmp": "217f9b96d7cfb37ec92e0ec7c038b58bf782e3f981a447795f68bf9b16cd7d49"
+  }
+}

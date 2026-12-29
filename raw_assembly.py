@@ -1,15 +1,14 @@
 """Validate paired libraries, trim each one, and build a shared de novo reference."""
 import concurrent.futures as cf
-import csv,os,sys,json,shutil,subprocess,shlex,re,hashlib,tempfile
+import os,sys,json,shutil,subprocess,shlex,re,hashlib,tempfile
 from pathlib import Path
-from collections import Counter
 from search import require,digest
 from envrna import sequences,write_tsv
+from sample_design import ID, design, read_samples
 import read_qc,strand_check
 VERSION='0.12.0-dev'
 ROOT=Path(__file__).resolve().parent
 TYPES={'U':'IU','FR':'ISF','RF':'ISR'}
-ID=re.compile(r'[a-zA-Z0-9][a-zA-Z0-9_.-]*')
 
 def save(path,obj):
     """Publish a receipt only after its contents are durable, without overwriting."""
@@ -23,37 +22,27 @@ def save(path,obj):
 
 def load(path):return json.loads(path.read_text())
 def manifest(sheet):
-    with sheet.open(newline='',encoding='utf-8-sig') as f:
-        rd=csv.DictReader(f,delimiter='\t')
-        require(rd.fieldnames==['sample','condition','unit','R1','R2'],'Expected sample, condition, unit, R1 and R2 in order')
-        rows=list(rd)
-    require(rows and all(None not in r and all(r.values()) for r in rows),'Empty or malformed sample sheet')
-    names=set()
+    rows=read_samples(sheet,raw=True)
     reserved={'index','index.log','matrices','quant.tsv','quantification.json','format.tsv','logs'}
-    units=set()
-    files=set()
+    units={}
+    files={}
     for r in rows:
         name=r['sample']
-        require(all(ID.fullmatch(r[k]) for k in ['sample','condition','unit']) and name!='id','Use simple sample, condition and unit labels')
-        require(name.casefold() not in names and r['unit'].casefold() not in units,'Repeated sample or biological unit. Combine technical lanes first.')
+        unit=r['unit'].casefold()
+        require(ID.fullmatch(r['unit']),f'Invalid biological unit for sample {name}')
+        require(unit not in units,f'Repeated biological unit for {units.get(unit)} and {name}. Combine technical lanes first.')
+        units[unit]=name
         label=name.casefold()
         require(label not in reserved and label+'.log' not in reserved, 'Sample name conflicts with an output path')
         reserved.update([label,label+'.log'])
-        names.add(label)
-        units.add(r['unit'].casefold())
         for side in ['R1','R2']:
             p=(sheet.parent/r[side]).resolve(strict=True)
-            require(p.is_file() and p.stat().st_size,'Empty or invalid FASTQ')
+            require(p.is_file() and p.stat().st_size,f'Empty or invalid FASTQ for {name} {side}')
             key=p.stat().st_dev,p.stat().st_ino
-            require(key not in files,'Reused input file')
-            files.add(key)
+            require(key not in files,f'Reused input file for {files.get(key)} and {name} {side}')
+            files[key]=f'{name} {side}'
             r[side]=p
     return rows
-
-def design(rows):
-    sizes=Counter(r['condition'] for r in rows)
-    require(len(sizes)>=2 and min(sizes.values())>=3,'DE requires at least two groups of three independent units')
-    return sizes
 
 def hashes(rows):
     return {r['sample']:{k:digest(r[k]) for k in ['R1','R2']} for r in rows}
@@ -103,10 +92,10 @@ def validate_assembly(folder):
     return result
 
 def sources():
-    return {k:digest(ROOT/k) for k in ['read_qc.py','raw_assembly.py','strand_check.py','envrna.py','search.py']}
+    return {k:digest(ROOT/k) for k in ['read_qc.py','raw_assembly.py','strand_check.py','envrna.py','search.py','sample_design.py']}
 
 def assemble(sheet,out,strand,threads,memory,workers=1,proof=None,min_length=40,clip_r1=0,clip_r2=0,
-             kmer_min=1,normalize=True,dispatcher=None,require_de=True):
+             kmer_min=1,normalize=True,dispatcher=None,require_de=True,provided=None):
     sheet=sheet.resolve(strict=True)
     require(not out.is_symlink(),'Use a fresh output directory')
     out=out.resolve()
@@ -119,14 +108,28 @@ def assemble(sheet,out,strand,threads,memory,workers=1,proof=None,min_length=40,
     if require_de:design(rows)
     params=dict(threads=threads,memory_gib=memory,workers=workers,min_length=min_length,clip_r1=clip_r1,
                 clip_r2=clip_r2,kmer_min=kmer_min,normalize=normalize,paired_only=True)
-    tools=versions(['fastp','Trinity','salmon']+([str(dispatcher)] if dispatcher else []))
+    if provided:
+        require(not dispatcher and kmer_min == 1 and normalize, 'Trinity options require de novo assembly')
+        provided = provided.resolve(strict=True)
+        stats = reference(provided)
+        tools = versions(['fastp','salmon'])
+        for k in ('memory_gib','normalize','kmer_min'):
+            del params[k]
+    else:
+        tools=versions(['fastp','Trinity','salmon']+([str(dispatcher)] if dispatcher else []))
     raw=hashes(rows)
-    require(len({h for mates in raw.values() for h in mates.values()})==2*len(rows),'Repeated file contents, check mates and sample independence')
+    seen={}
+    for name,mates in raw.items():
+        for side,h in mates.items():
+            require(h not in seen,f'Repeated file contents for {seen.get(h)} and {name} {side}. Check sample independence.')
+            seen[h]=f'{name} {side}'
     proof_hash=digest(proof) if proof else None
     orientation=direction(rows,raw,strand,proof)
     require(proof_hash==orientation.get('proof'),'Orientation proof changed')
     require(digest(sheet)==sheet_hash,'Sample sheet changed during preflight')
     inputs=dict(sheet=sheet_hash,raw=raw,orientation=orientation)
+    if provided:
+        inputs['provided'] = stats
     src=sources()
     out.mkdir(parents=True)
     save(out/'start.json',dict(inputs=inputs,parameters=params,tools=tools,sources=src))
@@ -143,6 +146,16 @@ def assemble(sheet,out,strand,threads,memory,workers=1,proof=None,min_length=40,
         outputs.extend('qc/'+r['sample']+'/'+f for f in ['qc.json','fastp.json','fastp.html','ids.tsv.gz','R1.fq.gz','R2.fq.gz'])
     verified={f:digest(out/f) for f in outputs}
     save(out/'trim.json',dict(inputs=inputs,files=verified,summary=metrics))
+    if provided:
+        shutil.copyfile(provided, out/'input.fasta')
+        require(reference(out/'input.fasta') == stats and digest(provided) == stats['sha256']
+                and sheet_hash == digest(sheet) and raw == hashes(rows) and src == sources()
+                and all(digest(out/k) == v for k,v in verified.items()), 'Inputs changed during preparation')
+        verified.update({'input.fasta':stats['sha256'],'trim.json':digest(out/'trim.json')})
+        result = dict(version=VERSION, sources=src, inputs=inputs, parameters=params, tools=tools,
+                      summary=metrics, final=stats, outputs=verified, kind='provided')
+        save(out/'assembly.json', result)
+        return result
     def mates(i):return ','.join(str(out/'qc'/r['sample']/('R%d.fq.gz'%i)) for r in rows)
     args=[executable('Trinity'),'--seqType','fq','--left',mates(1),'--right',mates(2),
           '--CPU',str(threads),'--max_memory',str(memory)+'G','--min_kmer_cov',str(kmer_min),

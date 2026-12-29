@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite CladeWeave using the information below."
 type: software
 title: "CladeWeave"
-version: "0.12.0-dev"
+version: "1.0.0-beta"
 authors:
   - family-names: "Tiwari"
     given-names: "Sunil"

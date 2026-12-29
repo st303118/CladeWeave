@@ -82,7 +82,7 @@ def analyze(assembly, quant, classification, taxonomy, out, mode, rank='class', 
     modes = plan(mode, rank, target, taxid, taxonomy)
     samples = assembly/'samples.tsv'
     a = rq.checked(assembly)
-    ra.design(list(de.table(samples)))
+    ra.design(ra.read_samples(samples))
     q = rq.validate(assembly, quant)
     summary = check_profile(classification,a,mode,target)
     inputs = [assembly/'assembly.json',quant/'quantification.json',classification/'summary/summary.json']
@@ -101,6 +101,15 @@ def analyze(assembly, quant, classification, taxonomy, out, mode, rank='class', 
         require(digest(samples) == a['outputs']['samples.tsv'] and
                 [r['sample'] for r in de.table(samples)] == [r['sample'] for r in q['samples']],
                 'Sample labels or order changed')
+    fit_modes(modes, m, assignments, samples, matrices, out, rank, taxid, workers, receipt, verify_samples)
+    require(hashes == {p.name:digest(p) for p in inputs+paths} and q == rq.validate(assembly,quant)
+            and summary == check_profile(classification,a,mode,target), 'Inputs changed during analysis')
+    receipt['outputs'] = {str(p.relative_to(out)):digest(p) for p in out.rglob('*') if p.is_file()}
+    ra.save(out/'analysis.json',receipt)
+    return receipt
+
+
+def fit_modes(modes, m, assignments, samples, matrices, out, rank, taxid, workers, receipt, verify_samples):
     for method in modes:
         verify_samples()
         focal = method == 'focal'
@@ -116,14 +125,9 @@ def analyze(assembly, quant, classification, taxonomy, out, mode, rank='class', 
         n = sum(int(g['fitted']) for g in groups)
         receipt['analyses'][method] = dict(status='tested' if n else 'no_estimable_groups', fitted=n,
                                             groups=groups, summary=list(de.table(report/'summary.tsv')))
-    if mode == 'both' and (out/'focal').is_dir():
+    if len(modes) == 2 and (out/'focal').is_dir():
         receipt['matching_target_tests'] = compare_tests(out/'focal',out/'exploratory',taxid)
     verify_samples()
-    require(hashes == {p.name:digest(p) for p in inputs+paths} and q == rq.validate(assembly,quant)
-            and summary == check_profile(classification,a,mode,target), 'Inputs changed during analysis')
-    receipt['outputs'] = {str(p.relative_to(out)):digest(p) for p in out.rglob('*') if p.is_file()}
-    ra.save(out/'analysis.json',receipt)
-    return receipt
 
 
 def run(args):
@@ -148,9 +152,9 @@ def run(args):
             require((panels/(arm+ext)).is_file(), 'Missing panel file '+arm+ext)
     ra.versions(['diamond','minimap2','Rscript'])
     assembly, quant, classification = (out/k for k in ('assembly','quant','classification'))
-    ra.assemble(out=assembly,**p)
+    reference = ra.assemble(out=assembly,**p)
     rq.quantify(assembly,quant,p['threads'],p['workers'])
-    cmd = [sys.executable,'-B',ra.ROOT/'classify.py','--fasta',assembly/rq.FINAL,
+    cmd = [sys.executable,'-B',ra.ROOT/'classify.py','--fasta',assembly/rq.reference_name(reference),
            '--mode',settings['mode'],'--out',classification,'--taxonomy',settings['taxonomy'],
            '--panels',panels,'--threads',p['threads']]
     if settings['target']:
@@ -187,6 +191,7 @@ def parser():
             p.add_argument('--rank',choices=list(de.RANKS),default='class')
             p.add_argument('--taxid',type=int)
         if action == 'run':
+            p.add_argument('--provided',type=Path,help='Supply a transcript FASTA to skip Trinity')
             p.add_argument('--panels',type=Path,required=True)
         if action == 'analyze':
             p.add_argument('--quant',type=Path,required=True)
