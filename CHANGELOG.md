@@ -1,5 +1,9 @@
 # Development history
 
+## 1.0.0-beta.1
+
+Released CladeWeave under the [MIT License](LICENSE). The analysis code and validation results are unchanged from 1.0.0-beta.
+
 ## 1.0.0-beta
 
 - Added one command for paired reads, preassembled FASTAs and imported Salmon estimates. Added [CSV templates and worked commands](README.md#prepare-your-project).

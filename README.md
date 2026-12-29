@@ -4,7 +4,7 @@
 
 CladeWeave compares transcripts with protein and nucleotide references, keeps track of competing matches and tests for differential expression (DE) within lineages. It can assemble paired reads with Trinity or use a transcriptome you already have. Recovery candidates remain visible in the output tables and stay out of DE tests.
 
-[Sunil Tiwari](https://github.com/st303118) · **v1.0.0-beta** · [Citation](CITATION.cff) · [Changes](CHANGELOG.md) · [Validation](VALIDATION.md)
+[Sunil Tiwari](https://github.com/st303118) · **v1.0.0-beta.1** · [MIT License](LICENSE) · [Citation](CITATION.cff) · [Changes](CHANGELOG.md) · [Validation](VALIDATION.md)
 
 [Install](#install-on-linux-or-macos) · [Try the demo](#first-run) · [Prepare your files](#prepare-your-project) · [Run your data](#choose-a-starting-point) · [Read the results](#read-the-results)
 
@@ -34,7 +34,7 @@ A FASTA alone is enough for classification. For expression tests, supply indepen
 
 ## Install on Linux or macOS
 
-1. Download the release archive and extract it. Open a terminal in the extracted directory containing `install.sh` and `cladeweave`. If you use Git and have repository access, you can instead run `git clone --branch v1.0.0-beta https://github.com/st303118/CladeWeave.git`, then `cd CladeWeave`.
+1. Download the [release archive](https://github.com/st303118/CladeWeave/archive/refs/tags/v1.0.0-beta.1.zip) and extract it. Open a terminal in the extracted directory containing `install.sh` and `cladeweave`. If you use Git, run `git clone --branch v1.0.0-beta.1 https://github.com/st303118/CladeWeave.git`, then `cd CladeWeave`.
 2. Allow 12 GB for installation, plus space for reads, reference databases and results. Choose a new installation directory outside the checkout. Use paths without spaces. On a cluster, work on a compute node with an internet connection and a location accessible to later jobs.
 3. On Apple silicon use a native terminal. If `xcode-select -p` fails, install the Command Line Tools with `xcode-select --install` first. Intel Mac support is experimental. On Linux use x86_64 with glibc 2.28 or newer, curl, GNU tar, bzip2 and GNU coreutils.
 
@@ -230,3 +230,7 @@ To make another copy of a report after moving a run, use a new filename.
 ## Test both modes from an assembly
 
 For a second installation test that skips Trinity and fastp, run `python3 -B examples/check_modes.py --out work/preassembled --threads 4`. It generates its own assembly and six libraries. [Expected results and other examples](EXAMPLES.md#test-both-modes-from-an-assembly)
+
+## License
+
+CladeWeave is available under the [MIT License](LICENSE). External software, reference databases and third-party datasets retain their own terms.
