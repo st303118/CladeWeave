@@ -3,8 +3,8 @@ from check_stress import families
 from inputs_public import *
 from envrna import write_tsv
 from search import staging
-from statistics import mean,stdev
-from math import sqrt
+from statistics import mean
+from followup import monte_carlo_se
 from collections import defaultdict
 
 def summarize(out,stress,dest):
@@ -35,7 +35,7 @@ def summarize(out,stress,dest):
         vals=[float(v['fdp']) for v in reps.values()]
         total=lambda f:sum(int(v[f]) for v in reps.values())
         proportion=lambda f:total('correct')/total(f) if total(f) else ''
-        totals.append([g,t,m,len(vals),sum(v>0 for v in vals),mean(vals),stdev(vals)/sqrt(len(vals)),total('called'),
+        totals.append([g,t,m,len(vals),sum(v>0 for v in vals),mean(vals),monte_carlo_se(vals),total('called'),
                       total('false'),total('wrong_sign'),proportion('planted'),proportion('retained')])
     with staging(dest) as d:
         write_tsv(d/'model_stress.tsv','set contrast method features calls true_red wrong_species unchanged'.split(),tab)

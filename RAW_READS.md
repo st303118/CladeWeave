@@ -2,11 +2,33 @@
 
 Use this workflow for paired short reads from independent biological samples. It builds one reference across all conditions. If you already have an assembly, start with [classification](CLASSIFY.md) and [the expression workflow](LINEAGE_DE.md).
 
+## Test the paired-read workflow
+
+Start in the repository root on a Linux compute node with the [dependencies below](#prepare-the-inputs). Use a working path without spaces. This example generates its own six libraries, two reference panels and a small artificial taxonomy. It runs the same two modes as the [preassembled example](README.md#test-both-modes-from-an-assembly), this time starting with paired reads.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+python3 -B check_environment.py --raw
+python3 -B community/raw/fixture.py artificial
+python3 -B strand_check.py --sheet artificial/samples.tsv --reference artificial/base.fna --threads 4 --out mix_strand
+python3 -B raw_workflow.py run --sheet artificial/samples.tsv --strand RF \
+  --orientation mix_strand/orientation.json --panels artificial --taxonomy artificial \
+  --target green_plants --rank class --taxid 9000011 --mode both \
+  --threads 16 --workers 2 --memory 20 --out normalized_run
+python3 -B community/raw/score_fixture.py artificial normalized_run normalized_score
+```
+
+The test on SOL used 16 CPUs, 52 GiB of allocated memory and an additional `--dispatcher` argument pointing to the site's verified OpenMP ParaFly executable. Without that argument Trinity uses its own local scheduler. The 20 GiB setting in the command is Trinity's memory suggestion. The fixture's RF strand and artificial taxon IDs apply only to these test libraries.
+
+Compare `normalized_score/controls.tsv` and `normalized_score/controls.json` with the [control results](community/raw/README.md#controlled-mixture). Check the number of distinct templates and any missing templates. Inspect the two report directories under `normalized_run/analysis/`. Trinity can return contigs in a different order.
+
 ## Prepare the inputs
 
 Use a fresh directory on a file system with room for the pooled reads, the Trinity working files and two search indexes. Check the file-count quota as well as space. Use one compute node. The driver does not submit jobs or install dependencies.
 
 The paired-read trials used fastp 1.3.6, Trinity 2.15.2 with its required tools and Salmon 1.10.3, DIAMOND 2.2.9, minimap2 2.30, Python 3.12 and R with DESeq2, edgeR and statmod. See the [expression dependencies](community/fine/REPRODUCE.md). Use the same Salmon executable throughout. Check that the programs are on your PATH. Limit nested numerical libraries to one thread.
+
+Trinity 2.15.2 uses the first `python3` on PATH to polish its assemblies. That interpreter needs NumPy. Activating an empty Python environment over Trinity can hide NumPy and cause repeated component failures. Activate the complete Trinity environment, then run `python3 -B check_environment.py --raw` in the same shell as the workflow. If CladeWeave needs a different interpreter, invoke it by its full path while leaving Trinity's tools on PATH. The check also looks for Java and Perl and tries to load the R packages.
 
 The tab-separated sample sheet has five columns in this order. Each row represents an independent experimental unit. Use plain or gzip-compressed, four-line Phred+33 FASTQs. Paths are relative to the sample sheet unless absolute.
 

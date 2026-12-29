@@ -3,9 +3,20 @@ from replay import run, PY, P
 from inputs_public import *
 from envrna import write_tsv
 from search import staging
-from statistics import mean,stdev
+from fractions import Fraction
+from statistics import mean
 from math import sqrt
 import json,os,argparse
+
+def monte_carlo_se(values):
+    """Replay the archive's Python 3.9 rounding of centered squared deviations."""
+    n = len(values)
+    center = mean(values)
+    deviations = [x - center for x in values]
+    correction = sum(map(Fraction, deviations)) ** 2 / n
+    squared = sum(Fraction(x ** 2) for x in deviations)
+    return sqrt(float((squared - correction) / (n - 1))) / sqrt(n)
+
 
 def calibration_input(results,file):
     rows=[r for r in read(results/'predictions.tsv') if r['sample']=='expression']
@@ -28,7 +39,7 @@ def summary(cal,dest):
                 vals.append(v['false']/max(v['called'],1))
                 require(abs(vals[-1]-float(r['fdp']))<1e-10,'FDP disagreement')
             n=lambda k:sum(int(v[k]) for v in subset)
-            ans.append([group,test,100,sum(a>0 for a in vals),mean(vals),stdev(vals)/sqrt(len(vals)),
+            ans.append([group,test,100,sum(a>0 for a in vals),mean(vals),monte_carlo_se(vals),
                         n('planted'),n('retained'),n('true'),n('false'),n('wrong_sign'),
                         n('true')/n('planted') if n('planted') else '',n('true')/n('retained') if n('retained') else ''])
     write_tsv(dest,'group test trials trials_with_false_calls mean_FDP Monte_Carlo_SE planted retained correct false wrong_sign recall conditional_recall'.split(),ans)

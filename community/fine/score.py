@@ -96,6 +96,14 @@ def diagnostics():
             other=a+'_'+r+('_focal' if a=='source' else '_exploratory')
             yield study,a,r,t,E/study/other/'de.tsv',p,I/study/'counts.tsv'
 
+def sequential_sum(values):
+    """Match the original cohort table's left-to-right additions on Python 3.12+."""
+    total = 0.0
+    for value in values:
+        total += value
+    return total
+
+
 def check_de(out):
     scores=[]
     shares=[]
@@ -118,8 +126,8 @@ def check_de(out):
             if mode=='focal' and key!='source' and rank=='family':
                 for row in design:
                     sample=row['sample']
-                    mass=sum(float(v[sample]) for v in counts.values())
-                    selected=sum(float(counts[i][sample]) for i,j in g.items() if j==t)
+                    mass=sequential_sum(float(v[sample]) for v in counts.values())
+                    selected=sequential_sum(float(counts[i][sample]) for i,j in g.items() if j==t)
                     shares.append(dict(study=study,policy=key,sample=sample,condition=row['condition'],selected=selected,
                                        cohort=mass,cohort_fraction=round(selected/mass,8)))
             folder=E/study/(key+'_'+rank+('_focal' if key=='source' else '_exploratory'))

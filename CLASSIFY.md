@@ -8,10 +8,12 @@ The [new paired panel](community/fine/REPRODUCE.md#build-references-for-new-data
 
 ## Run
 
+For an installation test with artificial data, follow [the two-mode example](README.md#test-both-modes-from-an-assembly). For your own data, the command below produces taxonomic assignments. Continue with [the expression workflow](LINEAGE_DE.md) using abundance estimates from the same FASTA.
+
 Use Python 3.9 or later with DIAMOND and minimap2 on the search path. The [validation](community/origin/README.md) lists the tested versions. Put the NCBI taxonomy files `nodes.dmp` and `merged.dmp` in the same directory. Provide two paired panels containing `base.faa`, `base.fna`, `broad.faa` and `broad.fna`. Each should include competing lineages. The broader panel should extend the first with distinct reference accessions. The two protein and two nucleotide files must differ. Use the [documented reference headers](COMMUNITY.md). Use an empty output path.
 
 ```sh
-python classify.py --fasta transcripts.fa --panels panels --taxonomy taxonomy \
+python3 classify.py --fasta transcripts.fa --panels panels --taxonomy taxonomy \
   --mode both --target Rhodophyta --threads 8 --out classification
 ```
 
@@ -48,14 +50,14 @@ A missing relative can share all nine segments. Treat a retained species as a ca
 Both runs must use the same FASTA, mode, taxonomy and reporting groups. This command skips the optional species comparison.
 
 ```sh
-python origin.py --base base_run --broad expanded_run --fasta transcripts.fa --out profile
-python classify.py --profile profile --out summary
+python3 origin.py --base base_run --broad expanded_run --fasta transcripts.fa --out profile
+python3 classify.py --profile profile --out summary
 ```
 
 A profile alone cannot verify markers. To repeat the species check on an existing run, supply all four original inputs. This reuses the alignments and checks their identities before reporting any species.
 
 ```sh
-python classify.py --profile classification/profile --fasta transcripts.fa \
+python3 classify.py --profile classification/profile --fasta transcripts.fa \
   --saved-anchors classification/anchors --anchor-reference anchors.fa \
   --species species.tsv --out screened_again
 ```

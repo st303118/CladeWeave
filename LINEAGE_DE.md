@@ -29,6 +29,8 @@ The [controlled mixtures](community/lineage/README.md) test genus, family and cl
 
 ## Supply the full expression matrices
 
+The [worked example](examples/check_modes.py) shows how to index a preassembled FASTA, quantify each library and import the estimates. Its Salmon library type `ISR` is specific to the artificial paired reads. Use the library type appropriate for your protocol. If you ran the complete paired-read workflow, it already produced matrices and fitted models.
+
 Quantify each library against the same full transcriptome used for classification. Preserve all modeled transcripts, including those with no assignment. Use unique sample IDs in a two-column, tab-delimited samples.tsv with the header `sample` and `condition`. For example, use six separate rows for control samples C1–C3 and exposed samples E1–E3, with the controls first. Supply one Salmon quant.sf at quant/SAMPLE/quant.sf.
 
 ```sh

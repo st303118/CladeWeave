@@ -140,7 +140,7 @@
   "community/fine/replicate.R": "7f1bcb85e4677f3a18c28205401fdfbd788d85704395c127c2e3b656a2e35996",
   "community/fine/report.html": "5b7c1ec852f7512c51929ccf68fbacbf78430f26d536b4cf2d16c31dc870ed6d",
   "community/fine/report.py": "71d8be772f35f48f4f385be3fd019770b0c2ff98ae2db8f07a0eed01a9274171",
-  "community/fine/score.py": "b3f456f41fb1d378f2b672d2fbbf6ca5b4e690185f9da4389308ab89213f3f21",
+  "community/fine/score.py": "d66e188ad10043e7103eb85a56df852b95353cf1ce3a3f85aac520f75f25639e",
   "community/fine/score_trials.py": "5ebcfe908ad557b60cb7ddad3ce05c91d2c13d08da08c24e4006e18762a7c59d",
   "community/fine/scores/agreement.tsv": "cde86fb9f49bbd1cdbeb85d76837b5d87fa54b5eefbd9c11b73ee643b38a75ae",
   "community/fine/scores/candidates.tsv": "3be55919707ae19badbd856f29edf1b421fca7f679660b9ab48c62fa2339c688",

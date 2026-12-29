@@ -97,7 +97,7 @@ def evaluate(sim,red,fit,classification,out):
             (a,len(v),sum(int(r['simulated']) for r in maps if r['panel']==a),sum(int(r['mapped']) for r in maps if r['panel']==a),
              ratio(sum(int(r['mapped']) for r in maps if r['panel']==a),sum(int(r['simulated']) for r in maps if r['panel']==a)),median(v)) for a,v in alloc.items()))
         receipt=dict(classification=record['checks'],expression=checks,automatic_host_de=all(checks.values()) and record['passed'],
-                     data={k.name:digest(k) for k in d.iterdir()},model_table=digest(fit/'tests.tsv'),classifier=digest(classification/'validation.json'))
+                     data={k.name:digest(k) for k in sorted(d.iterdir())},model_table=digest(fit/'tests.tsv'),classifier=digest(classification/'validation.json'))
         (d/'decision.json').write_text(json.dumps(receipt,indent=2)+'\n')
         print(checks)
 if __name__=='__main__':evaluate(*map(Path,sys.argv[1:]))

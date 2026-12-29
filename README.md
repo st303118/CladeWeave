@@ -6,6 +6,18 @@ CladeWeave compares assembled transcripts with protein and nucleotide references
 
 **Software author** [Sunil Tiwari](https://github.com/st303118) · **Development version** 0.12.0-dev · [Citation](CITATION.cff) · [Changes](CHANGELOG.md)
 
+## First run
+
+Download **Code → Download ZIP** from GitHub, extract the archive and open a terminal in `CladeWeave-main`. With Git, clone the repository and work in `CladeWeave`. Run the commands below from the folder containing `envrna.py`. Use a different output directory for each run.
+
+| What you want to check | What you need |
+|---|---|
+| [Read a small table of saved calls](#try-a-small-example) | Python 3.9 or later, standard library only |
+| [Classify an artificial assembly and fit both expression models](#test-both-modes-from-an-assembly) | Python, DIAMOND, minimap2, Salmon and R with DESeq2, edgeR and statmod |
+| [Start from paired reads](RAW_READS.md#test-the-paired-read-workflow) | The same tools plus fastp and a complete Trinity installation on a compute node |
+
+The examples generate or include all test inputs. They use no outside reference downloads.
+
 ## Choose a starting point
 
 | What you have | Where to start |
@@ -27,7 +39,7 @@ The [model comparison](community/fine/README.md) covers two RNA-seq cohorts and 
 
 ## Try a small example
 
-This example uses six artificial sequences and a table of saved calls. It needs Python 3.9 or later and no external database. Run the commands from the repository root. Each run writes to a new directory.
+This example imports existing evidence for six artificial sequences. It exercises the reports without running alignments or expression models.
 
 ```sh
 python3 envrna.py --mode catalog --fasta examples/assembly.fa --out demo/catalog
@@ -41,9 +53,33 @@ python3 envrna.py --mode focal --target red_algae --fasta examples/assembly.fa \
 python3 -B -m unittest discover -s tests -v
 ```
 
-Open `report.html` in each output directory. The example has six sequences. Three have a recorded red-algal match, one has agreement on red algae, one has a competing call and one has a different lineage call. Changing the target never changes which lineage wins.
+Open `demo/focal/report.html` and `demo/exploratory/report.html`. Both reports should show one red-algal transcript, one green-algal transcript and four unresolved transcripts. Three sequences have a recorded red-algal match. Only one has agreement across sources. The focal report shows the competing calls in `target_support.tsv`.
 
-### Inputs for the example
+The test suite skips search tests when their tools are unavailable. With DIAMOND and minimap2 on your PATH, run `python3 -B check_release.py --search-tools` to include them and check the saved benchmarks.
+
+## Test both modes from an assembly
+
+Use a shell where the external programs are on PATH and R can load its packages. The [paired-read guide](RAW_READS.md#prepare-the-inputs) lists the versions tested on Linux. For this example, skip Trinity and fastp.
+
+```sh
+python3 -B check_environment.py
+python3 -B examples/check_modes.py --out work/preassembled --threads 4
+```
+
+The example builds an artificial FASTA and six paired libraries. Salmon quantifies all 76 transcripts. Each mode then runs its own protein and nucleotide searches, assigns ranks and fits edgeR and DESeq2. The reference panels omit four transcripts on purpose. They should stay outside the expression tests.
+
+Look in `work/preassembled/` for `check.json`, `commands.log` and the `focal/` and `exploratory/` directories. Each mode writes a classification table in `classification/summary/transcripts.tsv` and expression results in `report/paired.tsv`.
+
+| Example | Transcripts tested per method | Planted changes |
+|---|---:|---:|
+| Focal, one class | 36 | 6 |
+| Exploratory, both classes | 72 | 12 |
+
+The check compares 72 shared rows (36 transcripts × two methods) for effect size, raw P value and within-class adjustment. Exploratory mode adjusts across both classes, so its final adjusted P values may differ. The check reports additional calls on unchanged transcripts as `extra`. A single example cannot establish a false discovery rate.
+
+## Imported evidence
+
+### Input formats
 
 - **FASTA**. Use unique first words in the headers. The reader accepts wrapped sequences, either case and standard IUPAC nucleotide symbols. It rejects gaps, empty records and duplicate IDs. Use the same FASTA for search, quantification and reporting. Pass its original file digest with `--fasta-sha256` to detect changes even when IDs and lengths match.
 - **Evidence**. Use a tab-separated table with one row per FASTA record, in any order. Start with `transcript_id` and `length_nt`. Include one or more `call:SOURCE` fields. Optional `fragments:SAMPLE` columns contain nonnegative estimated fragments assigned to each transcript. Each represented sample must have a positive total. Never substitute TPM or percentages. Use `info:NAME` for annotations, conflicts or other metadata. FASTA and tables may be gzipped with extension `.gz`.
@@ -76,7 +112,7 @@ The combined classifier records four evidence tiers. Their measured error rates 
 
 ## Check this build
 
-Run `python3 -B check_release.py` with Python 3.9 or later to verify the saved benchmark tables offline. Add `--search-tools` to run the automated tests with DIAMOND and minimap2 on your path. [Reproduction instructions](community/fine/REPRODUCE.md) cover the independent study fits and known-effect trials. See the [development history](CHANGELOG.md).
+Run `python3 -B check_release.py` to verify the saved benchmark tables offline. To refit the two public studies from their saved matrices, follow [the refit commands](community/raw/REPRODUCE.md#offline-checks). [Reproduction instructions](community/fine/REPRODUCE.md) cover the independent study fits and known-effect trials. See the [development history](CHANGELOG.md).
 
 ## Public benchmarks
 
