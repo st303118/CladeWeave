@@ -1,0 +1,14 @@
+{
+  "target":"Rhodophyta",
+  "mix_n":{"common":2000,"rare":3000,"absent":2000},
+  "focal_n":{"common":1000,"rare":30,"absent":0},
+  "paired":{"mRNA":495,"CDS":495,"junction":495,"UTR":495},
+  "expression":1200,
+  "primary":"Expanded supported or corroborated, plus independent complete ORF calls only on abstentions outside recovery. Score raw panels separately.",
+  "thresholds":{"overall_precision":0.95,"common_target_precision":0.95,"rare_target_precision":0.90,"minimum_rare_calls":20,"absent_target_false_calls":0},
+  "other_checks":"No pooled precision or recall loss vs baseline, mode parity and disjoint recovery. Report errors outside the map. Keep UTR controls separate.",
+  "species":"Cross-strain nucleotide support requires an independent congeneric competitor, unambiguous broad call, aligned length >=200, query coverage >=0.80, identity >=0.97, MAPQ >=30, best opposing alignment score below 90% of best. Abstain at saturation or with no declared anchor panel. Test exact-reference dependence separately.",
+  "species_checks":"For each host require precision >=0.99, recall >=0.50 and zero false positives from absent congeners. No extrapolation outside anchors.",
+  "expression_checks":"Within-host comparisons use separate libraries with host changes plus a rival shift and rival shift alone. Require median abundance rank correlation >=0.95, aggregate observed false discovery proportion <=0.05, recall >=0.80 over all true host changes, correct direction >=0.95, and no systematic spillover under the host null. Report the number of null experiments with calls. These are engineering screens, not FDR guarantees.",
+  "decision":"Automatic species DE requires all classification, species and expression screens to pass. Never include recovery in primary or host tests."
+}

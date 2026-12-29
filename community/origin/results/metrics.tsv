@@ -1,0 +1,181 @@
+axis	value	method	n	mapped_truth	assigned	correct	wrong	abstained	recall_pct	precision_pct
+pool	all	original	7000	6206	2623	2565	58	4377	41.331	97.7888
+pool	all	expanded	7000	6206	3518	3478	40	3482	56.0425	98.863
+pool	all	primary	7000	6206	3544	3502	42	3456	56.4293	98.8149
+pool	all	coding_only	7000	6206	26	24	2	6974	0.3867	92.3077
+pool	all	recovery_only	7000	6206	108	98	10	6892	1.5791	90.7407
+sample	rare	original	3000	2604	941	916	25	2059	35.1767	97.3433
+sample	rare	expanded	3000	2604	1366	1347	19	1634	51.7281	98.6091
+sample	rare	primary	3000	2604	1379	1360	19	1621	52.2273	98.6222
+sample	rare	coding_only	3000	2604	13	13	0	2987	0.4992	100.0
+sample	rare	recovery_only	3000	2604	42	38	4	2958	1.4593	90.4762
+sample	expression	original	1200	1200	649	649	0	551	54.0833	100.0
+sample	expression	expanded	1200	1200	831	831	0	369	69.25	100.0
+sample	expression	primary	1200	1200	877	877	0	323	73.0833	100.0
+sample	expression	coding_only	1200	1200	46	46	0	1154	3.8333	100.0
+sample	expression	recovery_only	1200	1200	59	57	2	1141	4.75	96.6102
+sample	absent	original	2000	1734	654	633	21	1346	36.5052	96.789
+sample	absent	expanded	2000	1734	922	907	15	1078	52.3068	98.3731
+sample	absent	primary	2000	1734	930	913	17	1070	52.6528	98.172
+sample	absent	coding_only	2000	1734	8	6	2	1992	0.346	75.0
+sample	absent	recovery_only	2000	1734	29	27	2	1971	1.5571	93.1034
+sample	junction	original	495	405	9	9	0	486	2.2222	100.0
+sample	junction	expanded	495	405	20	20	0	475	4.9383	100.0
+sample	junction	primary	495	405	20	20	0	475	4.9383	100.0
+sample	junction	coding_only	495	405	0	0	0	495	0.0	
+sample	junction	recovery_only	495	405	12	12	0	483	2.963	100.0
+sample	common	original	2000	1868	1028	1016	12	972	54.3897	98.8327
+sample	common	expanded	2000	1868	1230	1224	6	770	65.5246	99.5122
+sample	common	primary	2000	1868	1235	1229	6	765	65.7923	99.5142
+sample	common	coding_only	2000	1868	5	5	0	1995	0.2677	100.0
+sample	common	recovery_only	2000	1868	37	33	4	1963	1.7666	89.1892
+sample	UTR	original	495	405	6	6	0	489	1.4815	100.0
+sample	UTR	expanded	495	405	18	18	0	477	4.4444	100.0
+sample	UTR	primary	495	405	18	18	0	477	4.4444	100.0
+sample	UTR	coding_only	495	405	0	0	0	495	0.0	
+sample	UTR	recovery_only	495	405	16	16	0	479	3.9506	100.0
+sample	CDS	original	495	405	183	177	6	312	43.7037	96.7213
+sample	CDS	expanded	495	405	247	243	4	248	60.0	98.3806
+sample	CDS	primary	495	405	247	243	4	248	60.0	98.3806
+sample	CDS	coding_only	495	405	0	0	0	495	0.0	
+sample	CDS	recovery_only	495	405	25	20	5	470	4.9383	80.0
+sample	mRNA	original	495	405	102	100	2	393	24.6914	98.0392
+sample	mRNA	expanded	495	405	178	175	3	317	43.2099	98.3146
+sample	mRNA	primary	495	405	215	210	5	280	51.8519	97.6744
+sample	mRNA	coding_only	495	405	37	35	2	458	8.642	94.5946
+sample	mRNA	recovery_only	495	405	8	7	1	487	1.7284	87.5
+region	partial_CDS	original	4260	3819	1922	1878	44	2338	49.1752	97.7107
+region	partial_CDS	expanded	4260	3819	2518	2488	30	1742	65.1479	98.8086
+region	partial_CDS	primary	4260	3819	2518	2488	30	1742	65.1479	98.8086
+region	partial_CDS	coding_only	4260	3819	0	0	0	4260	0.0	
+region	partial_CDS	recovery_only	4260	3819	53	48	5	4207	1.2569	90.566
+region	partial_with_UTR	original	1036	876	264	258	6	772	29.4521	97.7273
+region	partial_with_UTR	expanded	1036	876	377	372	5	659	42.4658	98.6737
+region	partial_with_UTR	primary	1036	876	379	374	5	657	42.6941	98.6807
+region	partial_with_UTR	coding_only	1036	876	2	2	0	1034	0.2283	100.0
+region	partial_with_UTR	recovery_only	1036	876	10	8	2	1026	0.9132	80.0
+region	intact_CDS	original	855	776	325	322	3	530	41.4948	99.0769
+region	intact_CDS	expanded	855	776	434	433	1	421	55.799	99.7696
+region	intact_CDS	primary	855	776	434	433	1	421	55.799	99.7696
+region	intact_CDS	coding_only	855	776	0	0	0	855	0.0	
+region	intact_CDS	recovery_only	855	776	34	32	2	821	4.1237	94.1176
+region	UTR_only	original	293	266	4	4	0	289	1.5038	100.0
+region	UTR_only	expanded	293	266	11	11	0	282	4.1353	100.0
+region	UTR_only	primary	293	266	11	11	0	282	4.1353	100.0
+region	UTR_only	coding_only	293	266	0	0	0	293	0.0	
+region	UTR_only	recovery_only	293	266	1	1	0	292	0.3759	100.0
+region	intact_CDS_with_UTR	original	556	469	108	103	5	448	21.9616	95.3704
+region	intact_CDS_with_UTR	expanded	556	469	178	174	4	378	37.1002	97.7528
+region	intact_CDS_with_UTR	primary	556	469	202	196	6	354	41.791	97.0297
+region	intact_CDS_with_UTR	coding_only	556	469	24	22	2	532	4.6908	91.6667
+region	intact_CDS_with_UTR	recovery_only	556	469	10	9	1	546	1.919	90.0
+group	green_plants	original	1596	1596	737	734	3	859	45.99	99.5929
+group	green_plants	expanded	1596	1596	865	864	1	731	54.1353	99.8844
+group	green_plants	primary	1596	1596	876	875	1	720	54.8246	99.8858
+group	green_plants	coding_only	1596	1596	11	11	0	1585	0.6892	100.0
+group	green_plants	recovery_only	1596	1596	28	26	2	1568	1.6291	92.8571
+group	stramenopiles	original	2385	2385	832	826	6	1553	34.6331	99.2788
+group	stramenopiles	expanded	2385	2385	1217	1213	4	1168	50.8595	99.6713
+group	stramenopiles	primary	2385	2385	1223	1219	4	1162	51.1111	99.6729
+group	stramenopiles	coding_only	2385	2385	6	6	0	2379	0.2516	100.0
+group	stramenopiles	recovery_only	2385	2385	32	30	2	2353	1.2579	93.75
+group	animals	original	1195	1195	269	268	1	926	22.4268	99.6283
+group	animals	expanded	1195	1195	596	596	0	599	49.8745	100.0
+group	animals	primary	1195	1195	603	603	0	592	50.4603	100.0
+group	animals	coding_only	1195	1195	7	7	0	1188	0.5858	100.0
+group	animals	recovery_only	1195	1195	18	18	0	1177	1.5063	100.0
+group	Rhodophyta	original	1030	1030	740	737	3	290	71.5534	99.5946
+group	Rhodophyta	expanded	1030	1030	806	805	1	224	78.1553	99.8759
+group	Rhodophyta	primary	1030	1030	806	805	1	224	78.1553	99.8759
+group	Rhodophyta	coding_only	1030	1030	0	0	0	1030	0.0	
+group	Rhodophyta	recovery_only	1030	1030	24	24	0	1006	2.3301	100.0
+group	outside	original	794	0	45	0	45	749		0.0
+group	outside	expanded	794	0	34	0	34	760		0.0
+group	outside	primary	794	0	36	0	36	758		0.0
+group	outside	coding_only	794	0	2	0	2	792		0.0
+group	outside	recovery_only	794	0	6	0	6	788		0.0
+taxid	1965095	original	399	399	123	120	3	276	30.0752	97.561
+taxid	1965095	expanded	399	399	134	133	1	265	33.3333	99.2537
+taxid	1965095	primary	399	399	134	133	1	265	33.3333	99.2537
+taxid	1965095	coding_only	399	399	0	0	0	399	0.0	
+taxid	1965095	recovery_only	399	399	16	14	2	383	3.5088	87.5
+taxid	267566	original	398	398	179	179	0	219	44.9749	100.0
+taxid	267566	expanded	398	398	270	270	0	128	67.8392	100.0
+taxid	267566	primary	398	398	270	270	0	128	67.8392	100.0
+taxid	267566	coding_only	398	398	0	0	0	398	0.0	
+taxid	267566	recovery_only	398	398	3	3	0	395	0.7538	100.0
+taxid	6087	original	398	398	77	76	1	321	19.0955	98.7013
+taxid	6087	expanded	398	398	248	248	0	150	62.3116	100.0
+taxid	6087	primary	398	398	249	249	0	149	62.5628	100.0
+taxid	6087	coding_only	398	398	1	1	0	397	0.2513	100.0
+taxid	6087	recovery_only	398	398	8	8	0	390	2.0101	100.0
+taxid	2572395	original	515	515	299	296	3	216	57.4757	98.9967
+taxid	2572395	expanded	515	515	365	364	1	150	70.6796	99.726
+taxid	2572395	primary	515	515	365	364	1	150	70.6796	99.726
+taxid	2572395	coding_only	515	515	0	0	0	515	0.0	
+taxid	2572395	recovery_only	515	515	7	7	0	508	1.3592	100.0
+taxid	136180	original	398	398	62	62	0	336	15.5779	100.0
+taxid	136180	expanded	398	398	65	65	0	333	16.3317	100.0
+taxid	136180	primary	398	398	66	66	0	332	16.5829	100.0
+taxid	136180	coding_only	398	398	1	1	0	397	0.2513	100.0
+taxid	136180	recovery_only	398	398	8	8	0	390	2.0101	100.0
+taxid	51695	original	399	399	229	229	0	170	57.3935	100.0
+taxid	51695	expanded	399	399	229	229	0	170	57.3935	100.0
+taxid	51695	primary	399	399	229	229	0	170	57.3935	100.0
+taxid	51695	coding_only	399	399	0	0	0	399	0.0	
+taxid	51695	recovery_only	399	399	3	3	0	396	0.7519	100.0
+taxid	667725	original	397	0	16	0	16	381		0.0
+taxid	667725	expanded	397	0	10	0	10	387		0.0
+taxid	667725	primary	397	0	10	0	10	387		0.0
+taxid	667725	coding_only	397	0	0	0	0	397		
+taxid	667725	recovery_only	397	0	2	0	2	395		0.0
+taxid	690460	original	397	397	55	55	0	342	13.8539	100.0
+taxid	690460	expanded	397	397	55	55	0	342	13.8539	100.0
+taxid	690460	primary	397	397	57	57	0	340	14.3577	100.0
+taxid	690460	coding_only	397	397	2	2	0	395	0.5038	100.0
+taxid	690460	recovery_only	397	397	9	9	0	388	2.267	100.0
+taxid	2880	original	397	397	59	56	3	338	14.1058	94.9153
+taxid	2880	expanded	397	397	59	56	3	338	14.1058	94.9153
+taxid	2880	primary	397	397	60	57	3	337	14.3577	95.0
+taxid	2880	coding_only	397	397	1	1	0	396	0.2519	100.0
+taxid	2880	recovery_only	397	397	11	10	1	386	2.5189	90.9091
+taxid	2649997	original	399	399	161	161	0	238	40.3509	100.0
+taxid	2649997	expanded	399	399	277	277	0	122	69.4236	100.0
+taxid	2649997	primary	399	399	282	282	0	117	70.6767	100.0
+taxid	2649997	coding_only	399	399	5	5	0	394	1.2531	100.0
+taxid	2649997	recovery_only	399	399	4	4	0	395	1.0025	100.0
+taxid	267567	original	397	397	167	166	1	230	41.8136	99.4012
+taxid	267567	expanded	397	397	262	262	0	135	65.995	100.0
+taxid	267567	primary	397	397	265	265	0	132	66.7506	100.0
+taxid	267567	coding_only	397	397	3	3	0	394	0.7557	100.0
+taxid	267567	recovery_only	397	397	4	3	1	393	0.7557	75.0
+taxid	2843	original	398	398	162	161	1	236	40.4523	99.3827
+taxid	2843	expanded	398	398	253	252	1	145	63.3166	99.6047
+taxid	2843	primary	398	398	253	252	1	145	63.3166	99.6047
+taxid	2843	coding_only	398	398	0	0	0	398	0.0	
+taxid	2843	recovery_only	398	398	2	2	0	396	0.5025	100.0
+taxid	946362	original	397	0	29	0	29	368		0.0
+taxid	946362	expanded	397	0	24	0	24	373		0.0
+taxid	946362	primary	397	0	26	0	26	371		0.0
+taxid	946362	coding_only	397	0	2	0	2	395		0.0
+taxid	946362	recovery_only	397	0	4	0	4	393		0.0
+taxid	41457	original	398	398	210	209	1	188	52.5126	99.5238
+taxid	41457	expanded	398	398	318	318	0	80	79.8995	100.0
+taxid	41457	primary	398	398	318	318	0	80	79.8995	100.0
+taxid	41457	coding_only	398	398	0	0	0	398	0.0	
+taxid	41457	recovery_only	398	398	3	3	0	395	0.7538	100.0
+taxid	120202	original	399	399	130	130	0	269	32.5815	100.0
+taxid	120202	expanded	399	399	283	283	0	116	70.9273	100.0
+taxid	120202	primary	399	399	288	288	0	111	72.1805	100.0
+taxid	120202	coding_only	399	399	5	5	0	394	1.2531	100.0
+taxid	120202	recovery_only	399	399	2	2	0	397	0.5013	100.0
+taxid	2026947	original	399	399	224	224	0	175	56.1404	100.0
+taxid	2026947	expanded	399	399	225	225	0	174	56.391	100.0
+taxid	2026947	primary	399	399	231	231	0	168	57.8947	100.0
+taxid	2026947	coding_only	399	399	6	6	0	393	1.5038	100.0
+taxid	2026947	recovery_only	399	399	5	5	0	394	1.2531	100.0
+taxid	3028027	original	515	515	441	441	0	74	85.6311	100.0
+taxid	3028027	expanded	515	515	441	441	0	74	85.6311	100.0
+taxid	3028027	primary	515	515	441	441	0	74	85.6311	100.0
+taxid	3028027	coding_only	515	515	0	0	0	515	0.0	
+taxid	3028027	recovery_only	515	515	17	17	0	498	3.301	100.0

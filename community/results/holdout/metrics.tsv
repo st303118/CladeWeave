@@ -1,0 +1,84 @@
+sample	method	group	true_n	correct	wrong	unresolved	predictions	false_positives	recall_pct	precision_pct
+absent	baseline	ALL	450	212	0	238	212	0	47.111	100.0
+absent	baseline	Rhodophyta	0	0	0	0	0	0		
+absent	baseline	amoebozoans	50	27	0	23	27	0	54.0	100.0
+absent	baseline	animals	100	28	0	72	28	0	28.0	100.0
+absent	baseline	fungi	50	25	0	25	25	0	50.0	100.0
+absent	baseline	green_plants	150	102	0	48	102	0	68.0	100.0
+absent	baseline	haptophytes	50	3	0	47	3	0	6.0	100.0
+absent	baseline	stramenopiles	50	27	0	23	27	0	54.0	100.0
+absent	sensitive	ALL	450	254	0	196	254	0	56.444	100.0
+absent	sensitive	Rhodophyta	0	0	0	0	0	0		
+absent	sensitive	amoebozoans	50	31	0	19	31	0	62.0	100.0
+absent	sensitive	animals	100	37	0	63	37	0	37.0	100.0
+absent	sensitive	fungi	50	35	0	15	35	0	70.0	100.0
+absent	sensitive	green_plants	150	112	0	38	112	0	74.667	100.0
+absent	sensitive	haptophytes	50	6	0	44	6	0	12.0	100.0
+absent	sensitive	stramenopiles	50	33	0	17	33	0	66.0	100.0
+balanced	baseline	ALL	2000	946	2	1052	948	2	47.3	99.789
+balanced	baseline	Rhodophyta	200	80	1	119	80	0	40.0	100.0
+balanced	baseline	amoebozoans	200	92	0	108	93	1	46.0	98.925
+balanced	baseline	animals	400	116	0	284	116	0	29.0	100.0
+balanced	baseline	fungi	200	99	0	101	99	0	49.5	100.0
+balanced	baseline	green_plants	600	413	0	187	413	0	68.833	100.0
+balanced	baseline	haptophytes	200	21	1	178	21	0	10.5	100.0
+balanced	baseline	stramenopiles	200	125	0	75	126	1	62.5	99.206
+balanced	sensitive	ALL	2000	1145	5	850	1150	5	57.25	99.565
+balanced	sensitive	Rhodophyta	200	98	1	101	98	0	49.0	100.0
+balanced	sensitive	amoebozoans	200	116	0	84	117	1	58.0	99.145
+balanced	sensitive	animals	400	150	0	250	150	0	37.5	100.0
+balanced	sensitive	bacteria	0	0	0	0	1	1		0.0
+balanced	sensitive	fungi	200	136	0	64	136	0	68.0	100.0
+balanced	sensitive	green_plants	600	458	1	141	458	0	76.333	100.0
+balanced	sensitive	haptophytes	200	36	3	161	36	0	18.0	100.0
+balanced	sensitive	stramenopiles	200	151	0	49	154	3	75.5	98.052
+outside	baseline	ALL	200	0	5	195	5	5		
+outside	baseline	Rhodophyta	0	0	0	0	0	0		
+outside	baseline	animals	0	0	0	0	5	5		
+outside	baseline	outside	200	0	5	195	0	0		
+outside	sensitive	ALL	200	0	6	194	6	6		
+outside	sensitive	Rhodophyta	0	0	0	0	0	0		
+outside	sensitive	animals	0	0	0	0	5	5		
+outside	sensitive	haptophytes	0	0	0	0	1	1		
+outside	sensitive	outside	200	0	6	194	0	0		
+rare	baseline	ALL	5000	2321	11	2668	2332	11	46.42	99.528
+rare	baseline	Rhodophyta	50	24	0	26	24	0	48.0	100.0
+rare	baseline	amoebozoans	550	263	1	286	263	0	47.818	100.0
+rare	baseline	animals	1100	283	1	816	284	1	25.727	99.648
+rare	baseline	bacteria	0	0	0	0	3	3		0.0
+rare	baseline	fungi	550	280	0	270	280	0	50.909	100.0
+rare	baseline	green_plants	1650	1101	1	548	1104	3	66.727	99.728
+rare	baseline	haptophytes	550	51	8	491	51	0	9.273	100.0
+rare	baseline	stramenopiles	550	319	0	231	323	4	58.0	98.762
+rare	sensitive	ALL	5000	2814	20	2166	2834	20	56.28	99.294
+rare	sensitive	Rhodophyta	50	28	0	22	28	0	56.0	100.0
+rare	sensitive	amoebozoans	550	321	1	228	321	0	58.364	100.0
+rare	sensitive	animals	1100	358	1	741	361	3	32.545	99.169
+rare	sensitive	bacteria	0	0	0	0	4	4		0.0
+rare	sensitive	fungi	550	386	1	163	386	0	70.182	100.0
+rare	sensitive	green_plants	1650	1242	3	405	1247	5	75.273	99.599
+rare	sensitive	haptophytes	550	89	13	448	90	1	16.182	98.889
+rare	sensitive	stramenopiles	550	390	1	159	397	7	70.909	98.237
+short	baseline	ALL	2000	583	1	1416	584	1	29.15	99.829
+short	baseline	Rhodophyta	200	48	0	152	49	1	24.0	97.959
+short	baseline	amoebozoans	200	59	0	141	59	0	29.5	100.0
+short	baseline	animals	400	53	0	347	53	0	13.25	100.0
+short	baseline	fungi	200	54	0	146	54	0	27.0	100.0
+short	baseline	green_plants	600	290	0	310	290	0	48.333	100.0
+short	baseline	haptophytes	200	11	1	188	11	0	5.5	100.0
+short	baseline	stramenopiles	200	68	0	132	68	0	34.0	100.0
+short	sensitive	ALL	2000	828	3	1169	831	3	41.4	99.639
+short	sensitive	Rhodophyta	200	74	0	126	75	1	37.0	98.667
+short	sensitive	amoebozoans	200	83	1	116	83	0	41.5	100.0
+short	sensitive	animals	400	92	0	308	92	0	23.0	100.0
+short	sensitive	bacteria	0	0	0	0	1	1		0.0
+short	sensitive	fungi	200	84	0	116	84	0	42.0	100.0
+short	sensitive	green_plants	600	362	0	238	363	1	60.333	99.725
+short	sensitive	haptophytes	200	24	2	174	24	0	12.0	100.0
+short	sensitive	stramenopiles	200	109	0	91	109	0	54.5	100.0
+shuffled	baseline	ALL	2000	0	0	2000	0	0		
+shuffled	baseline	Rhodophyta	0	0	0	0	0	0		
+shuffled	baseline	control	2000	0	0	2000	0	0		
+shuffled	sensitive	ALL	2000	0	0	2000	0	0		
+shuffled	sensitive	Rhodophyta	0	0	0	0	0	0		
+shuffled	sensitive	control	2000	0	0	2000	0	0		

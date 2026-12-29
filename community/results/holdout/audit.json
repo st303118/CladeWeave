@@ -1,0 +1,15 @@
+{
+  "queries": 11650,
+  "loci": 7650,
+  "omitted_loci": 6300,
+  "paired_catalogs": true,
+  "baseline": "d9ece6b826fdb60187f013dceda693c9be07a5ef99e99eca0775d5dac51d8237",
+  "sensitive": "0c2e7eedc4c3ae95770eb8a9def68041baa544141a79fe8e745f5d8517acc78f",
+  "files": {
+    "metrics.tsv": "08b104262d56d1d0d474bcc7c45681c01345cdacd3e8e7371799834a952c4059",
+    "confusion.tsv": "33556c6e03280a89ccaf0349fa7af84fe856ffec713ef726fa4449c394c95bda",
+    "predictions.tsv": "2eebd74ef11f659ca3f0e18d6ec3e27e691af44164f331492d99410d1b970b9a",
+    "added.tsv": "c75982c2823eee9db985d71ec4c7904ed7c86771885aebd6fc263fb5f7c56cfd",
+    "by_source.tsv": "86c46639c3647cd36bfa5f2ecfc57df75433878f239a53fbbbd15fb31ea69261"
+  }
+}

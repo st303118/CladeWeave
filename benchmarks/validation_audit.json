@@ -1,0 +1,36 @@
+{
+  "original_loci": 2000,
+  "followup_loci": 2000,
+  "repeated_loci": 0,
+  "no_withheld_genus_or_exact_test_peptide_in_search_panel": true,
+  "paired_queries_identical": true,
+  "paired_reference_change": "Added unreviewed related proteins. Reviewed sequences identical.",
+  "initial_proteins_by_group": {
+    "viruses": 17485,
+    "alveolates": 1529,
+    "animals": 110748,
+    "green_plants": 25640,
+    "bacteria": 337425,
+    "amoebozoans": 4439,
+    "fungi": 33345,
+    "stramenopiles": 777,
+    "outside_group_map": 1719,
+    "archaea": 19926,
+    "Rhodophyta": 918,
+    "haptophytes": 128
+  },
+  "expanded_proteins_by_group": {
+    "viruses": 17485,
+    "alveolates": 1529,
+    "animals": 110748,
+    "green_plants": 67945,
+    "bacteria": 337425,
+    "amoebozoans": 4439,
+    "fungi": 33353,
+    "stramenopiles": 12422,
+    "outside_group_map": 1719,
+    "archaea": 19926,
+    "Rhodophyta": 17549,
+    "haptophytes": 128
+  }
+}

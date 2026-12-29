@@ -1,0 +1,11 @@
+{
+  "development": [101924, 2856, 483367, 35525, 33097],
+  "confirmation": [172961, 2771, 2876, 145522, 35135, 113505, 6082, 69332, 574566, 905079, 595528],
+  "target": "Rhodophyta",
+  "primary_comparator": "original reference panel including separate v0.4 recovery",
+  "primary_queries": ["balanced", "rare", "absent"],
+  "secondary_queries": ["short"],
+  "negative_controls": ["shuffled", "outside", "absent (focal false calls only)"],
+  "decision": "On confirmation species require more correct assignments without lower observed precision for the pooled distinct mapped coding loci and separately for paired short fragments. Require no increase in false assignments on either negative-control set, no additional focal errors in the target-absent mixture, and check focal precision on the two lengths. Do not merge recovery with high-confidence evidence. Report species losses and adverse subgroup results separately. No DE.",
+  "note": "Reference additions were chosen to cover broad groups, including relatives. Confirmation species are held out from rule development and both reference searches. Shares in rare and balanced pools change under species splitting."
+}

@@ -1,0 +1,18 @@
+assembly	taxid	organism	url	group	sample	species	kind	paired	common	rare	absent	expression
+GCA_965643895.1	2572395	Gracilaria caudata	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/965/643/895/GCA_965643895.1_Gracilaria_caudata_female/	Rhodophyta	SAMEA118776836	2572395	rna	0	500	15	0	120
+GCA_026122205.1	3028027	Galdieria yellowstonensis	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/122/205/GCA_026122205.1_ASM2612220v1/	Rhodophyta	SAMN29217978	3028027	rna	0	500	15	0	120
+GCA_016834605.1	51695	Chlamydomonas incerta	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/834/605/GCA_016834605.1_ASM1683460v1/	green_plants	SAMN14973062	51695	rna	45	67	198	134	120
+GCA_016834595.1	2026947	Chlamydomonas schloesseri	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/834/595/GCA_016834595.1_ASM1683459v1/	green_plants	SAMN14973063	2026947	rna	45	67	198	134	120
+GCA_025026875.1	2649997	Chlorella ohadii	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/025/026/875/GCA_025026875.1_ASM2502687v1/	green_plants	SAMN12817653	2649997	rna	45	67	198	134	0
+GCA_964261555.1	1965095	Coccomyxa elongata	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/261/555/GCA_964261555.1_Celongata_SAG216_3B_v1/	green_plants	SAMEA115943470	1965095	rna	0	67	198	134	0
+GCF_022539665.2	120202	Daphnia carinata	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/539/665/GCF_022539665.2_CSIRO_AGI_Dcar_HiC_V3/	animals	SAMN25047845	120202	rna	45	67	198	134	0
+GCF_053477335.1	136180	Acartia tonsa	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/053/477/335/GCF_053477335.1_ASM5347733v1/	animals	SAMN52168802	136180	rna	45	67	198	133	0
+GCF_037890685.1	6087	Hydra vulgaris	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/890/685/GCF_037890685.1_HydraT2T_105/	animals	SAMN40291295	6087	rna	45	67	198	133	0
+GCA_059731545.1	2843	Skeletonema costatum	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/545/GCA_059731545.1_SCHP35_1.0/	stramenopiles	SAMD00735306	2843	cds	0	67	198	133	360
+GCA_059731425.1	267566	Skeletonema dohrnii	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/425/GCA_059731425.1_SDMZ01_1.0/	stramenopiles	SAMD00735308	267566	cds	0	67	198	133	360
+GCA_059731305.1	41457	Skeletonema pseudocostatum	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/305/GCA_059731305.1_SP_1.0/	stramenopiles	SAMD00735312	41457	cds	0	67	198	133	0
+GCA_964200115.2	690460	Ectocarpus crouaniorum	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/115/GCA_964200115.2_PHAEEcroM_V1.2/	stramenopiles	SAMEA115803482	690460	rna	45	66	198	133	0
+GCA_964200065.2	2880	Ectocarpus siliculosus	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/065/GCA_964200065.2_PHAEEsilM_V1.2/	stramenopiles	SAMEA115803481	2880	rna	45	66	198	133	0
+GCA_030871285.1	267567	Skeletonema marinoi	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/871/285/GCA_030871285.1_GU_Smar_1.1.8/	stramenopiles	SAMN35748627	267567	rna	45	66	198	133	0
+GCA_001186125.1	667725	Sphaeroforma arctica JP610	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/186/125/GCA_001186125.1_Spha_arctica_JP610_V1/	outside	SAMN02953786	72019	rna	45	66	198	133	0
+GCA_000188695.1	946362	Salpingoeca rosetta	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/188/695/GCA_000188695.1_Proterospongia_sp_ATCC50818/	outside	SAMN00013333	946362	rna	45	66	198	133	0

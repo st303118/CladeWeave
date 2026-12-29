@@ -1,0 +1,36 @@
+{
+  "classification": {
+    "pooled_precision": true,
+    "precision_preserved": true,
+    "recall_preserved": true,
+    "common_precision": true,
+    "rare_precision": true,
+    "rare_support": true,
+    "no_absent_false_calls": true,
+    "mode_agreement": true,
+    "no_recovery_overlap": true,
+    "species_2843": false,
+    "species_267566": false,
+    "species_690460": false,
+    "species_2880": false
+  },
+  "expression": {
+    "diatom_complete_classified_response": false,
+    "diatom_complete_classified_shift": true,
+    "diatom_initial_classified_response": false,
+    "diatom_initial_classified_shift": false,
+    "red_complete_classified_response": false,
+    "red_complete_classified_shift": true,
+    "complete_median_rho": true,
+    "red_median_rho": true,
+    "initial_median_rho": false
+  },
+  "automatic_host_de": false,
+  "data": {
+    "expression.tsv": "6de0c63343760914c333cb383de36fd8fc0c8e56851879b97b458da6ce2b4d53",
+    "quantification.tsv": "2e3c319d1b4a6879026a63734bd0dd1d2bea7a14cf9566db4809a302455c7181",
+    "trials.tsv": "990a5e5dfd69c1a3d551f90a78c118a01412c5f38629b2013f2a0295e1cddd65"
+  },
+  "model_table": "c2d15d07db9c4b9767edd81ce3ca55d7de4a2cdf1080e29e9a9ef267f5c468d6",
+  "classifier": "ba591b4926296c087e26a5294655973b04916bfd01023be0673e5962caa38cfe"
+}

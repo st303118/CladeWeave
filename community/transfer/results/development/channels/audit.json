@@ -1,0 +1,27 @@
+{
+  "queries": 6849,
+  "recovery_only": 447,
+  "overlap": 0,
+  "export": {
+    "comparison": "8011a135ef442e9f3058ea889c9321e77f3cad6fdc2b0028bc8320bf96405d80",
+    "files": {
+      "catalog.tsv.gz": "e07ea8c75e3a865595780e85facd3df44b87d4a821fa18b15901e4e0ce9a685a",
+      "exploratory.tsv": "f96b20f2bb1c2636277f9f372873facd71f24baa3bf36dc3a2a1cd30a2b4c559",
+      "focal.tsv": "76e3c65ccf4e6852606d745689d81763285f4e778c07c6e42d44bda716f73096",
+      "recovery_only.tsv.gz": "8c53e491af745a4d1902d7d4dd38b2161dbdfd939210d7b6462cd1d0c029b96c"
+    },
+    "mode": "both",
+    "queries": 19800,
+    "source": "7602f4c9eb12ad52df4a310451fc4b8d9c79296c4a81e18ad2a744d03f2f0ef6",
+    "target": "Rhodophyta"
+  },
+  "checked_modes": [
+    "focal",
+    "exploratory"
+  ],
+  "predictions": "34124fbff37c8dacf4e3c2d98fcb6f528c0df4e3d822aac87594235cd211889d",
+  "outputs": {
+    "channels.tsv": "873a2def712b6f07b4048da8f8b6d3a40f9c2e29d34a64c61f1e06d78350ef9f",
+    "recovery_only.tsv": "791fa69193fb687f4f47d5350fccc0406e451c2c98876665385ba5fc8b316048"
+  }
+}

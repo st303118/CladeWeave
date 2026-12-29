@@ -1,0 +1,12 @@
+{
+  "draw": "Two trials of 24 public query assemblies, 80 intact and 40 partial CDS per assembly per trial. No assembly serves as both query and reference. Controls include missing genera and families.",
+  "reference": "16 base assemblies, 26 expanded. Keep exact natural cross-assembly matches and report performance without them separately.",
+  "ranks": ["genus", "family", "class"],
+  "focal": {"genus": "2879", "family": "3065", "class": "3166"},
+  "primary": "DESeq2 Wald, finite BH below 0.05 within one prespecified focal lineage or jointly across fitted groups in exploratory mode, per trial, rank and comparison",
+  "secondary": "edgeR quasi-likelihood using matched offsets",
+  "simulations": "Two disjoint mixtures, 6 independent libraries per condition, baseline, independent null, four signed response effects, species turnover, class scaling",
+  "interpretation": "Within-lineage relative abundance. Turnover has no within-species regulation and may produce real changes in the mixture. Keep all recovery and coding-only candidates excluded.",
+  "eligibility": "At least 10 counts in at least 6 libraries, >=20 eligible features, >=10 positive across samples. Report skipped groups.",
+  "review": "Report exact classification counts, response coverage, correct direction and taxon, false calls under null and scaling, turnover-associated calls separately. Do not choose rank by DE yield."
+}

@@ -1,0 +1,13 @@
+{
+  "version":"0.11.0-dev",
+  "panels":["far","near"],
+  "primary_rank":"family",
+  "primary_test":"DESeq2 Wald, BH < 0.05, within focal target or across fitted groups for exploratory mode",
+  "sensitivity":"edgeR robust quasi-likelihood, same offset, same FDR cutoff",
+  "comparisons":{"HS2":"day-four marine versus freshwater","TAIR":"day-six ethanol versus water, before freezing"},
+  "other_ranks":["genus","order"],
+  "groups":{"TAIR":{"genus":"3701","family":"3700","order":"3699"},"HS2":{"genus":"3071","family":"35461","order":"35460"}},
+  "truth":"TAIR nuclear CDS and four held-out source assemblies. HS2 is a source proxy. Counts used separately per study. No cross-study pooling.",
+  "modes":"focal green_plants, exploratory, alternative stramenopiles. Use prespecified source taxids for focal DE.",
+  "objective":"Compare error, abstention and losses to the paired union rule. No promotion of recovery or coding candidates. Never select thresholds or a method by discovery count."
+}

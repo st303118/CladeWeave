@@ -1,0 +1,21 @@
+{
+  "command": [
+    "diamond",
+    "makedb",
+    "--in",
+    "reference.faa",
+    "--db",
+    "proteins",
+    "--threads",
+    "10"
+  ],
+  "engine_sha256": "cd260726e9e2ab8b99431e549d1a55d8c22a792e2f2b86a8b46558e0c5a529f9",
+  "kind": "index-v1",
+  "n_proteins": 1881019,
+  "output_sha256": {
+    "proteins.dmnd": "17085da272f4a2b7b56c2d8af1f6e2301ecfe376ec07fbba50e4df87d1500d5c",
+    "reference.tsv.gz": "bc9ba3084e16b3aeaa11eda74681f44d63ebf7c69b23581fb9096563188ab644"
+  },
+  "source_sha256": "9b5b731251d8b3b63f2b43737c0490fbfb5d3fbf67e9ade9ac290890dd70589f",
+  "version": "diamond version 2.2.9"
+}

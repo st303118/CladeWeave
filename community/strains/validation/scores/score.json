@@ -1,0 +1,124 @@
+{
+  "automatic_species_de": false,
+  "change": {
+    "correct_gained": 62,
+    "correct_lost": 21,
+    "correct_retained": 169,
+    "improved": false,
+    "new_errors": 0
+  },
+  "chimera_lineage_calls": 3,
+  "de": {
+    "libraries": 54,
+    "mapped": 22068633,
+    "rows_checked": 48804,
+    "simulated": 22071338
+  },
+  "default": [
+    {
+      "called": 2098,
+      "correct": 2050,
+      "field": "expanded",
+      "n": 4800,
+      "precision": 0.977121,
+      "recall": 0.427083,
+      "region": "all",
+      "role": "all",
+      "wrong": 48
+    },
+    {
+      "called": 2,
+      "correct": 2,
+      "field": "coding",
+      "n": 4800,
+      "precision": 1.0,
+      "recall": 0.000417,
+      "region": "all",
+      "role": "all",
+      "wrong": 0
+    },
+    {
+      "called": 277,
+      "correct": 259,
+      "field": "recovery_only",
+      "n": 4800,
+      "precision": 0.935018,
+      "recall": 0.053958,
+      "region": "all",
+      "role": "all",
+      "wrong": 18
+    }
+  ],
+  "protocol": "607d48adb7b3de4f16c5909af35caf18a5711dce94ce51cb5426e97a87bc7131",
+  "species": {
+    "checked_first": {
+      "absent_calls": 0,
+      "chimera_calls": 0,
+      "correct": 190,
+      "pass_all": false,
+      "precision": 1.0,
+      "present_queries": 2400,
+      "recall": 0.079167,
+      "wrong": 0
+    },
+    "checked_multi": {
+      "absent_calls": 0,
+      "chimera_calls": 0,
+      "correct": 231,
+      "pass_all": false,
+      "precision": 1.0,
+      "present_queries": 2400,
+      "recall": 0.09625,
+      "wrong": 0
+    },
+    "first": {
+      "absent_calls": 53,
+      "chimera_calls": 0,
+      "correct": 228,
+      "pass_all": false,
+      "precision": 0.811388,
+      "present_queries": 2400,
+      "recall": 0.095,
+      "wrong": 53
+    },
+    "screened": {
+      "absent_calls": 86,
+      "chimera_calls": 0,
+      "correct": 293,
+      "pass_all": false,
+      "precision": 0.773087,
+      "present_queries": 2400,
+      "recall": 0.122083,
+      "wrong": 86
+    },
+    "second": {
+      "absent_calls": 45,
+      "chimera_calls": 0,
+      "correct": 203,
+      "pass_all": false,
+      "precision": 0.818548,
+      "present_queries": 2400,
+      "recall": 0.084583,
+      "wrong": 45
+    },
+    "union": {
+      "absent_calls": 71,
+      "chimera_calls": 0,
+      "correct": 300,
+      "pass_all": false,
+      "precision": 0.808625,
+      "present_queries": 2400,
+      "recall": 0.125,
+      "wrong": 71
+    }
+  },
+  "tables": {
+    "by_fit.tsv": "748c9fd5189aad7416195a1978d35386a80f22b6153022f530305b5b30a514f1",
+    "by_species.tsv": "3127d6f246b8e2143c9c0f81505b930163ed1bfd7960f6f49c2a0a291400d6a6",
+    "confusion.tsv": "b38d62f230540e480a9fa85a39a25762e4557667c8bb1d271c2e891ade23a5e9",
+    "expression.tsv": "1ac6a30d672c1be8bc37198ff8a61183326bc15b1c70a22e631030105063bae2",
+    "lineages.tsv": "5af056e311a71b011fc6889617b97fc68b8bbefcfc40569756f01904e87bde64",
+    "reasons.tsv": "94e399f79c7bf32f6f0843bc8b204934dfdfffcb87a66d71f7a3c22934f69c0c",
+    "species.tsv": "07f3d6cc417df996c0aab5cfa096915c1fae787618860c6a38cceb06ebd14186"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "inputs": {
+    "alignments": "5e226567ddcd88e7e991d6d97adbf567beb4e720f97f4be36368f9339aec7717",
+    "metadata": "c703db9be88546d83ebd38e593808c88be1d0d24759c4e81b4f6becc6ee5d556",
+    "query": "a1613523b9f6645e8422b30d117ededd6e8e8157157b937ed3c20d7a08860749",
+    "reference": "8ccbe384db5aa32b4d73263014ff0444da50d112b35c1c56505af7f92ffc79c0"
+  },
+  "queries": 4880,
+  "sequences": {
+    "145522": "bff07ea04e587a9197cf8a0d4b3a0ca69abac4024f760f3c68e6946b89e97d4b",
+    "216823": "032df7fa3685ba9cf9750f009dc754884458c3c2c41e6abe8a62daad228abdc3",
+    "2511165": "2e924018ac9a946cd029af3c9541fa200f18759f31340ca26395f91ae1e799ed",
+    "267566": "d5be87f787bf43f354de945e090102d100808ca5fbfb4b6d33641b8e538467a8",
+    "2843": "283c144ab9c377e15dc166b779dab3cc4fc3fffeee428f2dc2975edab66ce8a5",
+    "2880": "240ac5916fad918339aa88532f1d951c5a5cab63f11efb89625db0c68742ee8a",
+    "361072": "9dd873e38ca5673b0a8a8240747467956f6e8ca1c4872f9e1d8b508100212995",
+    "3702": "420e802e6dee0dec7ec371b335e91ab28675ac3b35fe8a015392e8225eb2d990",
+    "43935": "96e5fece52efbe0c1aad42b51b34d506cfa9aaac0ea3737c724bd9e518f34abc",
+    "44689": "d70d7e81b34737c4d71fe3d54c8fba564597557e5bc198c338794818855372b5",
+    "59689": "39b8ca68eda9cd5f09360d954b88bbfff787d61a550dc5d074773656a8130a96"
+  },
+  "species": {
+    "2843": {
+      "assembly": "GCA_059731635.1",
+      "biosample": "SAMD00735305",
+      "genus": "Skeletonema",
+      "lineage": "stramenopiles",
+      "strain": "strain=SC_Ari12",
+      "taxid": "2843"
+    },
+    "2880": {
+      "assembly": "GCA_000310025.1",
+      "biosample": "SAMEA2271914",
+      "genus": "Ectocarpus",
+      "lineage": "stramenopiles",
+      "strain": "strain=Ec 32",
+      "taxid": "2880"
+    },
+    "3702": {
+      "assembly": "GCA_001651475.1",
+      "biosample": "SAMN04457953",
+      "genus": "Arabidopsis",
+      "lineage": "green_plants",
+      "strain": "ecotype=Landsberg erecta",
+      "taxid": "3702"
+    },
+    "43935": {
+      "assembly": "GCA_964200585.2",
+      "biosample": "SAMEA115094113",
+      "genus": "Ectocarpus",
+      "lineage": "stramenopiles",
+      "strain": "strain=EfasUO2",
+      "taxid": "43935"
+    },
+    "44689": {
+      "assembly": "GCA_054859385.2",
+      "biosample": "SAMN50418739",
+      "genus": "Dictyostelium",
+      "lineage": "amoebozoans",
+      "strain": "strain=CR116C",
+      "taxid": "44689"
+    },
+    "59689": {
+      "assembly": "GCA_975143455.1",
+      "biosample": "SAMEA119980873",
+      "genus": "Arabidopsis",
+      "lineage": "green_plants",
+      "strain": "PTP_v0",
+      "taxid": "59689"
+    },
+    "145522": {
+      "assembly": "GCA_037830525.2",
+      "biosample": "SAMN39538505",
+      "genus": "Nannochloropsis",
+      "lineage": "stramenopiles",
+      "strain": "strain=CCAP849/10",
+      "taxid": "145522"
+    },
+    "216823": {
+      "assembly": "GCA_059731335.1",
+      "biosample": "SAMD00735311",
+      "genus": "Skeletonema",
+      "lineage": "stramenopiles",
+      "strain": "strain=NIES-2842",
+      "taxid": "216823"
+    },
+    "267566": {
+      "assembly": "GCA_059731515.1",
+      "biosample": "SAMD00735307",
+      "genus": "Skeletonema",
+      "lineage": "stramenopiles",
+      "strain": "strain=SC_Ari07",
+      "taxid": "267566"
+    },
+    "361072": {
+      "assembly": "GCA_054859325.2",
+      "biosample": "SAMN50418745",
+      "genus": "Dictyostelium",
+      "lineage": "amoebozoans",
+      "strain": "strain=GS8b",
+      "taxid": "361072"
+    },
+    "2511165": {
+      "assembly": "GCA_004565275.1",
+      "biosample": "SAMN10354914",
+      "genus": "Nannochloropsis",
+      "lineage": "stramenopiles",
+      "strain": "strain=CCMP1776",
+      "taxid": "2511165"
+    }
+  },
+  "table": "2dec19af1f3abe85e9a2fd5c2244ac5af18299208f70bca5dad8edce70d07eb2",
+  "version": "0.8.0-dev"
+}

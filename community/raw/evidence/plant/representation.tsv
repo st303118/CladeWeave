@@ -1,0 +1,43 @@
+sample	channel	lineage	taxid	transcripts	estimated_fragments
+SRR39768144	coding	unresolved		16	57.666
+SRR39768144	primary	green_plants		772	2409.822
+SRR39768144	primary	green_plants	3398	1631	3766.328
+SRR39768144	primary	stramenopiles		1	11.0
+SRR39768144	primary	stramenopiles	2870	1	9.0
+SRR39768144	recovery_only	unresolved		2	3.0
+SRR39768144	unresolved	unresolved		304	837.184
+SRR39768121	coding	unresolved		16	71.0
+SRR39768121	primary	green_plants		772	2385.458
+SRR39768121	primary	green_plants	3398	1631	3806.636
+SRR39768121	primary	stramenopiles		1	8.0
+SRR39768121	primary	stramenopiles	2870	1	4.0
+SRR39768121	recovery_only	unresolved		2	1.0
+SRR39768121	unresolved	unresolved		304	825.908
+SRR39768143	coding	unresolved		16	63.0
+SRR39768143	primary	green_plants		772	2354.575
+SRR39768143	primary	green_plants	3398	1631	3948.631
+SRR39768143	primary	stramenopiles		1	12.0
+SRR39768143	primary	stramenopiles	2870	1	3.0
+SRR39768143	recovery_only	unresolved		2	0.0
+SRR39768143	unresolved	unresolved		304	951.795
+SRR39768122	coding	unresolved		16	82.0
+SRR39768122	primary	green_plants		772	2616.238
+SRR39768122	primary	green_plants	3398	1631	4007.789
+SRR39768122	primary	stramenopiles		1	7.0
+SRR39768122	primary	stramenopiles	2870	1	4.0
+SRR39768122	recovery_only	unresolved		2	3.0
+SRR39768122	unresolved	unresolved		304	1118.973
+SRR39768142	coding	unresolved		16	99.0
+SRR39768142	primary	green_plants		772	2515.637
+SRR39768142	primary	green_plants	3398	1631	3759.772
+SRR39768142	primary	stramenopiles		1	11.0
+SRR39768142	primary	stramenopiles	2870	1	2.0
+SRR39768142	recovery_only	unresolved		2	1.0
+SRR39768142	unresolved	unresolved		304	1020.591
+SRR39768123	coding	unresolved		16	84.0
+SRR39768123	primary	green_plants		772	2604.785
+SRR39768123	primary	green_plants	3398	1631	3763.058
+SRR39768123	primary	stramenopiles		1	3.0
+SRR39768123	primary	stramenopiles	2870	1	7.0
+SRR39768123	recovery_only	unresolved		2	1.0
+SRR39768123	unresolved	unresolved		304	1095.159

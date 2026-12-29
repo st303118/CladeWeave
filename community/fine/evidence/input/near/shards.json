@@ -1,0 +1,1034 @@
+[
+  {
+    "evidence": {
+      "output": "e0d0387ff6cb8981047574f426c3e5dc164faa369ca2ee6f113e1b3db0c335c4",
+      "parent": "abf6b6ec5bf401d62fda62d72d0e4a2c250957d6620be76e42670ccb31be6d36",
+      "source": "534051de954167b39f14308232d0c30f8ab6c4d6c91299338c8d113373c5eee1"
+    },
+    "modes": {
+      "base_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 31,
+          "bacteria": 2,
+          "fungi": 1,
+          "green_plants": 1859,
+          "stramenopiles": 142,
+          "unresolved": 2430
+        },
+        "run": "147625d89dfe8c0d2a397066eb67fe4d2dc02d997911cc1c616364a0891ee598"
+      },
+      "base_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 31,
+          "bacteria": 2,
+          "fungi": 1,
+          "green_plants": 1859,
+          "stramenopiles": 142,
+          "unresolved": 2430
+        },
+        "run": "147625d89dfe8c0d2a397066eb67fe4d2dc02d997911cc1c616364a0891ee598"
+      },
+      "base_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 31,
+          "bacteria": 2,
+          "fungi": 1,
+          "green_plants": 1859,
+          "stramenopiles": 142,
+          "unresolved": 2430
+        },
+        "run": "147625d89dfe8c0d2a397066eb67fe4d2dc02d997911cc1c616364a0891ee598"
+      },
+      "far_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 31,
+          "bacteria": 2,
+          "fungi": 1,
+          "green_plants": 2063,
+          "stramenopiles": 142,
+          "unresolved": 2226
+        },
+        "run": "68fa377ddcbfee8c51139cc905441248a5c13b25ab1b8576b270c0caeac29a02"
+      },
+      "far_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 31,
+          "bacteria": 2,
+          "fungi": 1,
+          "green_plants": 2063,
+          "stramenopiles": 142,
+          "unresolved": 2226
+        },
+        "run": "68fa377ddcbfee8c51139cc905441248a5c13b25ab1b8576b270c0caeac29a02"
+      },
+      "far_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 31,
+          "bacteria": 2,
+          "fungi": 1,
+          "green_plants": 2063,
+          "stramenopiles": 142,
+          "unresolved": 2226
+        },
+        "run": "68fa377ddcbfee8c51139cc905441248a5c13b25ab1b8576b270c0caeac29a02"
+      },
+      "near_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 31,
+          "bacteria": 2,
+          "fungi": 1,
+          "green_plants": 2099,
+          "stramenopiles": 142,
+          "unresolved": 2190
+        },
+        "run": "73c10df02c10c63fc1483ae4f55266d2240e59a1d4ed411735d0841d03f6468e"
+      },
+      "near_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 31,
+          "bacteria": 2,
+          "fungi": 1,
+          "green_plants": 2099,
+          "stramenopiles": 142,
+          "unresolved": 2190
+        },
+        "run": "73c10df02c10c63fc1483ae4f55266d2240e59a1d4ed411735d0841d03f6468e"
+      },
+      "near_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 31,
+          "bacteria": 2,
+          "fungi": 1,
+          "green_plants": 2099,
+          "stramenopiles": 142,
+          "unresolved": 2190
+        },
+        "run": "73c10df02c10c63fc1483ae4f55266d2240e59a1d4ed411735d0841d03f6468e"
+      }
+    },
+    "old": {
+      "channels": {
+        "coding": 10,
+        "primary": 2278,
+        "recovery_only": 51,
+        "unresolved": 2129
+      },
+      "fasta": "c03d7ad3722e531a7351f89c8d65ccdd193602ab4302d7080ea0d955bbb9488b",
+      "output": "a2e0306320f0275459fbaa9436dd389429cb414feecc650fecc35b0f648bc1e2",
+      "profile": "4d6d3ce41188dc70cec66b0ef30c11c8fbfa8f80f6349d7f7203bacd7e1d623c",
+      "queries": 4468,
+      "ranks": {
+        "class": {
+          "28216": 2,
+          "2864": 2,
+          "2870": 1,
+          "3166": 42,
+          "33836": 89,
+          "3398": 1711,
+          "35675": 1,
+          "40674": 16,
+          "4891": 1,
+          "75966": 7,
+          "unassigned": 2596
+        },
+        "family": {
+          "29202": 2,
+          "3065": 7,
+          "33848": 19,
+          "3700": 1215,
+          "80864": 2,
+          "9604": 4,
+          "unassigned": 3219
+        },
+        "genus": {
+          "2842": 1,
+          "3705": 3,
+          "9605": 3,
+          "unassigned": 4461
+        },
+        "order": {
+          "2886": 1,
+          "3042": 29,
+          "33847": 61,
+          "35460": 1,
+          "3699": 1249,
+          "38820": 1,
+          "80840": 2,
+          "9443": 4,
+          "unassigned": 3120
+        },
+        "phylum": {
+          "1224": 2,
+          "2836": 107,
+          "3041": 102,
+          "35493": 1737,
+          "4890": 1,
+          "7711": 23,
+          "unassigned": 2496
+        }
+      },
+      "source": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    },
+    "policy": {
+      "ancestors": "1f869d28cd5707306ae7b62452244ca285e79239d773303b0523f1816e65f96a",
+      "audit": "e13739363abceee73c16b4e252dfdc887e13f47747098a0e073cd815032d1ba9",
+      "channels": {
+        "coding": 10,
+        "primary": 2278,
+        "recovery_only": 51,
+        "unresolved": 2129
+      },
+      "extension": "8241c32da8e6269e109b9778f731fd6902ddb238abd7a3ad84f4ab09439de25a",
+      "fasta": "c03d7ad3722e531a7351f89c8d65ccdd193602ab4302d7080ea0d955bbb9488b",
+      "output": "7c71573c7a9c206bd295e9933aa414abd85fe52d4f715a69718cf8778c6e8657",
+      "parent": "abf6b6ec5bf401d62fda62d72d0e4a2c250957d6620be76e42670ccb31be6d36",
+      "policy": "0.11.0-dev",
+      "queries": 4468,
+      "ranks": {
+        "class": {
+          "28216": 2,
+          "2864": 2,
+          "2870": 1,
+          "3166": 37,
+          "33836": 72,
+          "3398": 1709,
+          "40674": 16,
+          "75966": 16,
+          "unassigned": 2613
+        },
+        "family": {
+          "29202": 2,
+          "3065": 3,
+          "33848": 12,
+          "35461": 5,
+          "3700": 1298,
+          "80864": 2,
+          "9604": 4,
+          "unassigned": 3142
+        },
+        "genus": {
+          "3701": 19,
+          "unassigned": 4449
+        },
+        "order": {
+          "3042": 23,
+          "33847": 39,
+          "35460": 7,
+          "3699": 1349,
+          "80840": 2,
+          "9443": 5,
+          "unassigned": 3043
+        },
+        "phylum": {
+          "1224": 2,
+          "2836": 97,
+          "3041": 106,
+          "35493": 1739,
+          "4890": 1,
+          "7711": 23,
+          "unassigned": 2500
+        }
+      },
+      "source": "8bf97700822341ceebf2d28c503db521123e580ed6efeb11e2c1eb0a3f79391b",
+      "split": "0a8a7f4635c4099ea2329ce41144de339abffa9e50359b9fc86a650a8ec99b61",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    }
+  },
+  {
+    "evidence": {
+      "output": "caf591da5beb9d352ee84be2d7acb5d2e4a177f9bd2915e85d4056fc509db7a1",
+      "parent": "4083f461050584cfd9f3e01d80b03463a365145a4c66c09484c7d7e1095babbe",
+      "source": "534051de954167b39f14308232d0c30f8ab6c4d6c91299338c8d113373c5eee1"
+    },
+    "modes": {
+      "base_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 1,
+          "animals": 29,
+          "bacteria": 1,
+          "green_plants": 1865,
+          "haptophytes": 1,
+          "stramenopiles": 156,
+          "unresolved": 2415
+        },
+        "run": "863fdca6b1c17076b22f0e0c77cc61950b536e98f1af8965052119f3999fc348"
+      },
+      "base_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 1,
+          "animals": 29,
+          "bacteria": 1,
+          "green_plants": 1865,
+          "haptophytes": 1,
+          "stramenopiles": 156,
+          "unresolved": 2415
+        },
+        "run": "863fdca6b1c17076b22f0e0c77cc61950b536e98f1af8965052119f3999fc348"
+      },
+      "base_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 1,
+          "animals": 29,
+          "bacteria": 1,
+          "green_plants": 1865,
+          "haptophytes": 1,
+          "stramenopiles": 156,
+          "unresolved": 2415
+        },
+        "run": "863fdca6b1c17076b22f0e0c77cc61950b536e98f1af8965052119f3999fc348"
+      },
+      "far_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 1,
+          "animals": 29,
+          "bacteria": 1,
+          "green_plants": 2099,
+          "haptophytes": 1,
+          "stramenopiles": 156,
+          "unresolved": 2181
+        },
+        "run": "d13fc0d4c79c3e9a0ecc9a53b0453ac262148723c46cdee29558561463b239fa"
+      },
+      "far_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 1,
+          "animals": 29,
+          "bacteria": 1,
+          "green_plants": 2099,
+          "haptophytes": 1,
+          "stramenopiles": 156,
+          "unresolved": 2181
+        },
+        "run": "d13fc0d4c79c3e9a0ecc9a53b0453ac262148723c46cdee29558561463b239fa"
+      },
+      "far_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 1,
+          "animals": 29,
+          "bacteria": 1,
+          "green_plants": 2099,
+          "haptophytes": 1,
+          "stramenopiles": 156,
+          "unresolved": 2181
+        },
+        "run": "d13fc0d4c79c3e9a0ecc9a53b0453ac262148723c46cdee29558561463b239fa"
+      },
+      "near_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 1,
+          "animals": 28,
+          "bacteria": 1,
+          "green_plants": 2123,
+          "haptophytes": 1,
+          "stramenopiles": 156,
+          "unresolved": 2158
+        },
+        "run": "bada17df4499743005139220f7ea73238345c8af6e964f387ee3adb52f237701"
+      },
+      "near_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 1,
+          "animals": 28,
+          "bacteria": 1,
+          "green_plants": 2123,
+          "haptophytes": 1,
+          "stramenopiles": 156,
+          "unresolved": 2158
+        },
+        "run": "bada17df4499743005139220f7ea73238345c8af6e964f387ee3adb52f237701"
+      },
+      "near_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 1,
+          "animals": 28,
+          "bacteria": 1,
+          "green_plants": 2123,
+          "haptophytes": 1,
+          "stramenopiles": 156,
+          "unresolved": 2158
+        },
+        "run": "bada17df4499743005139220f7ea73238345c8af6e964f387ee3adb52f237701"
+      }
+    },
+    "old": {
+      "channels": {
+        "coding": 14,
+        "primary": 2310,
+        "recovery_only": 37,
+        "unresolved": 2107
+      },
+      "fasta": "c33dc4de66e5a5042334ad192834b5b4dc620d1af70a2b535b6e9bc5ec7bc128",
+      "output": "da37df4ccb5e07b1c083e608f81e35f11e1889e5d191176f9da423d68f9e5b12",
+      "profile": "a74b37a936d6586bdd45543ff9a029e24936fa9ae5dc96fc1b6b4fa8d9b11d72",
+      "queries": 4468,
+      "ranks": {
+        "class": {
+          "3166": 45,
+          "33836": 103,
+          "33849": 3,
+          "3398": 1725,
+          "40674": 12,
+          "75966": 13,
+          "unassigned": 2567
+        },
+        "family": {
+          "29202": 2,
+          "3051": 2,
+          "3065": 6,
+          "33848": 35,
+          "35461": 1,
+          "3700": 1232,
+          "9604": 4,
+          "unassigned": 3186
+        },
+        "genus": {
+          "2842": 1,
+          "3066": 1,
+          "3701": 1,
+          "3705": 3,
+          "9605": 4,
+          "unassigned": 4458
+        },
+        "order": {
+          "3042": 26,
+          "33847": 66,
+          "33851": 1,
+          "35460": 3,
+          "3699": 1278,
+          "9443": 4,
+          "unassigned": 3090
+        },
+        "phylum": {
+          "2836": 125,
+          "3041": 138,
+          "35493": 1750,
+          "7711": 15,
+          "unassigned": 2440
+        }
+      },
+      "source": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    },
+    "policy": {
+      "ancestors": "17e6a50d7074b19610b5b262efe56811b52c61b5fb7e9a5d30195fecb97be3a3",
+      "audit": "ece368345f66cb6eb7ea1239d76b205f018f461359e170d4ac8ac7997cf6b4d2",
+      "channels": {
+        "coding": 14,
+        "primary": 2310,
+        "recovery_only": 37,
+        "unresolved": 2107
+      },
+      "extension": "8241c32da8e6269e109b9778f731fd6902ddb238abd7a3ad84f4ab09439de25a",
+      "fasta": "c33dc4de66e5a5042334ad192834b5b4dc620d1af70a2b535b6e9bc5ec7bc128",
+      "output": "fa3ca017ff0d8b9d078e65bacc6ceb5fea376660eae470dcc9ef90e31143bb1d",
+      "parent": "4083f461050584cfd9f3e01d80b03463a365145a4c66c09484c7d7e1095babbe",
+      "policy": "0.11.0-dev",
+      "queries": 4468,
+      "ranks": {
+        "class": {
+          "3166": 40,
+          "33836": 89,
+          "33849": 3,
+          "3398": 1726,
+          "40674": 12,
+          "75966": 20,
+          "unassigned": 2578
+        },
+        "family": {
+          "29202": 1,
+          "3065": 4,
+          "33848": 24,
+          "35461": 9,
+          "3700": 1315,
+          "9604": 4,
+          "unassigned": 3111
+        },
+        "genus": {
+          "2842": 1,
+          "3701": 22,
+          "unassigned": 4445
+        },
+        "order": {
+          "3042": 22,
+          "33847": 55,
+          "33851": 1,
+          "35460": 13,
+          "3699": 1362,
+          "9443": 4,
+          "unassigned": 3011
+        },
+        "phylum": {
+          "2836": 116,
+          "3041": 135,
+          "35493": 1749,
+          "7711": 15,
+          "unassigned": 2453
+        }
+      },
+      "source": "8bf97700822341ceebf2d28c503db521123e580ed6efeb11e2c1eb0a3f79391b",
+      "split": "91675594ac8ebaf0aa8903797396cbd3409964ebbdd22ec90970185ca3853214",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    }
+  },
+  {
+    "evidence": {
+      "output": "bbccbef959e506cb899aa8eeb553bf07cf850fd4154b189dec425335c37ad72f",
+      "parent": "bc1c1aa6856758f6e2a64a7dbd8b0c61f481678d053d6b7ff2fe8d8650bda34e",
+      "source": "534051de954167b39f14308232d0c30f8ab6c4d6c91299338c8d113373c5eee1"
+    },
+    "modes": {
+      "base_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 38,
+          "bacteria": 1,
+          "green_plants": 1887,
+          "haptophytes": 1,
+          "stramenopiles": 135,
+          "unresolved": 2403
+        },
+        "run": "cf93a4e255050b06d6b954c4fa94d6879186ca6733c70e9a5009f5f17855ff28"
+      },
+      "base_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 38,
+          "bacteria": 1,
+          "green_plants": 1887,
+          "haptophytes": 1,
+          "stramenopiles": 135,
+          "unresolved": 2403
+        },
+        "run": "cf93a4e255050b06d6b954c4fa94d6879186ca6733c70e9a5009f5f17855ff28"
+      },
+      "base_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 38,
+          "bacteria": 1,
+          "green_plants": 1887,
+          "haptophytes": 1,
+          "stramenopiles": 135,
+          "unresolved": 2403
+        },
+        "run": "cf93a4e255050b06d6b954c4fa94d6879186ca6733c70e9a5009f5f17855ff28"
+      },
+      "far_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 37,
+          "bacteria": 1,
+          "green_plants": 2104,
+          "haptophytes": 1,
+          "stramenopiles": 135,
+          "unresolved": 2187
+        },
+        "run": "029523aeb3fbf752dfa92ae2ece59f121a267f59a196552330944bd0b718ef6b"
+      },
+      "far_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 37,
+          "bacteria": 1,
+          "green_plants": 2104,
+          "haptophytes": 1,
+          "stramenopiles": 135,
+          "unresolved": 2187
+        },
+        "run": "029523aeb3fbf752dfa92ae2ece59f121a267f59a196552330944bd0b718ef6b"
+      },
+      "far_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 37,
+          "bacteria": 1,
+          "green_plants": 2104,
+          "haptophytes": 1,
+          "stramenopiles": 135,
+          "unresolved": 2187
+        },
+        "run": "029523aeb3fbf752dfa92ae2ece59f121a267f59a196552330944bd0b718ef6b"
+      },
+      "near_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 37,
+          "bacteria": 1,
+          "green_plants": 2140,
+          "haptophytes": 1,
+          "stramenopiles": 135,
+          "unresolved": 2151
+        },
+        "run": "b96e23b802f2a0b5ee876cb9650a3d6cdd0f93114df92a3d354041a53a3f3a1f"
+      },
+      "near_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 37,
+          "bacteria": 1,
+          "green_plants": 2140,
+          "haptophytes": 1,
+          "stramenopiles": 135,
+          "unresolved": 2151
+        },
+        "run": "b96e23b802f2a0b5ee876cb9650a3d6cdd0f93114df92a3d354041a53a3f3a1f"
+      },
+      "near_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 3,
+          "animals": 37,
+          "bacteria": 1,
+          "green_plants": 2140,
+          "haptophytes": 1,
+          "stramenopiles": 135,
+          "unresolved": 2151
+        },
+        "run": "b96e23b802f2a0b5ee876cb9650a3d6cdd0f93114df92a3d354041a53a3f3a1f"
+      }
+    },
+    "old": {
+      "channels": {
+        "coding": 12,
+        "primary": 2317,
+        "recovery_only": 42,
+        "unresolved": 2097
+      },
+      "fasta": "b3fbf885abf7950fcec3fee0712f5c4da638dd7443ab10c10a6cd457dc2ed2e8",
+      "output": "9095aff5897e74829787d2efd509ba2c432b90c6df47c60ea0e2928946b02d2c",
+      "profile": "3d4ee57d9e26f73260192bb1aad1360ac3d83497c0e6c7fd9995d7cfd1a48af6",
+      "queries": 4468,
+      "ranks": {
+        "class": {
+          "2864": 2,
+          "2870": 1,
+          "3166": 48,
+          "33836": 87,
+          "33849": 1,
+          "3398": 1720,
+          "40674": 22,
+          "75966": 11,
+          "unassigned": 2576
+        },
+        "family": {
+          "10066": 1,
+          "29202": 6,
+          "3051": 1,
+          "3065": 6,
+          "33848": 19,
+          "3700": 1197,
+          "9604": 6,
+          "unassigned": 3232
+        },
+        "genus": {
+          "3705": 2,
+          "9605": 4,
+          "unassigned": 4462
+        },
+        "order": {
+          "3042": 31,
+          "33847": 53,
+          "35460": 2,
+          "3699": 1238,
+          "89954": 1,
+          "9443": 9,
+          "9989": 1,
+          "unassigned": 3133
+        },
+        "phylum": {
+          "1224": 1,
+          "2836": 106,
+          "3041": 135,
+          "35493": 1742,
+          "7711": 28,
+          "unassigned": 2456
+        }
+      },
+      "source": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    },
+    "policy": {
+      "ancestors": "b6e909510a997b885aee6c6800fc33593822379a248bbf195b77adcfbb48b55c",
+      "audit": "09276119efabe693b801dc4b3e5ba8826a05af55056b40f90f6229bb246977de",
+      "channels": {
+        "coding": 12,
+        "primary": 2317,
+        "recovery_only": 42,
+        "unresolved": 2097
+      },
+      "extension": "8241c32da8e6269e109b9778f731fd6902ddb238abd7a3ad84f4ab09439de25a",
+      "fasta": "b3fbf885abf7950fcec3fee0712f5c4da638dd7443ab10c10a6cd457dc2ed2e8",
+      "output": "b1c80038074e4d109150e6c03c18c40a5e8e3ea2ceb91c1626337bd24c228ee5",
+      "parent": "bc1c1aa6856758f6e2a64a7dbd8b0c61f481678d053d6b7ff2fe8d8650bda34e",
+      "policy": "0.11.0-dev",
+      "queries": 4468,
+      "ranks": {
+        "class": {
+          "2864": 2,
+          "2870": 1,
+          "3166": 40,
+          "33836": 72,
+          "33849": 1,
+          "3398": 1718,
+          "40674": 22,
+          "75966": 22,
+          "unassigned": 2590
+        },
+        "family": {
+          "29202": 4,
+          "3065": 4,
+          "33848": 10,
+          "35461": 8,
+          "3700": 1285,
+          "9604": 6,
+          "unassigned": 3151
+        },
+        "genus": {
+          "3701": 20,
+          "unassigned": 4448
+        },
+        "order": {
+          "3042": 23,
+          "33847": 44,
+          "35460": 15,
+          "3699": 1316,
+          "9443": 9,
+          "9989": 1,
+          "unassigned": 3060
+        },
+        "phylum": {
+          "1224": 1,
+          "2836": 94,
+          "3041": 130,
+          "35493": 1742,
+          "7711": 28,
+          "unassigned": 2473
+        }
+      },
+      "source": "8bf97700822341ceebf2d28c503db521123e580ed6efeb11e2c1eb0a3f79391b",
+      "split": "0e0957c2fb5c005c51d9d8319e7162b19d57021db794f8499974aac2de5dc2b5",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    }
+  },
+  {
+    "evidence": {
+      "output": "0ae50edaee7a1c76ccd763e0d12c11b64882dd3d871b79f3f340dbd5c4372ec4",
+      "parent": "d4aa54d24cbf7f245a56d98783bfbb357747accbae44970e17c91d063a5bb583",
+      "source": "534051de954167b39f14308232d0c30f8ab6c4d6c91299338c8d113373c5eee1"
+    },
+    "modes": {
+      "base_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 2,
+          "animals": 32,
+          "bacteria": 2,
+          "green_plants": 1856,
+          "stramenopiles": 156,
+          "unresolved": 2420
+        },
+        "run": "c55600faeb70918f21c15e8063ba84546bbedcdd79c29355d282d514212b5ef6"
+      },
+      "base_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 2,
+          "animals": 32,
+          "bacteria": 2,
+          "green_plants": 1856,
+          "stramenopiles": 156,
+          "unresolved": 2420
+        },
+        "run": "c55600faeb70918f21c15e8063ba84546bbedcdd79c29355d282d514212b5ef6"
+      },
+      "base_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 2,
+          "animals": 32,
+          "bacteria": 2,
+          "green_plants": 1856,
+          "stramenopiles": 156,
+          "unresolved": 2420
+        },
+        "run": "c55600faeb70918f21c15e8063ba84546bbedcdd79c29355d282d514212b5ef6"
+      },
+      "far_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 2,
+          "animals": 32,
+          "bacteria": 1,
+          "green_plants": 2080,
+          "stramenopiles": 156,
+          "unresolved": 2197
+        },
+        "run": "17b92b8e83164a016b5449a0be198f1e212460f652bc7c5081158c0ec5a3ddb5"
+      },
+      "far_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 2,
+          "animals": 32,
+          "bacteria": 1,
+          "green_plants": 2080,
+          "stramenopiles": 156,
+          "unresolved": 2197
+        },
+        "run": "17b92b8e83164a016b5449a0be198f1e212460f652bc7c5081158c0ec5a3ddb5"
+      },
+      "far_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 2,
+          "animals": 32,
+          "bacteria": 1,
+          "green_plants": 2080,
+          "stramenopiles": 156,
+          "unresolved": 2197
+        },
+        "run": "17b92b8e83164a016b5449a0be198f1e212460f652bc7c5081158c0ec5a3ddb5"
+      },
+      "near_exploratory": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 2,
+          "animals": 31,
+          "bacteria": 1,
+          "green_plants": 2108,
+          "stramenopiles": 156,
+          "unresolved": 2170
+        },
+        "run": "2580f731b8f5a4e4f532314a22c2f47de2c515a734109ecbb7a6ddc3c9e412a5"
+      },
+      "near_green_plants": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 2,
+          "animals": 31,
+          "bacteria": 1,
+          "green_plants": 2108,
+          "stramenopiles": 156,
+          "unresolved": 2170
+        },
+        "run": "2580f731b8f5a4e4f532314a22c2f47de2c515a734109ecbb7a6ddc3c9e412a5"
+      },
+      "near_stramenopiles": {
+        "checked": 4468,
+        "lineages": {
+          "alveolates": 2,
+          "animals": 31,
+          "bacteria": 1,
+          "green_plants": 2108,
+          "stramenopiles": 156,
+          "unresolved": 2170
+        },
+        "run": "2580f731b8f5a4e4f532314a22c2f47de2c515a734109ecbb7a6ddc3c9e412a5"
+      }
+    },
+    "old": {
+      "channels": {
+        "coding": 16,
+        "primary": 2298,
+        "recovery_only": 41,
+        "unresolved": 2113
+      },
+      "fasta": "b91cfffcd4c7956fe1934038729b0cdd6ac3c72d9edb9ba873da3266092aac0d",
+      "output": "caf65100da15ca26ce0e78dfc3d95da174cdcb51ec0894ac74b07fdc6b3ff784",
+      "profile": "e29d48caba69677be4b7c614f6c18372477830b318cea38dc5cf3564daa81486",
+      "queries": 4468,
+      "ranks": {
+        "class": {
+          "28216": 1,
+          "2864": 1,
+          "3166": 43,
+          "33836": 103,
+          "3398": 1681,
+          "40674": 16,
+          "75966": 8,
+          "unassigned": 2615
+        },
+        "family": {
+          "10066": 1,
+          "29202": 4,
+          "3051": 1,
+          "3065": 1,
+          "33848": 30,
+          "3700": 1179,
+          "9604": 6,
+          "unassigned": 3246
+        },
+        "genus": {
+          "10114": 1,
+          "2842": 4,
+          "3701": 1,
+          "3705": 2,
+          "9605": 6,
+          "unassigned": 4454
+        },
+        "order": {
+          "3042": 26,
+          "33847": 66,
+          "35460": 2,
+          "3699": 1222,
+          "38820": 1,
+          "80840": 1,
+          "89954": 1,
+          "9443": 6,
+          "9989": 1,
+          "unassigned": 3142
+        },
+        "phylum": {
+          "1224": 1,
+          "2836": 124,
+          "3041": 109,
+          "35493": 1705,
+          "7711": 25,
+          "unassigned": 2504
+        }
+      },
+      "source": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    },
+    "policy": {
+      "ancestors": "9fdc00b7df9b633a8737cbda1da5a609ddb4866fdc563162dd962db5dde86a84",
+      "audit": "3c1527c7184c906c8a60a3cb4b09a9041cb2a9ac915e082a29a4fb38ac79f771",
+      "channels": {
+        "coding": 16,
+        "primary": 2298,
+        "recovery_only": 41,
+        "unresolved": 2113
+      },
+      "extension": "8241c32da8e6269e109b9778f731fd6902ddb238abd7a3ad84f4ab09439de25a",
+      "fasta": "b91cfffcd4c7956fe1934038729b0cdd6ac3c72d9edb9ba873da3266092aac0d",
+      "output": "ec95459f7e3813b1ada4006ad3de71b2762cb261fd1a5268eeca9eaa4b27f951",
+      "parent": "d4aa54d24cbf7f245a56d98783bfbb357747accbae44970e17c91d063a5bb583",
+      "policy": "0.11.0-dev",
+      "queries": 4468,
+      "ranks": {
+        "class": {
+          "28216": 1,
+          "2864": 1,
+          "3166": 35,
+          "33836": 86,
+          "3398": 1680,
+          "40674": 16,
+          "75966": 9,
+          "unassigned": 2640
+        },
+        "family": {
+          "10066": 1,
+          "29202": 3,
+          "3065": 1,
+          "33848": 22,
+          "35461": 2,
+          "3700": 1256,
+          "9604": 6,
+          "unassigned": 3177
+        },
+        "genus": {
+          "2842": 1,
+          "3701": 24,
+          "unassigned": 4443
+        },
+        "order": {
+          "3042": 24,
+          "33847": 51,
+          "35460": 5,
+          "3699": 1301,
+          "80840": 1,
+          "9443": 6,
+          "9989": 1,
+          "unassigned": 3079
+        },
+        "phylum": {
+          "1224": 1,
+          "2836": 112,
+          "3041": 108,
+          "35493": 1704,
+          "7711": 25,
+          "unassigned": 2518
+        }
+      },
+      "source": "8bf97700822341ceebf2d28c503db521123e580ed6efeb11e2c1eb0a3f79391b",
+      "split": "ba109b13aba05711eba94ae024b8bda0a01ca76f29b6200ec49df470d66b4821",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    }
+  }
+]

@@ -1,0 +1,51 @@
+assembly	taxid	organism	sample	url	role	genus	family	class
+GCA_964200065.2	2880	Ectocarpus siliculosus	SAMEA115803481	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/065/GCA_964200065.2_PHAEEsilM_V1.2/	base	2879	2878	2870
+GCA_059731515.1	267566	Skeletonema dohrnii	SAMD00735307	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/515/GCA_059731515.1_SDAri07_1.0/	base	2842	33848	33836
+GCA_019650175.1	51714	Volvox africanus	SAMD00239601	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/019/650/175/GCA_019650175.1_Vafri_1.0/	base	3066	3065	3166
+GCA_013187285.2	29204	Cyclotella cryptica	SAMN14906635	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/187/285/GCA_013187285.2_UArk_CyCryp_3/	base	29203	1365474	33836
+GCA_963575595.1	1274662	Coccomyxa viridis	SAMEA114332992	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/963/575/595/GCA_963575595.1_GTX0488_nuclear_assembly/	base	41891	35472	75966
+GCA_000341285.1	130081	Galdieria sulphuraria	SAMN00011278	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/341/285/GCA_000341285.1_ASM34128v1/	base	83373	3039359	2797
+GCF_000002595.2	3055	Chlamydomonas reinhardtii		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/595/GCF_000002595.2_Chlamydomonas_reinhardtii_v5.5/	base	3052	3051	3166
+GCA_002245835.2	3076	Chlorella sorokiniana	SAMN03890866	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/245/835/GCA_002245835.2_Chlorella_sorokiniana_2.0/	base	3071	35461	75966
+GCF_000091205.1	280699	Cyanidioschyzon merolae strain 10D		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/205/GCF_000091205.1_ASM9120v1/	base	45156	265316	2797
+GCA_022539475.1	172961	Gracilaria domingensis	SAMN11840808	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/539/475/GCA_022539475.1_USP_GDom_1.0/	base	2774	31469	2806
+GCF_000149405.2	296543	Thalassiosira pseudonana CCMP1335		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/405/GCF_000149405.2_ASM14940v2/	base	35127	29202	33836
+GCF_000150955.2	556484	Phaeodactylum tricornutum CCAP 1055/1		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/955/GCF_000150955.2_ASM15095v2/	base	2849	38749	33849
+GCA_009829735.1	2788	Pyropia yezoensis	SAMN13316713	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/829/735/GCA_009829735.1_ASM982973v1/	base	1094566	31345	2797
+GCA_964200555.2	2876	Dictyota dichotoma		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/555/GCA_964200555.2_PHAEDdicM_V1.2/	base	2875	2874	2870
+GCA_964200245.2	3012	Fucus distichus		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/245/GCA_964200245.2_PHAEFdis_V1.2/	base	3011	3010	2870
+GCA_008690995.1	35688	Porphyridium purpureum		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/008/690/995/GCA_008690995.1_P_purpureum_CCMP1328_Hybrid_assembly/	base	2791	2799	2797
+GCA_964200205.2	43935	Ectocarpus fasciculatus	SAMEA115803488	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/205/GCA_964200205.2_PHAEEfasS1_V1.2/	extra	2879	2878	2870
+GCA_059731635.1	2843	Skeletonema costatum	SAMD00735305	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/635/GCA_059731635.1_SCAri12_1.0/	extra	2842	33848	33836
+GCA_059731335.1	216823	Skeletonema menzelii	SAMD00735311	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/335/GCA_059731335.1_Smen_1.0/	extra	2842	33848	33836
+GCA_019650235.1	1737510	Volvox reticuliferus	SAMD00239600	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/019/650/235/GCA_019650235.1_Vretifemale_1.0/	extra	3066	3065	3166
+GCA_036939935.2	382360	Cyclotella atomus	SAMN27511168	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/036/939/935/GCA_036939935.2_ASM3693993v2/	extra	29203	1365474	33836
+GCA_040182555.1	248742	Coccomyxa subellipsoidea	SAMN24199003	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/040/182/555/GCA_040182555.1_ASM4018255v1/	extra	41891	35472	75966
+GCA_025991245.1	83374	Galdieria partita	SAMD00436389	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/025/991/245/GCA_025991245.1_GpartN1_1.0/	extra	83373	3039359	2797
+GCF_000147415.1	554065	Chlorella variabilis		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/147/415/GCF_000147415.1_v_1.0/	extra	3071	35461	75966
+GCA_051107615.1	1539024	Scenedesmus bijugus var. obtusiusculus		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/051/107/615/GCA_051107615.1_ASM5110761v1/	extra	3087	3086	3166
+GCA_933822405.4	2856	Cylindrotheca closterium		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/933/822/405/GCA_933822405.4_Cyc-CA1.15-REFERENCE-ANNOTATED/	extra	2852	33852	33849
+GCA_964200615.2	2880	Ectocarpus siliculosus	SAMEA115094123	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/615/GCA_964200615.2_PHAEEsilF_V1.2/	query	2879	2878	2870
+GCA_964200395.2	690460	Ectocarpus crouaniorum	SAMEA115094107	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/395/GCA_964200395.2_PHAEEcroF_V1.2/	query	2879	2878	2870
+GCA_059731425.1	267566	Skeletonema dohrnii	SAMD00735308	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/425/GCA_059731425.1_SDMZ01_1.0/	query	2842	33848	33836
+GCA_030871285.1	267567	Skeletonema marinoi	SAMN35748627	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/871/285/GCA_030871285.1_GU_Smar_1.1.8/	query	2842	33848	33836
+GCA_036939815.2	29204	Cyclotella cryptica	SAMN27511177	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/036/939/815/GCA_036939815.2_ASM3693981v2/	query	29203	1365474	33836
+GCA_036940065.2	443642	Cyclotella cf. meneghiniana	SAMN27511163	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/036/940/065/GCA_036940065.2_ASM3694006v2/	query	29203	1365474	33836
+GCA_030268105.1	51714	Volvox africanus	SAMD00568193	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/268/105/GCA_030268105.1_VaThai_1.0/	query	3066	3065	3166
+GCA_000143455.1	3068	Volvox carteri f. nagariensis	SAMN02953753	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/143/455/GCA_000143455.1_v1.0/	query	3066	3065	3166
+GCA_001584585.1	33097	Gonium pectorale		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/584/585/GCA_001584585.1_ASM158458v1/	query	33096	3065	3166
+GCA_016834605.1	51695	Chlamydomonas incerta	SAMN14973062	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/834/605/GCA_016834605.1_ASM1683460v1/	query	3052	3051	3166
+GCA_016834595.1	2026947	Chlamydomonas schloesseri	SAMN14973063	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/834/595/GCA_016834595.1_ASM1683459v1/	query	3052	3051	3166
+GCA_002284615.2	3046	Dunaliella salina		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/284/615/GCA_002284615.2_Dunsal1_v._2/	query	3044	3043	3166
+GCA_964019345.2	1274662	Coccomyxa viridis	SAMEA115444281	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/019/345/GCA_964019345.2_ucCocViri1.2a/	query	41891	35472	75966
+GCA_964261555.1	1965095	Coccomyxa elongata	SAMEA115943470	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/261/555/GCA_964261555.1_Celongata_SAG216_3B_v1/	query	41891	35472	75966
+GCA_025026875.1	2649997	Chlorella ohadii	SAMN12817653	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/025/026/875/GCA_025026875.1_ASM2502687v1/	query	3071	35461	75966
+GCA_023343905.1	3077	Chlorella vulgaris		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/023/343/905/GCA_023343905.1_cvul/	query	3071	35461	75966
+GCF_000733215.1	3075	Auxenochlorella protothecoides		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/733/215/GCF_000733215.1_ASM73321v1/	query	191392	35461	75966
+GCA_024341865.1	130081	Galdieria sulphuraria	SAMD00332016	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/341/865/GCA_024341865.1_Gasu_v2/	query	83373	3039359	2797
+GCA_026122205.1	3028027	Galdieria yellowstonensis	SAMN29217978	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/122/205/GCA_026122205.1_ASM2612220v1/	query	83373	3039359	2797
+GCA_026184775.1	2771	Cyanidium caldarium		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/184/775/GCA_026184775.1_ASM2618477v1/	query	2770	265316	2797
+GCA_026122185.1	2690220	Cyanidiococcus yangmingshanensis		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/122/185/GCA_026122185.1_ASM2612218v1/	query	2759657	265316	2797
+GCA_965643895.1	2572395	Gracilaria caudata	SAMEA118776836	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/965/643/895/GCA_965643895.1_Gracilaria_caudata_female/	query	2774	31469	2806
+GCA_964200385.2	35122	Macrocystis pyrifera		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/385/GCA_964200385.2_PHAEMpyrM_V1.2/	query	35121	33636	2870
+GCA_964200175.2	309358	Saccharina latissima		https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/175/GCA_964200175.2_PHAESlatF_V1.2/	query	309357	33636	2870

@@ -1,0 +1,9 @@
+assembly	taxid	organism	url	group	sample	species
+GCA_000315625.1	905079	Guillardia theta CCMP2712	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/315/625/GCA_000315625.1_Guith1/	decoy	SAMN00116900	55529
+GCA_000151315.2	595528	Capsaspora owczarzaki ATCC 30864	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/151/315/GCA_000151315.2_C_owczarzaki_V2/	decoy	SAMN02953747	192875
+GCF_021134715.1	6669	Daphnia pulex	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/134/715/GCF_021134715.1_ASM2113471v1/	decoy	SAMN22866247	6669
+GCF_058129835.1	6082	Hydra viridissima	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/058/129/835/GCF_058129835.1_HvirCarnegie_v1/	decoy	SAMN56868874	6082
+GCA_009829735.1	2788	Pyropia yezoensis	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/829/735/GCA_009829735.1_ASM982973v1/	decoy	SAMN13316713	2788
+GCA_022539475.1	172961	Gracilaria domingensis	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/539/475/GCA_022539475.1_USP_GDom_1.0/	decoy	SAMN11840808	172961
+GCA_002245835.2	3076	Chlorella sorokiniana	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/245/835/GCA_002245835.2_Chlorella_sorokiniana_2.0/	decoy	SAMN03890866	3076
+GCA_059731335.1	216823	Skeletonema menzelii	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/335/GCA_059731335.1_Smen_1.0/	decoy	SAMD00735311	216823

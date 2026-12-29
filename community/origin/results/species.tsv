@@ -1,0 +1,13 @@
+set	organism	taxid	true	called	correct	wrong	unrepresented_congener_errors	precision_pct	recall_pct
+mix	Skeletonema costatum	2843	398	146	146	0	0	100.0	36.6834
+mix	Skeletonema dohrnii	267566	398	193	136	57	57	70.4663	34.1709
+mix	Ectocarpus crouaniorum	690460	397	23	22	1	0	95.6522	5.5416
+mix	Ectocarpus siliculosus	2880	397	20	19	1	0	95.0	4.7859
+nonexact	Skeletonema costatum	2843	389	137	137	0	0	100.0	35.2185
+nonexact	Skeletonema dohrnii	267566	368	177	120	57	57	67.7966	32.6087
+nonexact	Ectocarpus crouaniorum	690460	354	16	15	1	0	93.75	4.2373
+nonexact	Ectocarpus siliculosus	2880	301	12	11	1	0	91.6667	3.6545
+expression	Skeletonema costatum	2843	360	153	153	0	0	100.0	42.5
+expression	Skeletonema dohrnii	267566	360	122	122	0	0	100.0	33.8889
+expression	Ectocarpus crouaniorum	690460	0	0	0	0	0		
+expression	Ectocarpus siliculosus	2880	0	0	0	0	0		

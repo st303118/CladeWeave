@@ -1,0 +1,18 @@
+{
+  "overlap": {
+    "faa": [
+      "b6aada1905b87efaf5b2b"
+    ],
+    "fna": []
+  },
+  "panel": "474e0dca210ba9a4b6f3e19caf12bd29f97778af56224608ebb17908bcf6e5c7",
+  "queries": 46537,
+  "sequences": [
+    "e595a95a16e94865223d103c66f9a2099ed1a3dcae9b5722729a2edeb7452837",
+    "fdb47e6bce0ca6516c645174df97d19e3bfafb0991e767b6b8513791226a830f",
+    "508f4f14f78be3e2e6c0d8caf74f1dc72f8e271714c5e31a7f08d14d07d1fe67",
+    "15e69e298e863162eec8b535ede0e25d49ec2e3bd85a97540e05afbce0d56ff6",
+    "acbe63ae893d9ff4fe1471f51e6b5d185ac582839df1506377cf617db5514368",
+    "ebb2701825c535e8226760c9e9aaeca50de48288c1e876cc73bc63a1ccece018"
+  ]
+}

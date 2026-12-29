@@ -1,0 +1,92 @@
+{
+  "base_exploratory": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 1,
+      "amoebozoans": 2,
+      "animals": 20,
+      "bacteria": 4,
+      "fungi": 3,
+      "green_plants": 789,
+      "haptophytes": 6,
+      "stramenopiles": 1277,
+      "unresolved": 2778
+    },
+    "run": "ba282fd81f64a76a3f8fabada2901fafafedb393b56e6d2b3253d219bd9a1fa2"
+  },
+  "base_green_plants": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 1,
+      "amoebozoans": 2,
+      "animals": 20,
+      "bacteria": 4,
+      "fungi": 3,
+      "green_plants": 789,
+      "haptophytes": 6,
+      "stramenopiles": 1277,
+      "unresolved": 2778
+    },
+    "run": "ba282fd81f64a76a3f8fabada2901fafafedb393b56e6d2b3253d219bd9a1fa2"
+  },
+  "base_stramenopiles": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 1,
+      "amoebozoans": 2,
+      "animals": 20,
+      "bacteria": 4,
+      "fungi": 3,
+      "green_plants": 789,
+      "haptophytes": 6,
+      "stramenopiles": 1277,
+      "unresolved": 2778
+    },
+    "run": "ba282fd81f64a76a3f8fabada2901fafafedb393b56e6d2b3253d219bd9a1fa2"
+  },
+  "broad_exploratory": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 1,
+      "amoebozoans": 1,
+      "animals": 5,
+      "bacteria": 4,
+      "fungi": 2,
+      "green_plants": 783,
+      "haptophytes": 4,
+      "stramenopiles": 1273,
+      "unresolved": 2807
+    },
+    "run": "bb9b0d7eedfbc38428a3712ef25772b83bb8c3c05166e9d2cb3c2f3dd4086e96"
+  },
+  "broad_green_plants": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 1,
+      "amoebozoans": 1,
+      "animals": 5,
+      "bacteria": 4,
+      "fungi": 2,
+      "green_plants": 783,
+      "haptophytes": 4,
+      "stramenopiles": 1273,
+      "unresolved": 2807
+    },
+    "run": "bb9b0d7eedfbc38428a3712ef25772b83bb8c3c05166e9d2cb3c2f3dd4086e96"
+  },
+  "broad_stramenopiles": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 1,
+      "amoebozoans": 1,
+      "animals": 5,
+      "bacteria": 4,
+      "fungi": 2,
+      "green_plants": 783,
+      "haptophytes": 4,
+      "stramenopiles": 1273,
+      "unresolved": 2807
+    },
+    "run": "bb9b0d7eedfbc38428a3712ef25772b83bb8c3c05166e9d2cb3c2f3dd4086e96"
+  }
+}

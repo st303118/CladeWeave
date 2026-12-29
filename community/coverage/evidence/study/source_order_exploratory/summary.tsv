@@ -1,0 +1,3 @@
+method	baseline	contrast	eligible	tested	significant
+QL	48hr	72hr	22313	22313	0
+Wald	48hr	72hr	22313	22305	103

@@ -1,0 +1,16 @@
+channel	assignment	queries
+primary	Rhodophyta	1
+primary	alveolates	17
+primary	animals	198
+primary	bacteria	19
+primary	green_plants	27
+primary	haptophytes	30
+primary	stramenopiles	220
+recovery_only	alveolates	1
+recovery_only	animals	22
+recovery_only	bacteria	16
+recovery_only	fungi	1
+recovery_only	green_plants	2
+recovery_only	haptophytes	9
+recovery_only	stramenopiles	25
+unresolved	unresolved	4412

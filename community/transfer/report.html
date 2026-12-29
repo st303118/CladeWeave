@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public species test | Environmental RNA-seq</title><style>
+:root{color-scheme:light;--ink:#123438;--blue:#00655f;--old:#657893;--line:#d7e2de;--amber:#8d410a}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui;color:var(--ink);background:#f7faf9}main{max-width:1000px;margin:auto;padding:30px 4% 70px}
+header{border-top:6px solid var(--blue);padding:18px 0;border-bottom:1px solid var(--line)}
+h1{font:normal clamp(34px,5vw,52px)/1.1 Georgia;margin:.3em 0}p{max-width:78ch}a{color:#035d65;text-underline-offset:3px}
+h2{font:normal 28px Georgia;margin-top:1.3em}small,.small{font-size:14px}b{color:var(--blue)}
+table{border-collapse:collapse;width:100%;background:white;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{text-align:left}thead{background:#e5efec}
+div.wrap{overflow-x:auto}.bars{min-width:185px;width:35%}.bars span{display:block;height:7px;margin:3px 0;background:var(--old)}.bars span+span{background:var(--blue)}.key{display:inline-block;width:.8em;height:.8em;margin-right:6px}
+aside{border-left:3px solid var(--amber);background:#fff6ed;padding:8px 18px;margin:22px 0}
+.panel{padding:12px 0}button{border:1px solid var(--blue);border-radius:4px;padding:.6em 1em;cursor:pointer;font:inherit;background:white;color:var(--blue)}button[aria-pressed=true]{background:var(--blue);color:white}
+footer{border-top:1px solid var(--line);margin-top:32px;padding-top:18px}a{display:inline-block;margin-right:14px}
+@media print{body{background:white}main{padding:0}button{display:none}div[hidden]{display:block}.panel{break-inside:avoid}table{font-size:11px}th,td{padding:5px}}
+</style><main><header><small>ENVIRONMENTAL RNA-SEQ &nbsp; / &nbsp; PUBLIC BENCHMARK &nbsp; / &nbsp; 0.5</small>
+<h1>Recognizing unfamiliar lineages</h1>
+<p>The expanded panel assigned <b>510 more coding sequences correctly</b> at the existing confidence thresholds. It also made 20 fewer errors. The largest gain was in the brown alga <i>Dictyota dichotoma</i>.</p>
+<small>16 public species · 5 for development · 9 for confirmation in mapped groups · 2 outside the map</small></header>
+<h2>Primary calls</h2>
+<p>Focal and exploratory modes gave identical broad lineage calls across all 19,800 records. Focal mode highlighted Rhodophyta. All results below use the reserved species.</p>
+<div class="wrap"><table><thead><tr><th>Query</th><th>Correct</th><th>Errors</th><th>Recall</th><th>Precision</th></tr></thead><tbody>
+<tr><td>Full coding sequences</td><td>1,241 → 1,751</td><td>42 → 22</td><td>20.85% → 29.42%</td><td>96.73% → 98.76%</td></tr>
+<tr><td>180-base fragments</td><td>379 → 494</td><td>12 → 8</td><td>12.03% → 15.68%</td><td>96.93% → 98.41%</td></tr>
+</tbody></table></div><p class="small">Original → expanded panel. Recall is the fraction of known sequences assigned correctly. Precision is the fraction of assignments that were correct. Sequences outside the map are assessed separately.</p>
+<h2>Which species benefited?</h2><div><button aria-pressed="true" onclick="view(0)">Coding sequences</button> <button aria-pressed="false" onclick="view(1)">Short fragments</button></div>
+<p class="small"><span class="key" style="background:var(--old)"></span>Original panel &nbsp; <span class="key" style="background:var(--blue)"></span>Expanded panel &nbsp; · &nbsp; Bars show recall on a 0–100% scale.</p>
+<div class="panel" ><div class="wrap"><table><thead><tr><th>5,951 coding loci</th><th>Tested</th><th>Recall</th><th>Correct</th><th>Errors</th></tr></thead><tbody>
+<tr><td><i>Dictyota dichotoma</i></td><td>747</td><td class="bars"><span title="5.09%" style="width:5.087%"></span><span title="47.92%" style="width:47.925%"></span></td><td>38 → 358</td><td>14 → 1</td></tr>
+<tr><td><i>Cyanidium caldarium</i></td><td>361</td><td class="bars"><span title="34.35%" style="width:34.349%"></span><span title="50.42%" style="width:50.4155%"></span></td><td>124 → 182</td><td>0 → 0</td></tr>
+<tr><td><i>Nannochloropsis oceanica</i></td><td>747</td><td class="bars"><span title="6.56%" style="width:6.5596%"></span><span title="13.39%" style="width:13.3869%"></span></td><td>49 → 100</td><td>15 → 10</td></tr>
+<tr><td><i>Chrysotila haptonemofera</i></td><td>747</td><td class="bars"><span title="4.55%" style="width:4.5515%"></span><span title="10.31%" style="width:10.3079%"></span></td><td>34 → 77</td><td>3 → 5</td></tr>
+<tr><td><i>Coccomyxa subellipsoidea C-169</i></td><td>747</td><td class="bars"><span title="35.88%" style="width:35.8768%"></span><span title="37.75%" style="width:37.751%"></span></td><td>268 → 282</td><td>2 → 0</td></tr>
+<tr><td><i>Hydra viridissima</i></td><td>747</td><td class="bars"><span title="15.80%" style="width:15.7965%"></span><span title="17.67%" style="width:17.6707%"></span></td><td>118 → 132</td><td>7 → 5</td></tr>
+<tr><td><i>Chara braunii</i></td><td>747</td><td class="bars"><span title="10.58%" style="width:10.5756%"></span><span title="11.38%" style="width:11.3788%"></span></td><td>79 → 85</td><td>0 → 0</td></tr>
+<tr><td><i>Chironomus tepperi</i></td><td>747</td><td class="bars"><span title="47.52%" style="width:47.5234%"></span><span title="48.19%" style="width:48.1928%"></span></td><td>355 → 360</td><td>1 → 1</td></tr>
+<tr><td><i>Gracilaria domingensis</i></td><td>361</td><td class="bars"><span title="48.75%" style="width:48.7535%"></span><span title="48.48%" style="width:48.4765%"></span></td><td>176 → 175</td><td>0 → 0</td></tr>
+</tbody></table></div></div>
+<div class="panel" hidden><div class="wrap"><table><thead><tr><th>3,150 paired fragments</th><th>Tested</th><th>Recall</th><th>Correct</th><th>Errors</th></tr></thead><tbody>
+<tr><td><i>Dictyota dichotoma</i></td><td>350</td><td class="bars"><span title="2.29%" style="width:2.2857%"></span><span title="25.43%" style="width:25.4286%"></span></td><td>8 → 89</td><td>3 → 1</td></tr>
+<tr><td><i>Cyanidium caldarium</i></td><td>350</td><td class="bars"><span title="18.00%" style="width:18.0%"></span><span title="21.14%" style="width:21.1429%"></span></td><td>63 → 74</td><td>0 → 0</td></tr>
+<tr><td><i>Chrysotila haptonemofera</i></td><td>350</td><td class="bars"><span title="3.43%" style="width:3.4286%"></span><span title="6.00%" style="width:6.0%"></span></td><td>12 → 21</td><td>1 → 2</td></tr>
+<tr><td><i>Nannochloropsis oceanica</i></td><td>350</td><td class="bars"><span title="1.71%" style="width:1.7143%"></span><span title="3.43%" style="width:3.4286%"></span></td><td>6 → 12</td><td>6 → 3</td></tr>
+<tr><td><i>Hydra viridissima</i></td><td>350</td><td class="bars"><span title="6.57%" style="width:6.5714%"></span><span title="8.00%" style="width:8.0%"></span></td><td>23 → 28</td><td>1 → 1</td></tr>
+<tr><td><i>Chara braunii</i></td><td>350</td><td class="bars"><span title="4.86%" style="width:4.8571%"></span><span title="5.71%" style="width:5.7143%"></span></td><td>17 → 20</td><td>1 → 0</td></tr>
+<tr><td><i>Chironomus tepperi</i></td><td>350</td><td class="bars"><span title="26.00%" style="width:26.0%"></span><span title="26.57%" style="width:26.5714%"></span></td><td>91 → 93</td><td>0 → 0</td></tr>
+<tr><td><i>Gracilaria domingensis</i></td><td>350</td><td class="bars"><span title="29.14%" style="width:29.1429%"></span><span title="29.14%" style="width:29.1429%"></span></td><td>102 → 102</td><td>0 → 0</td></tr>
+<tr><td><i>Coccomyxa subellipsoidea C-169</i></td><td>350</td><td class="bars"><span title="16.29%" style="width:16.2857%"></span><span title="15.71%" style="width:15.7143%"></span></td><td>57 → 55</td><td>0 → 1</td></tr>
+</tbody></table></div></div>
+<p>The expanded panel recognized 357 of 722 red-algal coding sequences, up from 300. None of the primary red-algal calls were false in this test. Nearly all the gain came from <i>Cyanidium caldarium</i>.</p>
+<aside><strong>Recovery stays separate.</strong> Of 319 additional full coding candidates from mapped groups, 309 were correct and 10 were wrong. The corresponding counts for 272 short candidates were 265 and seven. No candidate appears in both the primary and recovery-only lists.</aside>
+<h2>Limits of a confident call</h2><p>Of 700 controls from two lineages outside the map, 49 received incorrect primary labels and nine more received recovery labels. Counting those controls in the primary comparison reduces measured precision from 98.76% to 96.10%. The classifier left all 3,150 shuffled fragments unassigned.</p>
+<p>The rare mixture contained 22 red-algal sequences in 2,101 reserved loci. The primary set recovered 13 without false red-algal calls. Only one of two additional review candidates was correct. Neither channel called Rhodophyta in the separate 700-sequence target-absent mixture.</p>
+<h2>Separate comparison with the earlier recovery method</h2><p>The two-panel rule improved recall from 26.65% to 28.23% for coding sequences and from 20.44% to 21.37% for fragments. Precision rose from 95.77% to 98.36% and from 95.13% to 98.10%, respectively. Both changes stayed positive when each of the nine species was removed in turn. The comparison reuses the same transcripts. Its counts overlap the primary calls.</p>
+<p class="small">The benchmark measures broad lineage assignment on selected coding sequences. It does not estimate species identity, expression levels or the precision of assignments in an environmental sample. Short fragments share loci with the full sequences.</p>
+<footer><a href="results/confirmation/metrics.tsv">Metrics</a><a href="results/confirmation/species.tsv">By species</a><a href="results/confirmation/channels/recovery_only.tsv">Recovery only</a><a href="results/confirmation/predictions.tsv">Predictions</a><a href="sources.tsv">NCBI assemblies</a><a href="README.md">Study design</a></footer></main>
+<script>function view(i){document.querySelectorAll('.panel').forEach((p,j)=>p.hidden=i!==j);document.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j?'true':'false'));}</script></html>

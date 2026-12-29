@@ -1,0 +1,31 @@
+use	assembly	taxid	organism	group	url
+test	GCA_022539475.1	172961	Gracilaria domingensis	Rhodophyta	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/539/475/GCA_022539475.1_USP_GDom_1.0/
+test	GCA_029953675.1	101924	Rhodosorus marinus	Rhodophyta	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/029/953/675/GCA_029953675.1_rmar_v1/
+test	GCA_026184775.1	2771	Cyanidium caldarium	Rhodophyta	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/184/775/GCA_026184775.1_ASM2618477v1/
+test	GCA_964200555.2	2876	Dictyota dichotoma	stramenopiles	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/555/GCA_964200555.2_PHAEDdicM_V1.2/
+test	GCA_933822405.4	2856	Cylindrotheca closterium	stramenopiles	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/933/822/405/GCA_933822405.4_Cyc-CA1.15-REFERENCE-ANNOTATED/
+test	GCA_037830525.2	145522	Nannochloropsis oceanica	stramenopiles	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/037/830/525/GCA_037830525.2_Noce_CCAP84910_1.0/
+test	GCA_061232385.1	35135	Chrysotila haptonemofera	haptophytes	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/061/232/385/GCA_061232385.1_Chrysotila_haptonemofera_ver1.0/
+test	GCA_026770615.1	483367	Pavlovales sp. CCMP2436	haptophytes	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/770/615/GCA_026770615.1_Pavlov2436_1/
+test	GCF_022539635.2	113505	Chironomus tepperi	animals	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/539/635/GCF_022539635.2_CSIRO-AGI_Ctep_v1/
+test	GCF_020631705.1	35525	Daphnia magna	animals	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/631/705/GCF_020631705.1_ASM2063170v1.1/
+test	GCF_058129835.1	6082	Hydra viridissima	animals	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/058/129/835/GCF_058129835.1_HvirCarnegie_v1/
+test	GCA_003427395.1	69332	Chara braunii	green_plants	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/427/395/GCA_003427395.1_Cbr_1.0/
+test	GCA_001584585.1	33097	Gonium pectorale	green_plants	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/584/585/GCA_001584585.1_ASM158458v1/
+test	GCA_000258705.1	574566	Coccomyxa subellipsoidea C-169	green_plants	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/258/705/GCA_000258705.1_Coccomyxa_subellipsoidae_v2.0/
+test	GCA_000315625.1	905079	Guillardia theta CCMP2712	outside	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/315/625/GCA_000315625.1_Guith1/
+test	GCA_000151315.2	595528	Capsaspora owczarzaki ATCC 30864	outside	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/151/315/GCA_000151315.2_C_owczarzaki_V2/
+reference	GCA_026122185.1	2690220	Cyanidiococcus yangmingshanensis	Rhodophyta	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/122/185/GCA_026122185.1_ASM2612218v1/
+reference	GCA_025991245.1	83374	Galdieria partita	Rhodophyta	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/025/991/245/GCA_025991245.1_GpartN1_1.0/
+reference	GCA_964200385.2	35122	Macrocystis pyrifera	stramenopiles	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/385/GCA_964200385.2_PHAEMpyrM_V1.2/
+reference	GCA_964200175.2	309358	Saccharina latissima	stramenopiles	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/175/GCA_964200175.2_PHAESlatF_V1.2/
+reference	GCA_900660405.1	183589	Pseudo-nitzschia multistriata	stramenopiles	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/660/405/GCA_900660405.1_ASM90066040v1/
+reference	GCA_000310025.1	2880	Ectocarpus siliculosus	stramenopiles	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/310/025/GCA_000310025.1_ASM31002v1/
+reference	GCA_918797485.2	35677	Pelagomonas calceolata	stramenopiles	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/918/797/485/GCA_918797485.2_uoPelCalc1.1/
+reference	GCA_000372725.1	280463	Emiliania huxleyi CCMP1516	haptophytes	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/372/725/GCA_000372725.1_Emiliana_huxleyi_CCMP1516_main_genome_assembly_v1.0/
+reference	GCF_032884065.1	6661	Artemia franciscana	animals	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/032/884/065/GCF_032884065.1_ASM3288406v1/
+reference	GCF_932526225.1	45351	Nematostella vectensis	animals	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/932/526/225/GCF_932526225.1_jaNemVect1.1/
+reference	GCF_007210705.1	6832	Tigriopus californicus	animals	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/210/705/GCF_007210705.1_Tcal_SD_v2.1/
+reference	GCA_000708835.1	105231	Klebsormidium nitens	green_plants	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/708/835/GCA_000708835.1_ASM70883v1/
+reference	GCA_002284615.2	3046	Dunaliella salina	green_plants	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/284/615/GCA_002284615.2_Dunsal1_v._2/
+reference	GCA_051107615.1	1539024	Scenedesmus bijugus var. obtusiusculus	green_plants	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/051/107/615/GCA_051107615.1_ASM5110761v1/

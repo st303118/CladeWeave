@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "pooled_precision": true,
+    "precision_preserved": true,
+    "recall_preserved": true,
+    "common_precision": true,
+    "rare_precision": true,
+    "rare_support": true,
+    "no_absent_false_calls": true,
+    "mode_agreement": true,
+    "no_recovery_overlap": true,
+    "species_2843": false,
+    "species_267566": false,
+    "species_690460": false,
+    "species_2880": false
+  },
+  "passed": false,
+  "protocol": "a0af63ea6f0485810d64be79a8924c95412ecf2e80e8385e9b503a3a89abae09",
+  "origin": "c27efe5bcafdfc4360bf032f1bc1a2e7d3f83bc0ae4826d93d64fad986c2f522",
+  "outputs": {
+    "metrics.tsv": "823ded38de2b4536380d4b4fe185ba5025f1cb9d8d0ac2806e1d65503a4cb11c",
+    "predictions.tsv": "0b461240a06e0c8e5dfde0bd190c260b50ed0e61f734ca43a77ee3cd33331b35",
+    "recovery_only.tsv": "ceda3f7a94cc35d292d983bc12c26522f52a5b17ff5cde77bbb84ab157dcfa1f",
+    "focal.tsv": "544e16a41e4bc8b977cad2db42772785c276a2d99eab1dc7d23f8f89b417488f",
+    "species.tsv": "59d9c0a681e388c0a4b3972db36e2a074ca7daf3e3984eafa80aeab70bcbf1b0"
+  }
+}

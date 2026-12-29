@@ -1,0 +1,182 @@
+{
+  "binding": {
+    "classifier": "d7174a117d8d6799a582dd1a4470db1f7819e8a9d30e405b869cebf5960916f3",
+    "first": {
+      "metadata": "f8c0b20f4b1174c8197beb8eaa073957904a3d5269c14554d5bab4be956c878d",
+      "reference": "b56cc9f70ffabcd5d2ed3c5f4d41204b2d7b8fa604df445e5207b1c4c9d7b132"
+    },
+    "gate": "d58147d1e81bfd85e59f038c659bc0febd62cd1627d643de9e233bc371ee57a5",
+    "second": {
+      "metadata": "c703db9be88546d83ebd38e593808c88be1d0d24759c4e81b4f6becc6ee5d556",
+      "reference": "8ccbe384db5aa32b4d73263014ff0444da50d112b35c1c56505af7f92ffc79c0"
+    }
+  },
+  "calibration_query": "84a4f844a3bdc8faa39a76e19f151ca1e669f02a9fee28911b2f086b5fff1080",
+  "counts": {
+    "first": {
+      "145522": {
+        "correct": 18,
+        "eligible": false,
+        "negative": 0,
+        "positive": 240,
+        "wrong": 0
+      },
+      "216823": {
+        "correct": 0,
+        "eligible": false,
+        "negative": 960,
+        "positive": 240,
+        "wrong": 0
+      },
+      "2511165": {
+        "correct": 0,
+        "eligible": false,
+        "negative": 0,
+        "positive": 0,
+        "wrong": 0
+      },
+      "267566": {
+        "correct": 1,
+        "eligible": false,
+        "negative": 960,
+        "positive": 240,
+        "wrong": 0
+      },
+      "2843": {
+        "correct": 1,
+        "eligible": false,
+        "negative": 960,
+        "positive": 240,
+        "wrong": 0
+      },
+      "2880": {
+        "correct": 62,
+        "eligible": true,
+        "negative": 480,
+        "positive": 240,
+        "wrong": 0
+      },
+      "361072": {
+        "correct": 0,
+        "eligible": false,
+        "negative": 480,
+        "positive": 240,
+        "wrong": 0
+      },
+      "3702": {
+        "correct": 80,
+        "eligible": true,
+        "negative": 480,
+        "positive": 240,
+        "wrong": 0
+      },
+      "43935": {
+        "correct": 41,
+        "eligible": true,
+        "negative": 480,
+        "positive": 240,
+        "wrong": 0
+      },
+      "44689": {
+        "correct": 0,
+        "eligible": false,
+        "negative": 480,
+        "positive": 239,
+        "wrong": 0
+      },
+      "59689": {
+        "correct": 5,
+        "eligible": false,
+        "negative": 480,
+        "positive": 240,
+        "wrong": 68
+      }
+    },
+    "screened": {
+      "145522": {
+        "correct": 18,
+        "eligible": false,
+        "negative": 0,
+        "positive": 240,
+        "wrong": 0
+      },
+      "216823": {
+        "correct": 0,
+        "eligible": false,
+        "negative": 960,
+        "positive": 240,
+        "wrong": 0
+      },
+      "2511165": {
+        "correct": 0,
+        "eligible": false,
+        "negative": 0,
+        "positive": 0,
+        "wrong": 0
+      },
+      "267566": {
+        "correct": 1,
+        "eligible": false,
+        "negative": 960,
+        "positive": 240,
+        "wrong": 0
+      },
+      "2843": {
+        "correct": 1,
+        "eligible": false,
+        "negative": 960,
+        "positive": 240,
+        "wrong": 0
+      },
+      "2880": {
+        "correct": 50,
+        "eligible": true,
+        "negative": 480,
+        "positive": 240,
+        "wrong": 0
+      },
+      "361072": {
+        "correct": 0,
+        "eligible": false,
+        "negative": 480,
+        "positive": 240,
+        "wrong": 0
+      },
+      "3702": {
+        "correct": 118,
+        "eligible": true,
+        "negative": 480,
+        "positive": 240,
+        "wrong": 0
+      },
+      "43935": {
+        "correct": 62,
+        "eligible": true,
+        "negative": 480,
+        "positive": 240,
+        "wrong": 0
+      },
+      "44689": {
+        "correct": 0,
+        "eligible": false,
+        "negative": 480,
+        "positive": 239,
+        "wrong": 0
+      },
+      "59689": {
+        "correct": 31,
+        "eligible": false,
+        "negative": 480,
+        "positive": 240,
+        "wrong": 88
+      }
+    }
+  },
+  "excluded_training_ids": [
+    "qf05e6558d1b4f1c3e54e6453"
+  ],
+  "minimum_absent_congeners": 200,
+  "minimum_correct": 20,
+  "tested": "2a63fea8ecb9a87b3f1695d141a8aaf24538252ee3a90a494e42a1bd1ed0246b",
+  "truth": "bb4109be6ea9044ce805499db0c36a788a58b74af2dc92f28ab2e5c281a306bb"
+}

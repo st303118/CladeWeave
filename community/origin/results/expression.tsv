@@ -1,0 +1,17 @@
+group	panel	mask	condition	set_size	total_tests	planted	tested_changes	calls	correct	false	FDP	recall	conditional_recall	direction	false_trials	recurring_null_hits
+diatom	complete	classified	response	153	612	288	122	123	116	7	0.056911	0.402778	0.95082	1.0	3	0
+diatom	complete	classified	shift	153	612	0	0	0	0	0					0	0
+diatom	complete	known	response	360	1440	288	288	289	272	17	0.058824	0.944444	0.944444	1.0	4	0
+diatom	complete	known	shift	360	1440	0	0	1	0	1	1.0				1	0
+diatom	initial	classified	response	153	612	288	122	199	102	97	0.487437	0.354167	0.836066	0.970588	4	0
+diatom	initial	classified	shift	153	612	0	0	121	0	121	1.0				4	2
+diatom	initial	known	response	360	1440	288	288	405	256	149	0.367901	0.888889	0.888889	0.976562	4	2
+diatom	initial	known	shift	360	1440	0	0	165	0	165	1.0				4	3
+diatom	realized	known	response	360	1440	288	288	289	272	17	0.058824	0.944444	0.944444	1.0	4	0
+diatom	realized	known	shift	360	1440	0	0	1	0	1	1.0				1	0
+red	complete	classified	response	190	760	192	154	156	143	13	0.083333	0.744792	0.928571	1.0	3	0
+red	complete	classified	shift	190	760	0	0	0	0	0					0	0
+red	complete	known	response	240	960	192	192	194	181	13	0.06701	0.942708	0.942708	1.0	4	0
+red	complete	known	shift	240	960	0	0	0	0	0					0	0
+red	realized	known	response	240	960	192	192	194	181	13	0.06701	0.942708	0.942708	1.0	4	0
+red	realized	known	shift	240	960	0	0	0	0	0					0	0

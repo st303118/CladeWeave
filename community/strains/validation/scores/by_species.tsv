@@ -1,0 +1,67 @@
+rule	species	name	n	called	correct	wrong	precision	recall	passed
+first	145522	Nannochloropsis oceanica	240	20	20	0	1.0	0.083333	0
+first	216823	Skeletonema menzelii	240	0	0	0	NA	0.0	0
+first	2511165	Nannochloropsis salina CCMP1776	0	0	0	0	NA	NA	1
+first	267566	Skeletonema dohrnii	240	4	4	0	1.0	0.016667	0
+first	2843	Skeletonema costatum	240	3	3	0	1.0	0.0125	0
+first	2880	Ectocarpus siliculosus	240	69	69	0	1.0	0.2875	0
+first	361072	Dictyostelium citrinum	240	2	2	0	1.0	0.008333	0
+first	3702	Arabidopsis thaliana	240	79	79	0	1.0	0.329167	0
+first	43935	Ectocarpus fasciculatus	240	42	42	0	1.0	0.175	0
+first	44689	Dictyostelium discoideum	240	0	0	0	NA	0.0	0
+first	59689	Arabidopsis lyrata	240	62	9	53	0.145161	0.0375	0
+second	145522	Nannochloropsis oceanica	240	20	20	0	1.0	0.083333	0
+second	216823	Skeletonema menzelii	240	0	0	0	NA	0.0	0
+second	2511165	Nannochloropsis salina CCMP1776	0	0	0	0	NA	NA	1
+second	267566	Skeletonema dohrnii	240	4	4	0	1.0	0.016667	0
+second	2843	Skeletonema costatum	240	3	3	0	1.0	0.0125	0
+second	2880	Ectocarpus siliculosus	240	0	0	0	NA	0.0	0
+second	361072	Dictyostelium citrinum	240	0	0	0	NA	0.0	0
+second	3702	Arabidopsis thaliana	240	120	120	0	1.0	0.5	1
+second	43935	Ectocarpus fasciculatus	240	44	44	0	1.0	0.183333	0
+second	44689	Dictyostelium discoideum	240	0	0	0	NA	0.0	0
+second	59689	Arabidopsis lyrata	240	57	12	45	0.210526	0.05	0
+union	145522	Nannochloropsis oceanica	240	20	20	0	1.0	0.083333	0
+union	216823	Skeletonema menzelii	240	0	0	0	NA	0.0	0
+union	2511165	Nannochloropsis salina CCMP1776	0	0	0	0	NA	NA	1
+union	267566	Skeletonema dohrnii	240	4	4	0	1.0	0.016667	0
+union	2843	Skeletonema costatum	240	3	3	0	1.0	0.0125	0
+union	2880	Ectocarpus siliculosus	240	69	69	0	1.0	0.2875	0
+union	361072	Dictyostelium citrinum	240	2	2	0	1.0	0.008333	0
+union	3702	Arabidopsis thaliana	240	130	130	0	1.0	0.541667	1
+union	43935	Ectocarpus fasciculatus	240	57	57	0	1.0	0.2375	0
+union	44689	Dictyostelium discoideum	240	0	0	0	NA	0.0	0
+union	59689	Arabidopsis lyrata	240	86	15	71	0.174419	0.0625	0
+screened	145522	Nannochloropsis oceanica	240	20	20	0	1.0	0.083333	0
+screened	216823	Skeletonema menzelii	240	0	0	0	NA	0.0	0
+screened	2511165	Nannochloropsis salina CCMP1776	0	0	0	0	NA	NA	1
+screened	267566	Skeletonema dohrnii	240	4	4	0	1.0	0.016667	0
+screened	2843	Skeletonema costatum	240	3	3	0	1.0	0.0125	0
+screened	2880	Ectocarpus siliculosus	240	59	59	0	1.0	0.245833	0
+screened	361072	Dictyostelium citrinum	240	1	1	0	1.0	0.004167	0
+screened	3702	Arabidopsis thaliana	240	115	115	0	1.0	0.479167	0
+screened	43935	Ectocarpus fasciculatus	240	57	57	0	1.0	0.2375	0
+screened	44689	Dictyostelium discoideum	240	0	0	0	NA	0.0	0
+screened	59689	Arabidopsis lyrata	240	120	34	86	0.283333	0.141667	0
+checked_first	145522	Nannochloropsis oceanica	240	0	0	0	NA	0.0	0
+checked_first	216823	Skeletonema menzelii	240	0	0	0	NA	0.0	0
+checked_first	2511165	Nannochloropsis salina CCMP1776	0	0	0	0	NA	NA	1
+checked_first	267566	Skeletonema dohrnii	240	0	0	0	NA	0.0	0
+checked_first	2843	Skeletonema costatum	240	0	0	0	NA	0.0	0
+checked_first	2880	Ectocarpus siliculosus	240	69	69	0	1.0	0.2875	0
+checked_first	361072	Dictyostelium citrinum	240	0	0	0	NA	0.0	0
+checked_first	3702	Arabidopsis thaliana	240	79	79	0	1.0	0.329167	0
+checked_first	43935	Ectocarpus fasciculatus	240	42	42	0	1.0	0.175	0
+checked_first	44689	Dictyostelium discoideum	240	0	0	0	NA	0.0	0
+checked_first	59689	Arabidopsis lyrata	240	0	0	0	NA	0.0	0
+checked_multi	145522	Nannochloropsis oceanica	240	0	0	0	NA	0.0	0
+checked_multi	216823	Skeletonema menzelii	240	0	0	0	NA	0.0	0
+checked_multi	2511165	Nannochloropsis salina CCMP1776	0	0	0	0	NA	NA	1
+checked_multi	267566	Skeletonema dohrnii	240	0	0	0	NA	0.0	0
+checked_multi	2843	Skeletonema costatum	240	0	0	0	NA	0.0	0
+checked_multi	2880	Ectocarpus siliculosus	240	59	59	0	1.0	0.245833	0
+checked_multi	361072	Dictyostelium citrinum	240	0	0	0	NA	0.0	0
+checked_multi	3702	Arabidopsis thaliana	240	115	115	0	1.0	0.479167	0
+checked_multi	43935	Ectocarpus fasciculatus	240	57	57	0	1.0	0.2375	0
+checked_multi	44689	Dictyostelium discoideum	240	0	0	0	NA	0.0	0
+checked_multi	59689	Arabidopsis lyrata	240	0	0	0	NA	0.0	0

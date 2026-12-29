@@ -1,0 +1,7 @@
+transcript_id	length_nt	call:source_A	call:source_B	fragments:S1	fragments:S2
+tx2	6	green_algae	unresolved	2	3
+tx1	8	red_algae	red_algae	7	2
+tx3	5	red_algae	diatoms	0.5	0.2
+tx4	5	no_hit	no_hit	0	2.8
+tx5	4	mixed	green_algae	0.5	1
+tx6	4	unresolved	unresolved	0	1

@@ -1,0 +1,12 @@
+{
+  "fasta": "2ba2808f6de33a304086df0a7e9066603684d5d6f02a29ab52007bb956f6f00b",
+  "output": "445e9b03f37f0c1b25bc06e20ed252fa8ca0ed362101b73e21e60fa530f6cd1d",
+  "queries": 46537,
+  "shards": "df4fdc5c07b6af0c14749df0491d5b85de6609905b7cbed8e8aa43b2235ccd29",
+  "taxonomy": {
+    "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+    "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+    "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+  },
+  "version": "0.9.0-dev"
+}

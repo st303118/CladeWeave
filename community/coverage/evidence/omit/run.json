@@ -1,0 +1,58 @@
+{
+  "audit": "527f20eb08b09aa64a88727218555291171b5cd6851bad03c05b2c69a7830a96",
+  "channels": {
+    "coding": 32,
+    "primary": 2653,
+    "recovery_only": 381,
+    "unresolved": 16673
+  },
+  "fasta": "1682196ef5e35e5b5daad50d4d4d5a1dabc8ad893f612978abc1b1620ac90483",
+  "input": "81557b8b8e86dd993fff7935125d5ee920fea5caab13efe853439c00232579ef",
+  "output": "e3b677447b1fb38bc0ad2dc46abb89ccc1a51d6e41df3ed62ef0e55fccb4f460",
+  "parent": "13f544df42d2807d9c0ed6d049d3ab63932a97e0720ccad23fa35ea7109ad68b",
+  "policy": "0.10.0-dev",
+  "queries": 19739,
+  "ranks": {
+    "class": {
+      "2797": 244,
+      "2806": 23,
+      "2870": 472,
+      "3166": 383,
+      "33849": 26,
+      "unassigned": 18591
+    },
+    "family": {
+      "2878": 249,
+      "3039359": 176,
+      "3051": 10,
+      "3065": 26,
+      "31469": 4,
+      "unassigned": 19274
+    },
+    "genus": {
+      "2879": 179,
+      "83373": 162,
+      "unassigned": 19398
+    },
+    "order": {
+      "2877": 298,
+      "3039357": 189,
+      "3042": 170,
+      "31468": 7,
+      "unassigned": 19075
+    },
+    "phylum": {
+      "2763": 349,
+      "2836": 49,
+      "3041": 596,
+      "unassigned": 18745
+    }
+  },
+  "source": "6e404458a1492f92a31e6dd11304f90583b0bcbefcb5b4f1b79b8caf736c0964",
+  "taxonomy": {
+    "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+    "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+    "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+  },
+  "version": "0.9.0-dev"
+}

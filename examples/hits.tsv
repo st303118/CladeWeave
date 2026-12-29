@@ -1,0 +1,4 @@
+transcript_id	length_nt	target	sources
+tx1	8	red_algae	source_A;source_B
+tx2	6	red_algae	source_C
+tx3	5	red_algae	source_A

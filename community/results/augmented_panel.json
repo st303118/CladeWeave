@@ -1,0 +1,126 @@
+{
+  "base": "7d6c1d8eaf4a810931fb867f1286329e05bc3789b8b09e180bf731d5528940e5",
+  "plan": "0b23cd0b3bcfe407c36aa9cddba10bbb4013e01330ee85445423c71d5cfc58fe",
+  "sources": {
+    "GCF_000001215.4": {
+      "taxid": "7227",
+      "protein": "4bf959b02c5b4c58accb36552e30bbf77f5088713b155ef4e02f4e6edc2d9dff",
+      "cds": "3f379cec1d952f9a1c22e2b6dd9ff8eefce6da97ffb198cde93dc0a17c40da01",
+      "protein_count": 30802,
+      "cds_count": 30733
+    },
+    "GCF_000002595.2": {
+      "taxid": "3055",
+      "protein": "b13d2718dc570f7c4af147723aa44e5ebd51269d249bf005ad82acd37e84a82e",
+      "cds": "e263df526fb2bdb1a3af638dd5ec6ffb0a7915644096eb4e95041c20bc01330b",
+      "protein_count": 19527,
+      "cds_count": 19527
+    },
+    "GCF_000003195.3": {
+      "taxid": "4558",
+      "protein": "3e9a476aa627946ab6a650b0aaa3cf2ccc6392fb03adaaa6686ad02797f11ec9",
+      "cds": "7e21911e14c8f8b1c5063b231bb062085586ef43fce02a657e4a96fd06d3d44c",
+      "protein_count": 39248,
+      "cds_count": 39246
+    },
+    "GCF_000004695.1": {
+      "taxid": "352472",
+      "protein": "84d6841b234b30f202d3a73179297f6d6c7aca71643b826e9fd805cdebc99456",
+      "cds": "b9d12ebf0f195512b80bf63c937542ad8b2c2671c3dff2bb79272e28415e7b0b",
+      "protein_count": 13315,
+      "cds_count": 13304
+    },
+    "GCF_000090985.2": {
+      "taxid": "296587",
+      "protein": "c34e4ded8cc70546d016f5544096775207d1f70a5f4d9c8ef67dd40bc99c3a44",
+      "cds": "837a98846ac4004f882f185e6315ab245264b8621ad6d1ac33b433ec6382c89a",
+      "protein_count": 10137,
+      "cds_count": 10136
+    },
+    "GCF_000091205.1": {
+      "taxid": "280699",
+      "protein": "1c145732485384f30ea53c5a52b66d2025499d2537901f809a21a2d8fd366018",
+      "cds": "62eb1b63a9b3575f54030bb7a7e788a81de17d1dbdcbae0d3a79ede56f35abfc",
+      "protein_count": 4803,
+      "cds_count": 4802
+    },
+    "GCF_000092065.1": {
+      "taxid": "436017",
+      "protein": "df5fd2f637e11870becc65a1399b97e966f5de767baa21a188d3bf313ac9d884",
+      "cds": "306b2513f63107499f6d6840a706f88b78a4fe96fe4130f0862dafdf6c8a30d4",
+      "protein_count": 7603,
+      "cds_count": 7619
+    },
+    "GCF_000143455.1": {
+      "taxid": "3068",
+      "protein": "dabb49924719a2e5b3e8a16a0193ed183dc92ca1f92510dfbbcd8d15782bca99",
+      "cds": "1b9a355bdf85b1cfe7cb91543e591c05b41724a476fb89801652f664bea406d6",
+      "protein_count": 14333,
+      "cds_count": 14336
+    },
+    "GCF_000146045.2": {
+      "taxid": "559292",
+      "protein": "43b97707ae1a08a4b30c200aba6e5c39be47c674321b096478065a2400b1494e",
+      "cds": "462f7658206ed614caeb045c54f3a3fa8ee7f176a88269155de851bbb8834f6a",
+      "protein_count": 6021,
+      "cds_count": 6004
+    },
+    "GCF_000147415.1": {
+      "taxid": "554065",
+      "protein": "9aa527af6a5dd32cd804223f80001d671745772fc242055f3793186f873105d1",
+      "cds": "f72bb4caee8cf64e87c77ea29b89c859be371df8377958c52068dfdf982c26da",
+      "protein_count": 9780,
+      "cds_count": 9780
+    },
+    "GCF_000149405.2": {
+      "taxid": "296543",
+      "protein": "1adaae788c0e678083d047ac8a75a0ae1806c8b97b4002033e9e18e5736f1b97",
+      "cds": "cd6d5d22d23c55f49ead0a68798ef1a2ecb856de6c24da28c03409dc01c3409d",
+      "protein_count": 11673,
+      "cds_count": 11686
+    },
+    "GCF_000150955.2": {
+      "taxid": "556484",
+      "protein": "db9df79941e8994aa01f1aeaa5ae2d7436113a592ee75d182ea25d870adc258d",
+      "cds": "89a4d999f9796e3445371e3689019c07c77abbb8ecefeb175caddcde8b00b9ef",
+      "protein_count": 10408,
+      "cds_count": 10412
+    },
+    "GCF_000182925.2": {
+      "taxid": "367110",
+      "protein": "227ec77542eca69d2c58b547391aec10c15ff8a09593b04e857777657c92da74",
+      "cds": "0c8bc3da54f8487ab8aec7b433334f95ed753a769351d6e1dc5cd2421a85552d",
+      "protein_count": 10812,
+      "cds_count": 10809
+    },
+    "GCF_000341285.1": {
+      "taxid": "130081",
+      "protein": "3e7a6a5e098730e1842c85189d88246a204c6ebdafb3e3ce8d8232784f2de863",
+      "cds": "2f7fd066da6c051f0caa86dc50e1443198aa79dccdc926dca3fabe7a0f3fe445",
+      "protein_count": 7146,
+      "cds_count": 7143
+    },
+    "GCF_000350225.1": {
+      "taxid": "2769",
+      "protein": "ea88bed411834c6172d65e13f62d7bf3892f18b4619d896d4d0ae36968da8468",
+      "cds": "d309cdcd21c214109334c3d465b4124ee8ee14ceca07683602d0a0a5e9f6abbb",
+      "protein_count": 9807,
+      "cds_count": 9658
+    },
+    "GCF_943734735.2": {
+      "taxid": "7165",
+      "protein": "d313068722798d8158691f6490754ca5986eac8c3d7f3659ab786b37c515b60e",
+      "cds": "7207f1e14875b6af4003b8d137e56bf657d9f9c8a51358c0100fb6d48c30f11c",
+      "protein_count": 30505,
+      "cds_count": 30505
+    }
+  },
+  "base_proteins": 646681,
+  "proteins": 1039807,
+  "nucleotides": 235700,
+  "aa": "129c6aa2887bf5c10a667b6047156d1318d23321d68e5401a2101842d1e43187",
+  "nt": "059d291abfb66805798848742026d9b9c8999f5de1ad9da92743fb69433066da",
+  "extension": "26b8da179c59254e404c109f7dbe370bfbbbca3e73aab19fb33fc476a57e03c0",
+  "original_proteins": 882601,
+  "original_aa": "478b8bd9655e1ca249bdf4314233c1aec825055a15c4484a8542fa1199d8b28d"
+}

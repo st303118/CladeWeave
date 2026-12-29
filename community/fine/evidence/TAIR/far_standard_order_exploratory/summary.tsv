@@ -1,0 +1,3 @@
+method	baseline	contrast	eligible	tested	significant
+QL	water	ethanol	4812	4812	453
+Wald	water	ethanol	4812	4786	546

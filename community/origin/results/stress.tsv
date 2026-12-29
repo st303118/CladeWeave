@@ -1,0 +1,11 @@
+group	contrast	tested	planted	retained	significant	true_change	wrong_species	unchanged	negative_unchanged
+red	shift	805	0	0	0	0	0	0	0
+red	response	805	204	155	146	140	0	6	6
+dohrnii	shift	193	0	0	86	0	57	29	28
+dohrnii	response	193	0	0	90	0	57	33	33
+costatum	shift	146	0	0	0	0	0	0	0
+costatum	response	146	0	0	0	0	0	0	0
+true_dohrnii	shift	398	0	0	0	0	0	0	0
+true_dohrnii	response	398	0	0	0	0	0	0	0
+true_red	shift	1030	0	0	0	0	0	0	0
+true_red	response	1030	204	204	194	187	0	7	7

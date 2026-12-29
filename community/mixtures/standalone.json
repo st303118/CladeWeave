@@ -1,0 +1,98 @@
+{
+  "base_Rhodophyta": {
+    "checked": 14400,
+    "lineages": {
+      "Rhodophyta": 444,
+      "alveolates": 17,
+      "amoebozoans": 3,
+      "animals": 509,
+      "bacteria": 29,
+      "fungi": 4,
+      "green_plants": 922,
+      "haptophytes": 241,
+      "stramenopiles": 287,
+      "unresolved": 11944
+    },
+    "run": "31f4ad60a1c17baf01e23b936b123ea0c230469779dc3f604ff2a09cf03a8820"
+  },
+  "base_exploratory": {
+    "checked": 14400,
+    "lineages": {
+      "Rhodophyta": 444,
+      "alveolates": 17,
+      "amoebozoans": 3,
+      "animals": 509,
+      "bacteria": 29,
+      "fungi": 4,
+      "green_plants": 922,
+      "haptophytes": 241,
+      "stramenopiles": 287,
+      "unresolved": 11944
+    },
+    "run": "31f4ad60a1c17baf01e23b936b123ea0c230469779dc3f604ff2a09cf03a8820"
+  },
+  "base_stramenopiles": {
+    "checked": 14400,
+    "lineages": {
+      "Rhodophyta": 444,
+      "alveolates": 17,
+      "amoebozoans": 3,
+      "animals": 509,
+      "bacteria": 29,
+      "fungi": 4,
+      "green_plants": 922,
+      "haptophytes": 241,
+      "stramenopiles": 287,
+      "unresolved": 11944
+    },
+    "run": "31f4ad60a1c17baf01e23b936b123ea0c230469779dc3f604ff2a09cf03a8820"
+  },
+  "broad_Rhodophyta": {
+    "checked": 14400,
+    "lineages": {
+      "Rhodophyta": 428,
+      "alveolates": 17,
+      "amoebozoans": 2,
+      "animals": 628,
+      "bacteria": 22,
+      "fungi": 3,
+      "green_plants": 933,
+      "haptophytes": 259,
+      "stramenopiles": 584,
+      "unresolved": 11524
+    },
+    "run": "2b6f1dd3ea9c4efb41f6a553c5c2fbec7bb492833642d8a3cac32c93345eca83"
+  },
+  "broad_exploratory": {
+    "checked": 14400,
+    "lineages": {
+      "Rhodophyta": 428,
+      "alveolates": 17,
+      "amoebozoans": 2,
+      "animals": 628,
+      "bacteria": 22,
+      "fungi": 3,
+      "green_plants": 933,
+      "haptophytes": 259,
+      "stramenopiles": 584,
+      "unresolved": 11524
+    },
+    "run": "2b6f1dd3ea9c4efb41f6a553c5c2fbec7bb492833642d8a3cac32c93345eca83"
+  },
+  "broad_stramenopiles": {
+    "checked": 14400,
+    "lineages": {
+      "Rhodophyta": 428,
+      "alveolates": 17,
+      "amoebozoans": 2,
+      "animals": 628,
+      "bacteria": 22,
+      "fungi": 3,
+      "green_plants": 933,
+      "haptophytes": 259,
+      "stramenopiles": 584,
+      "unresolved": 11524
+    },
+    "run": "2b6f1dd3ea9c4efb41f6a553c5c2fbec7bb492833642d8a3cac32c93345eca83"
+  }
+}

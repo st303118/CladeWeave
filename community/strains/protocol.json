@@ -1,0 +1,13 @@
+{
+  "version":"0.8.0-dev",
+  "held_out":10,
+  "represented":10,
+  "two_strains":6,
+  "single_reference":4,
+  "per_source":240,
+  "queries":4880,
+  "mask":"Exclude all 20 test species and exact challenge spans from the two lineage panels. Compare two CDS panels with a different sample from each available strain. No sample may serve as a query and a reference.",
+  "rule":"Only default lineage calls qualify. Retain v0.7 calls with no close rival or conflicting species in the alternate panel. For new dual-strain candidates require a qualifying match in both CDS panels, length >=300, identity >=97% in both and >=99% in one, coverage >=90% in both, exclusive 31-base matches in all thirds across both panels with at least four in each panel and at least two shared sites. Require three shared exclusive 11-aa sites spanning both halves in one frame and no opposing exclusive DNA site. Identical sample or sequence collections cannot serve as second strains.",
+  "decision":{"min_precision_each":0.99,"min_recall_each":0.5,"min_features_for_fit":20,"bh":0.05,"automatic_species_de":false,"pass_sensitivity":"More correct assignments than first panel with no loss of observed precision and no new missing-relative or chimera errors. Require no lost correct assignments for a default change."},
+  "de":"54 libraries, 3 separate draws of effects and counts, 6 replicates per arm, baseline, absent relatives alone increased 2.5 fold, same shift plus represented responses +/-1 and +/-2 log2 fold. Compare oracle, first strain, alternate strain, two-panel union and screened joint assignments on identical Salmon estimates."
+}

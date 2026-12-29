@@ -1,0 +1,19 @@
+sample	excluded_taxid	excluded_species	queries	delta_recall_pp	delta_precision_pp
+coding	113505	Chironomus tepperi	5204	1.8255	3.5768
+coding	145522	Nannochloropsis oceanica	5204	1.691	1.9376
+coding	172961	Gracilaria domingensis	5590	1.6995	2.9501
+coding	2771	Cyanidium caldarium	5590	1.61	2.9479
+coding	2876	Dictyota dichotoma	5204	0.7302	1.3464
+coding	35135	Chrysotila haptonemofera	5204	1.7294	2.57
+coding	574566	Coccomyxa subellipsoidea C-169	5204	1.8255	3.0291
+coding	6082	Hydra viridissima	5204	1.4028	2.6399
+coding	69332	Chara braunii	5204	1.691	2.6616
+short	113505	Chironomus tepperi	2800	1.0	3.8887
+short	145522	Nannochloropsis oceanica	2800	1.0357	2.0201
+short	172961	Gracilaria domingensis	2800	1.0357	3.8291
+short	2771	Cyanidium caldarium	2800	0.8929	3.3931
+short	2876	Dictyota dichotoma	2800	0.1786	1.9669
+short	35135	Chrysotila haptonemofera	2800	1.0714	3.149
+short	574566	Coccomyxa subellipsoidea C-169	2800	1.1786	3.4913
+short	6082	Hydra viridissima	2800	0.8929	2.8581
+short	69332	Chara braunii	2800	1.0	2.6779

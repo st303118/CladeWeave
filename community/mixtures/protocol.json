@@ -1,0 +1,13 @@
+{
+  "target": "Rhodophyta",
+  "mix_n": {"common":2000,"rare":3000,"absent":2000},
+  "focal_n":{"common":1000,"rare":30,"absent":0},
+  "paired":{"mRNA":600,"CDS":600,"junction":600,"UTR":600},
+  "field":5000,
+  "primary":"expanded panel supported and corroborated only",
+  "sensitivity":"paired recovery calls only where the expanded primary abstains",
+  "comparison":"same upper tiers on original masked panel",
+  "thresholds":{"overall_precision":0.95,"common_target_precision":0.95,"rare_target_precision":0.90,"minimum_rare_calls":20,"absent_target_false_calls":0},
+  "decision":"Check primary calls only. Include out-of-map false assignments. Require no pooled precision or recall loss, exact agreement of focal and exploratory classifications, and no recovery overlap. The thresholds are screening criteria for this exercise only. Even a pass cannot establish source species or validate DE models.",
+  "assess_separately":"Compare full mRNA with CDS alone, 90-nt coding/90-nt UTR boundary and pure UTR. Field records are a stress test without known origin. Evaluate same-genus mixtures and species specificity explicitly."
+}

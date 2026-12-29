@@ -1,0 +1,27 @@
+{
+  "references": {
+    "faa": 1282661,
+    "fna": 503406
+  },
+  "source_taxon_or_exact_overlap": 0,
+  "excluded": [
+    2788,
+    3012,
+    3076,
+    3077,
+    6669,
+    35523,
+    35688,
+    43935,
+    60544,
+    81938,
+    172961,
+    483367,
+    574566,
+    595528,
+    905079
+  ],
+  "checked_peptides": 7551,
+  "checked_DNA_both_strands": 28800,
+  "panel": "efa1066780a8bd8d1889fe3649086823ba9b28466812231d8cb339dfcd7a48d2"
+}

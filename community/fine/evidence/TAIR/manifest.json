@@ -1,0 +1,352 @@
+{
+  "audits": [
+    [
+      "source",
+      "family",
+      "3700"
+    ],
+    [
+      "far_standard",
+      "family",
+      "3700"
+    ],
+    [
+      "far_fine",
+      "family",
+      "3700"
+    ],
+    [
+      "near_standard",
+      "family",
+      "3700"
+    ],
+    [
+      "near_fine",
+      "family",
+      "3700"
+    ]
+  ],
+  "code": {
+    "fit.py": "77f384fa578909f92615ab2dbfdac4bda5086d2e48cf7a8418e60581b72d6437",
+    "fit_diagnostic.py": "d0240bf95d49f4506dc7affeca0a9ff0489a1bc5dee06472006236dfc57ba9a4",
+    "lineage_de.py": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+    "lineage_fit.R": "74d5b016dc1e95703a791a72f08f2a90d76ca0c8ffa6d9a9a97f09b2e752b447",
+    "model_audit.R": "6237c4dda6c3a9d03315bfeb75f4eac6eaf69ad569b73e182d1253b6d1c152a7",
+    "protocol.json": "f4f16ad947d83c7ebb6d77a93c26ee515b356b7178d3bebfb721223965f1bb00"
+  },
+  "files": {
+    "cohort/counts.tsv": "d7ac398589d07fd455981ac3b6eeb5da754f4c82b97bfa7ee68974e0dc198220",
+    "cohort/far_fine/assignments.tsv": "28c75a0d8c5c4c4234dc2d8c566a75ebddbdad89d895696ca48feb22476d3c20",
+    "cohort/far_fine/run.json": "a8ec0ea47574013543d32f16d5e1212ba4046893a5d0aaef8a5f790c066570a7",
+    "cohort/far_standard/assignments.tsv": "f4687acaf0c71ee784e2a7c5ee80034ad1e9da21264037802c2f895d42a5fb76",
+    "cohort/far_standard/run.json": "06d57b48efa827913e6bbc2db78aa4abcf266b34558a1ceaf41930041a968653",
+    "cohort/near_fine/assignments.tsv": "40a617c4db00da63c104ebbe2558f1e3fec34c401b184740cea3b41e7e9510c7",
+    "cohort/near_fine/run.json": "98db14780aa51a67a7a4d9119e50cbc59dd72afb08d8824d5c531a5da923c225",
+    "cohort/near_standard/assignments.tsv": "8e61639a002212ca8f0a44ab3dcc981b798779f856f499b505eb88eb93d264e7",
+    "cohort/near_standard/run.json": "9dbe956eca189b16c0a92c4e854996ef2b6fb4901b2795c199790ec8bac53ac6",
+    "cohort/samples.tsv": "bd79ee9d78f1b4f8e2838cf86877c2fca32fc58bb934bdcd6405f10bbc4ecad5",
+    "cohort/sources.tsv": "da7b2f49ea0c387137a317ac93868b93df0588ed43be99ca5eff61152dac92a8",
+    "diagnostics/far_fine_family_3700.labels.tsv": "47804cc2ee032382e779e70ae16cb3e0c66adebf09d7f1b62e7d77d69ee12afa",
+    "diagnostics/far_fine_family_3700.tsv": "d3613dc87c8c2bf9f2fc007c21ca27157b168065c1396addc445b880690bbcd1",
+    "diagnostics/far_standard_family_3700.labels.tsv": "29de38e6c12e59c06dba6456b94908ef75e531cbd77a93c2080ea1a0192c5a39",
+    "diagnostics/far_standard_family_3700.tsv": "17fbaadf95733b5baf6bb76ce369bb6fda66cba03ca5548a73e888318df74bd2",
+    "diagnostics/near_fine_family_3700.labels.tsv": "bd6b1b25d68406846adc3c4d9d4d27679792914b4df507faa90b911720196416",
+    "diagnostics/near_fine_family_3700.tsv": "16868ae8e1d6f4758910697705e6b09ca49aa41d1df0c1690e3fecbc771fe5bd",
+    "diagnostics/near_standard_family_3700.labels.tsv": "3457f81d2b0de124cedec3e86828a926c2d37f049acade5ba009d826467d404d",
+    "diagnostics/near_standard_family_3700.tsv": "c333408e6fb933df2deadbe025670e3f1631d49787b53063614937ce21058797",
+    "diagnostics/source_family_3700.labels.tsv": "7742701b71874c23acad2989ca8ec45782b9a2b5e2a665b03255fcbe6dba5e37",
+    "diagnostics/source_family_3700.tsv": "0d912f6b7a018c1bfb31b01ec7cb79f1ddd298a57664ec0ee2f68616776b94ec",
+    "diagnostics/unit.tsv": "3814ee4c440d8ccba8c57d78aa1f9873118ff62fcc2a458dee1f109ad379ffd5",
+    "far_fine_family_exploratory/de.tsv": "793394dadde7041bfdd0d56f582c56bf3da0529a018462d8a1b27c7ee46f6ae7",
+    "far_fine_family_exploratory/fit/groups.tsv": "23d77e740aa2a32a280bb67cf6c31f43475082dce69e109bc41d43d8396889f9",
+    "far_fine_family_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "far_fine_family_exploratory/fit/tests.tsv": "f62f60f1f461052d297a6172f725f3bbd68083fd3358330e84b76c1cca8636ae",
+    "far_fine_family_exploratory/labels.tsv": "47804cc2ee032382e779e70ae16cb3e0c66adebf09d7f1b62e7d77d69ee12afa",
+    "far_fine_family_exploratory/run.json": "192f68cde58545a1dd620ac556a73bd64ca63db5c738ac0f74de85e36e9839d5",
+    "far_fine_family_exploratory/summary.tsv": "3d134558627d661296bd1af3d86cae24ae3913401e9c9be2fe173df101045ef6",
+    "far_fine_family_focal/de.tsv": "793394dadde7041bfdd0d56f582c56bf3da0529a018462d8a1b27c7ee46f6ae7",
+    "far_fine_family_focal/fit/groups.tsv": "23d77e740aa2a32a280bb67cf6c31f43475082dce69e109bc41d43d8396889f9",
+    "far_fine_family_focal/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "far_fine_family_focal/fit/tests.tsv": "f62f60f1f461052d297a6172f725f3bbd68083fd3358330e84b76c1cca8636ae",
+    "far_fine_family_focal/labels.tsv": "47804cc2ee032382e779e70ae16cb3e0c66adebf09d7f1b62e7d77d69ee12afa",
+    "far_fine_family_focal/run.json": "fad9219ca00d2fb5dd82a8a3e3411edf36706d92c28f6c085299d3461e2f3542",
+    "far_fine_family_focal/summary.tsv": "3d134558627d661296bd1af3d86cae24ae3913401e9c9be2fe173df101045ef6",
+    "far_fine_genus_exploratory/de.tsv": "bc968c72654b55aa37a4cbd78311510151959c756e189bf820509fad8677772b",
+    "far_fine_genus_exploratory/fit/groups.tsv": "3f26bcbbf95df6b186ed5023f8e7f72194d06b534ea3e719a3feb7c537177f4a",
+    "far_fine_genus_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "far_fine_genus_exploratory/fit/tests.tsv": "41c8da7e4a4a857a8d17180672102dc8b94a2c961e7b56518a589c69c69bf152",
+    "far_fine_genus_exploratory/labels.tsv": "c0298cf2fdf9b88d2c78d33f4c62328c13bb57be2d425d120dee00f4b561dce6",
+    "far_fine_genus_exploratory/run.json": "66ef8b2d34aca9d5dd136a14a43e9f9bc4ec7ef698fc6aba4e56da5d98a46456",
+    "far_fine_genus_exploratory/summary.tsv": "778dd880979542a4177cf66d6238aba17826d2185a65987cc0c9cd7e0c5f6660",
+    "far_fine_genus_focal/skipped.json": "e11f907e380d5e4b3fd94c00a84dfb524cad974c557af8d737a922ba2a54a5db",
+    "far_fine_order_exploratory/de.tsv": "74f2d564fa81d16956c64b67d228e034e5bf66eefe8cf9418a5d3a32605cd137",
+    "far_fine_order_exploratory/fit/groups.tsv": "cb20c9aba86cd1ed30f387fa1f5511ee5a2e61b5931f92ef9e61cfd5f748a43e",
+    "far_fine_order_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "far_fine_order_exploratory/fit/tests.tsv": "c82fe6553a660bdff57b137d8f57bd0e8b54e5b9839168f3029c3f5d4c5a15c5",
+    "far_fine_order_exploratory/labels.tsv": "27b6bef78930a93101dc53e8eb9d21632d01c6607e7cc8fd58297bd84452f651",
+    "far_fine_order_exploratory/run.json": "473a53767fd96bc98d729d803b43d3629ab41065714270057bcebb6776fe34c0",
+    "far_fine_order_exploratory/summary.tsv": "411d274d6718444366da095bfc0511d490d53fbeba4cda9e6618d18451e6c033",
+    "far_fine_order_focal/de.tsv": "74f2d564fa81d16956c64b67d228e034e5bf66eefe8cf9418a5d3a32605cd137",
+    "far_fine_order_focal/fit/groups.tsv": "cb20c9aba86cd1ed30f387fa1f5511ee5a2e61b5931f92ef9e61cfd5f748a43e",
+    "far_fine_order_focal/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "far_fine_order_focal/fit/tests.tsv": "c82fe6553a660bdff57b137d8f57bd0e8b54e5b9839168f3029c3f5d4c5a15c5",
+    "far_fine_order_focal/labels.tsv": "27b6bef78930a93101dc53e8eb9d21632d01c6607e7cc8fd58297bd84452f651",
+    "far_fine_order_focal/run.json": "874ccde0df8402fa5e1517b94745791c6554a3c225d526f74250aa44f6a9bf72",
+    "far_fine_order_focal/summary.tsv": "411d274d6718444366da095bfc0511d490d53fbeba4cda9e6618d18451e6c033",
+    "far_standard_family_exploratory/de.tsv": "ac73fa1fb2261dcb646d0a10411c384eaf63ff7ff197d1df9de3c62ab378f788",
+    "far_standard_family_exploratory/fit/groups.tsv": "4e3c212ff56d6bd8b9e71a709028a2db741a4da89870c17d4f4f66a86bc0cc9e",
+    "far_standard_family_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "far_standard_family_exploratory/fit/tests.tsv": "a43dae5c811c5e52c4f3f3610c96866a272738f209436f57e7a0b54d72f3a7a8",
+    "far_standard_family_exploratory/labels.tsv": "29de38e6c12e59c06dba6456b94908ef75e531cbd77a93c2080ea1a0192c5a39",
+    "far_standard_family_exploratory/run.json": "2dbe4626e50c738c9f28c12f9da284d14bfafc954b9893b6cb9a8d9eca361e51",
+    "far_standard_family_exploratory/summary.tsv": "0350a0d85eb89893195994d218d6476827be06483c812b7f84e0fcdc17f9fd48",
+    "far_standard_family_focal/de.tsv": "ac73fa1fb2261dcb646d0a10411c384eaf63ff7ff197d1df9de3c62ab378f788",
+    "far_standard_family_focal/fit/groups.tsv": "4e3c212ff56d6bd8b9e71a709028a2db741a4da89870c17d4f4f66a86bc0cc9e",
+    "far_standard_family_focal/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "far_standard_family_focal/fit/tests.tsv": "a43dae5c811c5e52c4f3f3610c96866a272738f209436f57e7a0b54d72f3a7a8",
+    "far_standard_family_focal/labels.tsv": "29de38e6c12e59c06dba6456b94908ef75e531cbd77a93c2080ea1a0192c5a39",
+    "far_standard_family_focal/run.json": "6c5ff685c9c1d1ff52fae63cfcc4c34d1fe017fdb13467b5bf1beb030d6d98ab",
+    "far_standard_family_focal/summary.tsv": "0350a0d85eb89893195994d218d6476827be06483c812b7f84e0fcdc17f9fd48",
+    "far_standard_genus_exploratory/de.tsv": "bc968c72654b55aa37a4cbd78311510151959c756e189bf820509fad8677772b",
+    "far_standard_genus_exploratory/fit/groups.tsv": "147aa485c22b39ed05f938e48afe39678a877341b0b3605766acf4fd790540ac",
+    "far_standard_genus_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "far_standard_genus_exploratory/fit/tests.tsv": "41c8da7e4a4a857a8d17180672102dc8b94a2c961e7b56518a589c69c69bf152",
+    "far_standard_genus_exploratory/labels.tsv": "7029bf6f899e9a5ef296a238254cd2a552dc06591edaf7cade7109e7166e7967",
+    "far_standard_genus_exploratory/run.json": "20b82123b67b1adbfbe8a514877f22bda92bfb1305a10ecbde7eaa62254245e1",
+    "far_standard_genus_exploratory/summary.tsv": "778dd880979542a4177cf66d6238aba17826d2185a65987cc0c9cd7e0c5f6660",
+    "far_standard_genus_focal/skipped.json": "e11f907e380d5e4b3fd94c00a84dfb524cad974c557af8d737a922ba2a54a5db",
+    "far_standard_order_exploratory/de.tsv": "c8504d41089de6ff6bf878ee80ae0818accdcb9b0677116367a3043282f35d4b",
+    "far_standard_order_exploratory/fit/groups.tsv": "2150dae1b31b91cf0070791e83dc957de202ac28ba34d5551f6a9e355c6d8757",
+    "far_standard_order_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "far_standard_order_exploratory/fit/tests.tsv": "b334a4c2cccf4313e97969c8992397e6f13d79e5c104e4b5bcdf25172020dfd2",
+    "far_standard_order_exploratory/labels.tsv": "bf00cf762c329f992dec0ac2faf141af1b297b039d360198e62efbe9fdf52aa4",
+    "far_standard_order_exploratory/run.json": "785273210911e627396019ebf39428a173e5ad49374f398d29a0d07651abb722",
+    "far_standard_order_exploratory/summary.tsv": "ded9ca2a6e39ebb8096f9c8d180ce327f4e173806af5d74c5b559bc3838dc9e8",
+    "far_standard_order_focal/de.tsv": "c8504d41089de6ff6bf878ee80ae0818accdcb9b0677116367a3043282f35d4b",
+    "far_standard_order_focal/fit/groups.tsv": "4fc1b3cb08a27bbbb36fd13db52b68b2a60ef59541ccace8cdb6a769cb659812",
+    "far_standard_order_focal/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "far_standard_order_focal/fit/tests.tsv": "b334a4c2cccf4313e97969c8992397e6f13d79e5c104e4b5bcdf25172020dfd2",
+    "far_standard_order_focal/labels.tsv": "2faeab2a5372cf85d960017ca93fed7761857252d8ca2e091ad032d801dff0ff",
+    "far_standard_order_focal/run.json": "bb4a78d2cbeb82dfc6f1e07bc0c7d15d898f7fd21943d525ada3a4f73ffa8881",
+    "far_standard_order_focal/summary.tsv": "ded9ca2a6e39ebb8096f9c8d180ce327f4e173806af5d74c5b559bc3838dc9e8",
+    "near_fine_family_exploratory/de.tsv": "fa89a623630f80357f23be0dd7f1b60cf84062db3a279d5e8de2e80c3d977512",
+    "near_fine_family_exploratory/fit/groups.tsv": "82057835dd117c3cc460fab6def15f08bdc1ff9e93cfb1c9688d412b46004894",
+    "near_fine_family_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_fine_family_exploratory/fit/tests.tsv": "89eed1b0aecad6b84a655befaa1a4ed64eaf3f0c7c3966dd8c40fba5223c8155",
+    "near_fine_family_exploratory/labels.tsv": "bd6b1b25d68406846adc3c4d9d4d27679792914b4df507faa90b911720196416",
+    "near_fine_family_exploratory/run.json": "39277520dfb457e1afac773e6e9226c49d3cc20d389d195e6070404589c49f23",
+    "near_fine_family_exploratory/summary.tsv": "2ed7e337d3d856530d0d66898e8d48861921f30357085fded8ac56c71411afb4",
+    "near_fine_family_focal/de.tsv": "fa89a623630f80357f23be0dd7f1b60cf84062db3a279d5e8de2e80c3d977512",
+    "near_fine_family_focal/fit/groups.tsv": "82057835dd117c3cc460fab6def15f08bdc1ff9e93cfb1c9688d412b46004894",
+    "near_fine_family_focal/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_fine_family_focal/fit/tests.tsv": "89eed1b0aecad6b84a655befaa1a4ed64eaf3f0c7c3966dd8c40fba5223c8155",
+    "near_fine_family_focal/labels.tsv": "bd6b1b25d68406846adc3c4d9d4d27679792914b4df507faa90b911720196416",
+    "near_fine_family_focal/run.json": "42172a19c854689891c769207166530cb2302e8adfd82bf376d2afd6f6e5c4b0",
+    "near_fine_family_focal/summary.tsv": "2ed7e337d3d856530d0d66898e8d48861921f30357085fded8ac56c71411afb4",
+    "near_fine_genus_exploratory/de.tsv": "ac8a3024cf8bd42154cce057e3984f9e51e9050c6f095dfe6c11e9a48c7a6784",
+    "near_fine_genus_exploratory/fit/groups.tsv": "97bb605db09e7c30a24872236e1e280760b010c95fe71dafddb0394430773cf5",
+    "near_fine_genus_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_fine_genus_exploratory/fit/tests.tsv": "efe0fc4a1026b18e91510175eb21e75dee9413eebbdb96d440044b03a9d6c30e",
+    "near_fine_genus_exploratory/labels.tsv": "8780bdb5c88511426836e0e05a04d98defaafd9e377be8c28ad5674c2bec0d19",
+    "near_fine_genus_exploratory/run.json": "1eb62fa2431bb0f547c00164f3ffb1e44d3f92d03fb0e45f64dfcf64c319ad20",
+    "near_fine_genus_exploratory/summary.tsv": "92771c3712b476d4f217968f3813b6a1bc540b6709f26b7dcc2115b9d91c844d",
+    "near_fine_genus_focal/de.tsv": "ac8a3024cf8bd42154cce057e3984f9e51e9050c6f095dfe6c11e9a48c7a6784",
+    "near_fine_genus_focal/fit/groups.tsv": "97bb605db09e7c30a24872236e1e280760b010c95fe71dafddb0394430773cf5",
+    "near_fine_genus_focal/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_fine_genus_focal/fit/tests.tsv": "efe0fc4a1026b18e91510175eb21e75dee9413eebbdb96d440044b03a9d6c30e",
+    "near_fine_genus_focal/labels.tsv": "8780bdb5c88511426836e0e05a04d98defaafd9e377be8c28ad5674c2bec0d19",
+    "near_fine_genus_focal/run.json": "a185ed3a5f342a4de26a5f689bc14c13bf33bbe3f6e238a446bb2a0ddbb1f8f1",
+    "near_fine_genus_focal/summary.tsv": "92771c3712b476d4f217968f3813b6a1bc540b6709f26b7dcc2115b9d91c844d",
+    "near_fine_order_exploratory/de.tsv": "3c9d86db32303b1eeff566ede7ee2f939ed4f074a026c2b5b2540de8b0c2da04",
+    "near_fine_order_exploratory/fit/groups.tsv": "6566a234d40df13a6b9cb42f02b7c3f4eb79b46a7cbfc3ec595f9b690f663507",
+    "near_fine_order_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_fine_order_exploratory/fit/tests.tsv": "55e94158ed5339882e5266caf111d5843b3c088b8900e3a9de74cd49d3152e42",
+    "near_fine_order_exploratory/labels.tsv": "108dfaa60912e7a88bdbc9885b56a20e8ee598c2800e07b99cee455841a7a5cd",
+    "near_fine_order_exploratory/run.json": "df97e7afb5894f554d4da6c3aae15511b13d05c591a011571915043f5df69ad3",
+    "near_fine_order_exploratory/summary.tsv": "f7654c9ab61ee4e87fe8eab355efd4ed28d5ae2f4984ce86a10d27f7501d5776",
+    "near_fine_order_focal/de.tsv": "3c9d86db32303b1eeff566ede7ee2f939ed4f074a026c2b5b2540de8b0c2da04",
+    "near_fine_order_focal/fit/groups.tsv": "6566a234d40df13a6b9cb42f02b7c3f4eb79b46a7cbfc3ec595f9b690f663507",
+    "near_fine_order_focal/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_fine_order_focal/fit/tests.tsv": "55e94158ed5339882e5266caf111d5843b3c088b8900e3a9de74cd49d3152e42",
+    "near_fine_order_focal/labels.tsv": "108dfaa60912e7a88bdbc9885b56a20e8ee598c2800e07b99cee455841a7a5cd",
+    "near_fine_order_focal/run.json": "5e67da35f27cfc122bfbd13cf891c99d53a47805d966f215c222c811839bd3f5",
+    "near_fine_order_focal/summary.tsv": "f7654c9ab61ee4e87fe8eab355efd4ed28d5ae2f4984ce86a10d27f7501d5776",
+    "near_standard_family_exploratory/de.tsv": "f94e30b26da3aef212da544626c9b3bdc4a258b0d72bd694bed2985a690f586b",
+    "near_standard_family_exploratory/fit/groups.tsv": "d12f2c6caea906bc3583f913c2f33590e35ebef9ff5f55eb2a4f3a2580c2fc9b",
+    "near_standard_family_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_standard_family_exploratory/fit/tests.tsv": "78d0f433f69b6f26f2610d7cb3a13c5cdf80a9833b46519ad8623d16fecb7deb",
+    "near_standard_family_exploratory/labels.tsv": "3457f81d2b0de124cedec3e86828a926c2d37f049acade5ba009d826467d404d",
+    "near_standard_family_exploratory/run.json": "1e814f2c313463c558896e3993bc5e2a642761ea4fc0cd08d0fd885c3873494c",
+    "near_standard_family_exploratory/summary.tsv": "f9c0777a7c0cd54883b7d7b119f7b794bb90a8244d903c118c7fc6abc031c2c3",
+    "near_standard_family_focal/de.tsv": "f94e30b26da3aef212da544626c9b3bdc4a258b0d72bd694bed2985a690f586b",
+    "near_standard_family_focal/fit/groups.tsv": "d12f2c6caea906bc3583f913c2f33590e35ebef9ff5f55eb2a4f3a2580c2fc9b",
+    "near_standard_family_focal/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_standard_family_focal/fit/tests.tsv": "78d0f433f69b6f26f2610d7cb3a13c5cdf80a9833b46519ad8623d16fecb7deb",
+    "near_standard_family_focal/labels.tsv": "3457f81d2b0de124cedec3e86828a926c2d37f049acade5ba009d826467d404d",
+    "near_standard_family_focal/run.json": "ea64566ab7f38b4cdf761fc6d7e04bb4b14960fff31fe7f00c6d73b76e391acc",
+    "near_standard_family_focal/summary.tsv": "f9c0777a7c0cd54883b7d7b119f7b794bb90a8244d903c118c7fc6abc031c2c3",
+    "near_standard_genus_exploratory/de.tsv": "bc968c72654b55aa37a4cbd78311510151959c756e189bf820509fad8677772b",
+    "near_standard_genus_exploratory/fit/groups.tsv": "d0f62f9ff852565e2c6cee0e057ad3b02f4225caad74df00541964f5a9d491c8",
+    "near_standard_genus_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_standard_genus_exploratory/fit/tests.tsv": "41c8da7e4a4a857a8d17180672102dc8b94a2c961e7b56518a589c69c69bf152",
+    "near_standard_genus_exploratory/labels.tsv": "9fa5533828179a387c5103696c555c67bb7a614052ff98d15945778cc396389e",
+    "near_standard_genus_exploratory/run.json": "0333740f6fcc04d79a460f7c1564d9d15fe320d359d2b80a368a8ce94a73b63c",
+    "near_standard_genus_exploratory/summary.tsv": "778dd880979542a4177cf66d6238aba17826d2185a65987cc0c9cd7e0c5f6660",
+    "near_standard_genus_focal/de.tsv": "bc968c72654b55aa37a4cbd78311510151959c756e189bf820509fad8677772b",
+    "near_standard_genus_focal/fit/groups.tsv": "12e9ac524b520508f648d10a953093b2600949018861e74ade60fc3a944e055b",
+    "near_standard_genus_focal/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_standard_genus_focal/fit/tests.tsv": "41c8da7e4a4a857a8d17180672102dc8b94a2c961e7b56518a589c69c69bf152",
+    "near_standard_genus_focal/labels.tsv": "57a15b5e780c146454629f2c1b0686183cbf2dff010fd27590952534c1e516b8",
+    "near_standard_genus_focal/run.json": "1dcec6d8ac056b8fedc26fcadd733fff429b261f2a2e6d986b25982863369b85",
+    "near_standard_genus_focal/summary.tsv": "778dd880979542a4177cf66d6238aba17826d2185a65987cc0c9cd7e0c5f6660",
+    "near_standard_order_exploratory/de.tsv": "831424fde732409fd51dd40a4958e26878980de8507ae779c83b16c7cf696182",
+    "near_standard_order_exploratory/fit/groups.tsv": "558e5dd225e009ccc9078c93b9cf5e79b7a9ac55454a11f9f3280a706f5b8897",
+    "near_standard_order_exploratory/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_standard_order_exploratory/fit/tests.tsv": "e48efaf6217e133657aa511deff44a10994574edad4b1abd018d70d54abce6ff",
+    "near_standard_order_exploratory/labels.tsv": "beff8ef1e48baff7f70e8b46b2fe45aea61645b17af6882f6e077f43217d2231",
+    "near_standard_order_exploratory/run.json": "6159ed632450cf7fb09ef05931a3a3e06f877a504084c631c21afd50e832d49d",
+    "near_standard_order_exploratory/summary.tsv": "3afa5e1eb4238dc27286405bb6ae4a346558fdacf8723bd37c11f4f1e8215a27",
+    "near_standard_order_focal/de.tsv": "831424fde732409fd51dd40a4958e26878980de8507ae779c83b16c7cf696182",
+    "near_standard_order_focal/fit/groups.tsv": "7d99c3a6df94c55b3a2a45fa6c73b1e0d5429303a997f82ed6b80ab9917088cc",
+    "near_standard_order_focal/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "near_standard_order_focal/fit/tests.tsv": "e48efaf6217e133657aa511deff44a10994574edad4b1abd018d70d54abce6ff",
+    "near_standard_order_focal/labels.tsv": "f47b4d1d22eab612f3ce049b78fd432ee943ce108bf5a447e8d705bd3caaef22",
+    "near_standard_order_focal/run.json": "73890142fde2407d4de65a4639bb29155931b62968450412a14eb269a6965f0f",
+    "near_standard_order_focal/summary.tsv": "3afa5e1eb4238dc27286405bb6ae4a346558fdacf8723bd37c11f4f1e8215a27",
+    "source_family_focal/de.tsv": "c6d46205be8f5cf4332d46b8e13bdf120c423af1a113f44c241ab1a7a975e899",
+    "source_family_focal/fit/groups.tsv": "e469b46a2f449954a13fdfe1a7d226bc28c3a1ec035f8d7d5dd964dae38021ac",
+    "source_family_focal/fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "source_family_focal/fit/tests.tsv": "74a5e511e9626e5208de3831d653603ab1b204661717f8bc5bcf80cb952c9a89",
+    "source_family_focal/labels.tsv": "7742701b71874c23acad2989ca8ec45782b9a2b5e2a665b03255fcbe6dba5e37",
+    "source_family_focal/summary.tsv": "98163710b55e73581e634e0dbc2027886f5e6425dcbfb5285c0d801e0a55673a",
+    "unit.tsv": "3814ee4c440d8ccba8c57d78aa1f9873118ff62fcc2a458dee1f109ad379ffd5"
+  },
+  "jobs": [
+    [
+      "source",
+      "family",
+      "focal"
+    ],
+    [
+      "far_standard",
+      "genus",
+      "focal"
+    ],
+    [
+      "far_standard",
+      "genus",
+      "exploratory"
+    ],
+    [
+      "far_standard",
+      "family",
+      "focal"
+    ],
+    [
+      "far_standard",
+      "family",
+      "exploratory"
+    ],
+    [
+      "far_standard",
+      "order",
+      "focal"
+    ],
+    [
+      "far_standard",
+      "order",
+      "exploratory"
+    ],
+    [
+      "far_fine",
+      "genus",
+      "focal"
+    ],
+    [
+      "far_fine",
+      "genus",
+      "exploratory"
+    ],
+    [
+      "far_fine",
+      "family",
+      "focal"
+    ],
+    [
+      "far_fine",
+      "family",
+      "exploratory"
+    ],
+    [
+      "far_fine",
+      "order",
+      "focal"
+    ],
+    [
+      "far_fine",
+      "order",
+      "exploratory"
+    ],
+    [
+      "near_standard",
+      "genus",
+      "focal"
+    ],
+    [
+      "near_standard",
+      "genus",
+      "exploratory"
+    ],
+    [
+      "near_standard",
+      "family",
+      "focal"
+    ],
+    [
+      "near_standard",
+      "family",
+      "exploratory"
+    ],
+    [
+      "near_standard",
+      "order",
+      "focal"
+    ],
+    [
+      "near_standard",
+      "order",
+      "exploratory"
+    ],
+    [
+      "near_fine",
+      "genus",
+      "focal"
+    ],
+    [
+      "near_fine",
+      "genus",
+      "exploratory"
+    ],
+    [
+      "near_fine",
+      "family",
+      "focal"
+    ],
+    [
+      "near_fine",
+      "family",
+      "exploratory"
+    ],
+    [
+      "near_fine",
+      "order",
+      "focal"
+    ],
+    [
+      "near_fine",
+      "order",
+      "exploratory"
+    ]
+  ],
+  "study": "TAIR"
+}

@@ -1,0 +1,18 @@
+{
+  "version": "0.6.0-dev",
+  "inputs": {
+    "fasta": "7b96e40ae67d2f96fac63ebb298e6890668f7e6011daee7519af0819028274da",
+    "base": "e63fba0cdd6804924e29d92e6adadfa2f40bdd09512b40f731892004511488e0",
+    "broad": "686f3faa6522597ea24e3cfac1127bae62e2d4dc48e71610d577f6a3ec59f9e1"
+  },
+  "code": "090ea357b38a4ef8e9c5e1af96623b728cfd737a6f8fb35910983f802e8ed432",
+  "mode": "both",
+  "target": "stramenopiles",
+  "queries": 13979,
+  "outputs": {
+    "catalog.tsv": "5521594f0c3d270c2b5d5ca2ecf4ab04548a548d44fd7b2a552e148e9debf2e0",
+    "recovery_only.tsv": "0bc246ec618356bebc70b580508be0375fc6af491c67429d5f1a32075a0771dc",
+    "exploratory.tsv": "064b8eb3e28b2129f8aeca849dca3d56e4c51180c14753a2b8f54034eeddd306",
+    "focal.tsv": "e4580747d1dd59fe75d933ec14a511fba7c7a47e23a3c7cbf422abf452817675"
+  }
+}

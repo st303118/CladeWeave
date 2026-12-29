@@ -1,0 +1,45 @@
+rule	species	name	n	called	correct	wrong	precision	recall	passed
+first	145522	Nannochloropsis oceanica	240	18	18	0	1.0	0.075	0
+first	216823	Skeletonema menzelii	240	0	0	0	NA	0.0	0
+first	2511165	Nannochloropsis salina CCMP1776	0	0	0	0	NA	NA	1
+first	267566	Skeletonema dohrnii	240	1	1	0	1.0	0.004167	0
+first	2843	Skeletonema costatum	240	1	1	0	1.0	0.004167	0
+first	2880	Ectocarpus siliculosus	240	62	62	0	1.0	0.258333	0
+first	361072	Dictyostelium citrinum	240	0	0	0	NA	0.0	0
+first	3702	Arabidopsis thaliana	240	80	80	0	1.0	0.333333	0
+first	43935	Ectocarpus fasciculatus	240	41	41	0	1.0	0.170833	0
+first	44689	Dictyostelium discoideum	240	0	0	0	NA	0.0	0
+first	59689	Arabidopsis lyrata	240	73	5	68	0.068493	0.020833	0
+second	145522	Nannochloropsis oceanica	240	18	18	0	1.0	0.075	0
+second	216823	Skeletonema menzelii	240	0	0	0	NA	0.0	0
+second	2511165	Nannochloropsis salina CCMP1776	0	0	0	0	NA	NA	1
+second	267566	Skeletonema dohrnii	240	1	1	0	1.0	0.004167	0
+second	2843	Skeletonema costatum	240	1	1	0	1.0	0.004167	0
+second	2880	Ectocarpus siliculosus	240	0	0	0	NA	0.0	0
+second	361072	Dictyostelium citrinum	240	0	0	0	NA	0.0	0
+second	3702	Arabidopsis thaliana	240	116	116	0	1.0	0.483333	0
+second	43935	Ectocarpus fasciculatus	240	48	48	0	1.0	0.2	0
+second	44689	Dictyostelium discoideum	240	0	0	0	NA	0.0	0
+second	59689	Arabidopsis lyrata	240	63	8	55	0.126984	0.033333	0
+union	145522	Nannochloropsis oceanica	240	18	18	0	1.0	0.075	0
+union	216823	Skeletonema menzelii	240	0	0	0	NA	0.0	0
+union	2511165	Nannochloropsis salina CCMP1776	0	0	0	0	NA	NA	1
+union	267566	Skeletonema dohrnii	240	1	1	0	1.0	0.004167	0
+union	2843	Skeletonema costatum	240	1	1	0	1.0	0.004167	0
+union	2880	Ectocarpus siliculosus	240	62	62	0	1.0	0.258333	0
+union	361072	Dictyostelium citrinum	240	0	0	0	NA	0.0	0
+union	3702	Arabidopsis thaliana	240	131	131	0	1.0	0.545833	1
+union	43935	Ectocarpus fasciculatus	240	59	59	0	1.0	0.245833	0
+union	44689	Dictyostelium discoideum	240	0	0	0	NA	0.0	0
+union	59689	Arabidopsis lyrata	240	93	10	83	0.107527	0.041667	0
+screened	145522	Nannochloropsis oceanica	240	18	18	0	1.0	0.075	0
+screened	216823	Skeletonema menzelii	240	0	0	0	NA	0.0	0
+screened	2511165	Nannochloropsis salina CCMP1776	0	0	0	0	NA	NA	1
+screened	267566	Skeletonema dohrnii	240	1	1	0	1.0	0.004167	0
+screened	2843	Skeletonema costatum	240	1	1	0	1.0	0.004167	0
+screened	2880	Ectocarpus siliculosus	240	50	50	0	1.0	0.208333	0
+screened	361072	Dictyostelium citrinum	240	0	0	0	NA	0.0	0
+screened	3702	Arabidopsis thaliana	240	118	118	0	1.0	0.491667	0
+screened	43935	Ectocarpus fasciculatus	240	62	62	0	1.0	0.258333	0
+screened	44689	Dictyostelium discoideum	240	0	0	0	NA	0.0	0
+screened	59689	Arabidopsis lyrata	240	119	31	88	0.260504	0.129167	0

@@ -1,0 +1,31 @@
+{
+  "automatic_species_de": false,
+  "code": "d7174a117d8d6799a582dd1a4470db1f7819e8a9d30e405b869cebf5960916f3",
+  "counts": {
+    "close_or_saturated": 522,
+    "cross_strain": 52,
+    "limited_alignment": 102,
+    "lineage_conflict": 8,
+    "no_dual_match": 907,
+    "opposing_marker": 100,
+    "opposing_species": 1,
+    "outside_primary": 2807,
+    "single_strain": 20,
+    "stringent_match": 297,
+    "weak_dna": 22,
+    "weak_peptide": 42
+  },
+  "dual": [
+    "2880",
+    "361072",
+    "3702",
+    "43935",
+    "44689",
+    "59689"
+  ],
+  "first": "c69868d27b163ba2c0dbd9a7754974da04c80f2dcb7026d240b8988a8de25bc8",
+  "output": "ceefe1fb37b89d334beec484794aed8b878243a8c89c65623839f15ece3975da",
+  "profile": "89e4b42f73ac8b1d40302d678eea917430f8e614bdec87a44000417632142cf3",
+  "second": "39c4fe115e11640aa583fa36b45236c3555d779c98700e97a88c2a294f4cf929",
+  "version": "0.8.0-dev"
+}

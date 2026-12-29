@@ -1,0 +1,10 @@
+{
+  "heldout": "New seed, accessions, loci, effects, and three additional absent relatives",
+  "criteria": [
+    "20 or more correctly assigned calibration sequences",
+    "at least 200 calibration queries from missing species of the same genus",
+    "no incorrect calls for the assigned species including chimeras"
+  ],
+  "comparison": "Apply the same eligibility criteria separately to first and screened calls. Compare checked_multi to checked_first with all represented species in the denominator. Retain the uncalibrated arms too.",
+  "no_automatic_de": true
+}

@@ -1,0 +1,161 @@
+{
+  "assembly_source": {
+    "envrna.py": "52d6951684ebf77cd3e662a4034f8ec1df5e8461443361f099cabcad36545910",
+    "raw_assembly.py": "45305a8715a16c7dce260ac941e4418697957fc9b02b3aa5317a2b394bdb8aab",
+    "read_qc.py": "02339dc0892c48bbcb64cc67f2091a37688f6debc450e65843ae335ef90dcbf7",
+    "search.py": "cd260726e9e2ab8b99431e549d1a55d8c22a792e2f2b86a8b46558e0c5a529f9",
+    "strand_check.py": "dd95db3bf11471f993783507b2c18abdd3c645ebd7b6a92f330a265aaa6bc9d0"
+  },
+  "distinct_sources": 76,
+  "final": {
+    "bases": 54841,
+    "longest": 783,
+    "records": 76,
+    "sha256": "0fd24f4959448fba59befd2c82aa37c38a2d15303b456de3f231660427686f70",
+    "shortest": 666
+  },
+  "fixture": "060d8317baae5e276ed67ec0bd524fd45f0f62c9f44c10ef52202393677e1826",
+  "matched_tests": 72,
+  "quant_source": "32be620998ad06b5615f1b2a5df8a29ef33e2f1df3ffec9c9f20aa6e1d255dc7",
+  "runs": [
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 12417.0,
+      "format": "ISR",
+      "kept_pairs": 12417,
+      "mapped_pairs": 12417,
+      "orientation_basis": "CDS",
+      "percent_mapped": 100.0,
+      "sample": "run0"
+    },
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 12601.0,
+      "format": "ISR",
+      "kept_pairs": 12601,
+      "mapped_pairs": 12601,
+      "orientation_basis": "CDS",
+      "percent_mapped": 100.0,
+      "sample": "run1"
+    },
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 12987.0,
+      "format": "ISR",
+      "kept_pairs": 12987,
+      "mapped_pairs": 12987,
+      "orientation_basis": "CDS",
+      "percent_mapped": 100.0,
+      "sample": "run2"
+    },
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 12580.0,
+      "format": "ISR",
+      "kept_pairs": 12580,
+      "mapped_pairs": 12580,
+      "orientation_basis": "CDS",
+      "percent_mapped": 100.0,
+      "sample": "run3"
+    },
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 12353.0,
+      "format": "ISR",
+      "kept_pairs": 12353,
+      "mapped_pairs": 12353,
+      "orientation_basis": "CDS",
+      "percent_mapped": 100.0,
+      "sample": "run4"
+    },
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 12420.0,
+      "format": "ISR",
+      "kept_pairs": 12420,
+      "mapped_pairs": 12420,
+      "orientation_basis": "CDS",
+      "percent_mapped": 100.0,
+      "sample": "run5"
+    }
+  ],
+  "table": "9b5f0d487b6a556bea1f396f0c9edb7f4f1d15ef2c3424dec4aff3b2add6bb15",
+  "tested": {
+    "exploratory": {
+      "fitted": 2,
+      "groups": [
+        {
+          "eligible": "36",
+          "fitted": "1",
+          "group": "9000011",
+          "reason": "ok",
+          "selected": "36"
+        },
+        {
+          "eligible": "36",
+          "fitted": "1",
+          "group": "9000012",
+          "reason": "ok",
+          "selected": "36"
+        }
+      ],
+      "status": "tested",
+      "summary": [
+        {
+          "calls": "6",
+          "contrast": "shift",
+          "eligible": "36",
+          "primary": "QL",
+          "sensitivity": "Wald",
+          "sensitivity_calls": "6",
+          "shared": "6",
+          "shared_same_direction": "6",
+          "taxid": "9000011",
+          "tested": "36"
+        },
+        {
+          "calls": "6",
+          "contrast": "shift",
+          "eligible": "36",
+          "primary": "QL",
+          "sensitivity": "Wald",
+          "sensitivity_calls": "6",
+          "shared": "6",
+          "shared_same_direction": "6",
+          "taxid": "9000012",
+          "tested": "36"
+        }
+      ]
+    },
+    "focal": {
+      "fitted": 1,
+      "groups": [
+        {
+          "eligible": "36",
+          "fitted": "1",
+          "group": "9000011",
+          "reason": "ok",
+          "selected": "36"
+        }
+      ],
+      "status": "tested",
+      "summary": [
+        {
+          "calls": "7",
+          "contrast": "shift",
+          "eligible": "36",
+          "primary": "QL",
+          "sensitivity": "Wald",
+          "sensitivity_calls": "6",
+          "shared": "6",
+          "shared_same_direction": "6",
+          "taxid": "9000011",
+          "tested": "36"
+        }
+      ]
+    }
+  },
+  "truth": "efb87da072138337d825e274ccd50fd782c7af6fed1c626c82e6aa2753fb0cde",
+  "unassembled": [],
+  "workflow_source": "3b95857c4e3bb9f3613e90e437ea2dd73f9015c9b5b56f57d0374d728e3d9877"
+}

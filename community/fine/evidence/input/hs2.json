@@ -1,0 +1,26 @@
+{
+  "DOI": "10.1002/fes3.267",
+  "caveat": "Reported source organism. The deposited transcriptome includes potential contaminants. Sequence origin and DE truth are unknown.",
+  "contrast": "Marine versus freshwater, exponential growth (day 4)",
+  "downloads": {
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146789/soft/GSE146789_family.soft.gz": "850dc2b2c9a899bb7098f94024748ab4d45cd182680ebd268a9a4208acc516ff",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146789/suppl/GSE146789_RSEM_raw_gene_count_matrix.tsv.gz": "734c9971fd142727281ef6f3bcacb0791c91fc5a6b2543cf7fae6e433d394631",
+    "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146789/suppl/GSE146789_trinity_chlorella_hs2_transcriptome.fasta.gz": "35d8c832197ae2f943e82abfeb14370a34849a64485ce683bded07d4416a275b"
+  },
+  "eligible": 16281,
+  "excluded_multiple": 7675,
+  "genes": 57640,
+  "kept": 8606,
+  "nt": 5410235,
+  "outputs": {
+    "counts.tsv": "0c9bc716352aba4905f5f8f5ace95a5539704bfabbcb81d1f5d3363912eb6485",
+    "design.tsv": "f6def402c5dd5b4a4627249cd087ec4aaf398eac8e2f9ddaad92ba5551c96895",
+    "labels.tsv": "a0f4b2f2f503afab51145404285ed2adba7ad5773534c8e8b1118a5aab1476c0",
+    "query.fa": "e0a328f8afcc2de3624196cee4ca8144683f5085f53ad5e77c97da3cbfc088a8",
+    "samples.tsv": "1f6160859a386e2c5b6fb502bc122ddf579636881250a3c2430f62c2a796c619"
+  },
+  "singleton": 46727,
+  "source_taxon": "Chlorella sp. HS2",
+  "study": "GSE146789",
+  "transcripts": 103539
+}

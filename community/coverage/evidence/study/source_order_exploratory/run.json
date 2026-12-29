@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "counts": "f023c1b520316df1de51a85139ad871db180f2cefb31ef782188b7f23520f48e",
+    "driver": "256b43143f07b1f2d6ad1ad6c3682b2faadcf0d7c83cb542fd916b372c321173",
+    "lengths": "df75a53b5b041c91a756bc271845b5bfcb9c9a95e50e8d87c78d5a669d7b25c8",
+    "model": "74d5b016dc1e95703a791a72f08f2a90d76ca0c8ffa6d9a9a97f09b2e752b447",
+    "samples": "1ab14ce6ed976839b3805f6aff97447a4bd98a5cadcfbbd9bccd651fb9093959",
+    "sources": "8d65dcf3d75a6d31d4412fd63347fb4281d700fb43881aaa3be8327c0e3a8637"
+  },
+  "mode": "exploratory",
+  "outputs": {
+    "de.tsv": "d5a6025f96e96d5bdd7d8db3d38ce4acb3158bd4a56cc7903e052bee20b75dc2",
+    "fit/groups.tsv": "c98a43ef01cd38c556ab387b4e36b0e2e75f8a31b2b7404b5a4ce8f18ad046f3",
+    "fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "fit/tests.tsv": "1c9be46882cb9751ca1d2e4eeecd2f5e938727a7569acefa4bb966ffaedad902",
+    "labels.tsv": "7f6583aa1cd67ef51dbce92ed0e9f92107c7adca4fe62da3c050606e801ad681",
+    "summary.tsv": "5b84660d94723f5bf799cc9b04862912d4debf42ed59cc3466082a502634d5dc"
+  },
+  "rank": "order",
+  "role": "source_bin_control"
+}

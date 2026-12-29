@@ -1,0 +1,268 @@
+{
+  "analyses": {
+    "exploratory": {
+      "fitted": 1,
+      "groups": [
+        {
+          "eligible": "0",
+          "fitted": "0",
+          "group": "2870",
+          "reason": "few_eligible",
+          "selected": "1"
+        },
+        {
+          "eligible": "71",
+          "fitted": "1",
+          "group": "3398",
+          "reason": "ok",
+          "selected": "1631"
+        }
+      ],
+      "status": "tested",
+      "summary": [
+        {
+          "calls": "26",
+          "contrast": "salt",
+          "eligible": "71",
+          "primary": "QL",
+          "sensitivity": "Wald",
+          "sensitivity_calls": "15",
+          "shared": "15",
+          "shared_same_direction": "15",
+          "taxid": "3398",
+          "tested": "71"
+        }
+      ]
+    },
+    "focal": {
+      "fitted": 1,
+      "groups": [
+        {
+          "eligible": "71",
+          "fitted": "1",
+          "group": "3398",
+          "reason": "ok",
+          "selected": "1631"
+        }
+      ],
+      "status": "tested",
+      "summary": [
+        {
+          "calls": "26",
+          "contrast": "salt",
+          "eligible": "71",
+          "primary": "QL",
+          "sensitivity": "Wald",
+          "sensitivity_calls": "15",
+          "shared": "15",
+          "shared_same_direction": "15",
+          "taxid": "3398",
+          "tested": "71"
+        }
+      ]
+    }
+  },
+  "channels": {
+    "coding": 16,
+    "primary": 2405,
+    "recovery_only": 2,
+    "unresolved": 304
+  },
+  "fastp": [
+    "1.3.6"
+  ],
+  "files": {
+    "EffectiveLength.tsv": "4baeaad4a70c43eb2304522efa282d8d52cf51fbf33df92461a44e3bde7ebd8b",
+    "NumReads.tsv": "0268fbbb55a4771984a2332b6db672a52b112b5ab7b72520a32864334cb3305a",
+    "exploratory.tsv": "9fa945cc96aafe8f7e90ce5f7e44c27f5cf0eeac09bfda2ef0dfd27b6bfeb888",
+    "exploratory_groups.tsv": "588531bccff301bff804facbfdbdf1439aec5077e0728fc69e2662b077862ba4",
+    "exploratory_summary.tsv": "8d707858d6df12b7e920d72387f7d189bc278aef64c3beb720953a7e81e235a5",
+    "focal.tsv": "9fa945cc96aafe8f7e90ce5f7e44c27f5cf0eeac09bfda2ef0dfd27b6bfeb888",
+    "focal_groups.tsv": "48c458d385150ed595dfbbecbb0d771c22a8aea4924f3c33031421b87ce8a5e5",
+    "focal_summary.tsv": "8d707858d6df12b7e920d72387f7d189bc278aef64c3beb720953a7e81e235a5",
+    "format.tsv": "252d1ca71f7e8daf3fbb7d0fa15bc049cde7c6a835c4d9b837d9a0b3e4fc6518",
+    "qc.tsv": "bc8cf26eca33b5d52ec94e9b31bf22d33e152f85c629d7309f91765b6cfcf64e",
+    "quant.tsv": "c056e4a8638f9a551eb81ada43be41c331582fbccf68c6256b44de2c31e5c2ed",
+    "ranks/assignments.tsv": "6ee7e3baea8a762f7f2e11c2f56dde9843db44f26d9805ebd4e9cca679e2d6f0",
+    "ranks/run.json": "b2a87ca1b59a24110f027e3d6099f07cee334fc6953a01a7356c280574524ee9",
+    "representation.tsv": "e677de9673d985654d84ac19b56e126501412c5353cb2a6f9762c3fd877bcad5",
+    "samples.tsv": "3bf3f5f3cfcc2839041d08b970e2de710c81414a45ad8463b6e1c1d43b9c2912"
+  },
+  "final": {
+    "bases": 1234896,
+    "longest": 3707,
+    "records": 2727,
+    "sha256": "58d80bb65035328f2d87e1d196de5c06ff41033ce82645a679dfa8b26fc61877",
+    "shortest": 201
+  },
+  "inputs": {
+    "assembly.json": "a8b4518bcce5f1fdcd878dbc7130ebb3cf2a3f313ef8ef1f5ce56beb5d5f3e33",
+    "lineage_de.py": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+    "lineage_fit.R": "74d5b016dc1e95703a791a72f08f2a90d76ca0c8ffa6d9a9a97f09b2e752b447",
+    "quantification.json": "5a6da18ea66fc206411b7c57f4970e752f248ca3fa5fa1c3c3b312a067000083",
+    "raw_workflow.py": "3b95857c4e3bb9f3613e90e437ea2dd73f9015c9b5b56f57d0374d728e3d9877",
+    "report_de.py": "f62ebb47c9487d4f868341a696154263a3f56e14b611968d79514c747f3b2d20",
+    "summary.json": "26f695422289df87192502783dca1b562c6f789558881a14c448b5841cfc86b9"
+  },
+  "matched_tests": 142,
+  "modes": {
+    "base_exploratory": {
+      "checked": 2727,
+      "lineages": {
+        "green_plants": 2157,
+        "stramenopiles": 2,
+        "unresolved": 568
+      },
+      "search": "2e7790f33e2dfac91eed3bc2b3e6e38c460f15c284e5ccb12acf005775d5f741"
+    },
+    "base_focal": {
+      "checked": 2727,
+      "lineages": {
+        "green_plants": 2157,
+        "stramenopiles": 2,
+        "unresolved": 568
+      },
+      "search": "2e7790f33e2dfac91eed3bc2b3e6e38c460f15c284e5ccb12acf005775d5f741"
+    },
+    "broad_exploratory": {
+      "checked": 2727,
+      "lineages": {
+        "green_plants": 2403,
+        "stramenopiles": 2,
+        "unresolved": 322
+      },
+      "search": "264ed566ca47e9334ad079f12f7890ab5377b5bce22a4379e7fb6dbdd2564ef6"
+    },
+    "broad_focal": {
+      "checked": 2727,
+      "lineages": {
+        "green_plants": 2403,
+        "stramenopiles": 2,
+        "unresolved": 322
+      },
+      "search": "264ed566ca47e9334ad079f12f7890ab5377b5bce22a4379e7fb6dbdd2564ef6"
+    }
+  },
+  "orientation": {
+    "basis": "CDS",
+    "proof": "0709e94053981942bef08f9fdb1616013aded041458b5e7d6b8890c414d02a33",
+    "reference": "1c1230071139410faf6b5fce6d5d7ef2f7919ebebd0da45176d3cc8539a5bf45",
+    "strand": "RF"
+  },
+  "parameters": {
+    "clip_r1": 0,
+    "clip_r2": 0,
+    "kmer_min": 3,
+    "memory_gib": 40,
+    "min_length": 40,
+    "normalize": false,
+    "paired_only": true,
+    "threads": 32,
+    "workers": 4
+  },
+  "primary": {
+    "green_plants": 2403,
+    "stramenopiles": 2,
+    "unresolved": 322
+  },
+  "raw": {
+    "SRR39768121": {
+      "R1": "8d3ddf4a931497fcf2de436ac01e570e6ad073bb64b4dd9d4088ba56852e1f5c",
+      "R2": "abb4782fdec5bc70145c381d00604a50816efb0d09ad72e9d74bd90d7424be53"
+    },
+    "SRR39768122": {
+      "R1": "d0cfbe62a468180a0217855f4f08537a2986cf57f8c4db40024ab27c365f233e",
+      "R2": "81931397c21bcb2a259e25174ce01e75c8118be846dbe4c1582207d1d33fc344"
+    },
+    "SRR39768123": {
+      "R1": "24c14cdeaec8dbced0da9aaaca2a03a7b6bf4f3da404087298a530ed4554e9f5",
+      "R2": "99bab19afda23f0a92832913b5cbb43e361c128e22f6b826f2338ae201a22298"
+    },
+    "SRR39768142": {
+      "R1": "d0b095a6c99f91f57e8ce208127b231747450657e87249b3277a527c46915f16",
+      "R2": "084c05cc9edb0a063e72887a4f15086958e4d06153d6dda0ea9a6632db5aa4a0"
+    },
+    "SRR39768143": {
+      "R1": "58574ecb6a8ee1397720df87509d90a1d6070386e538f3cb6a724e9f7aa9899c",
+      "R2": "8f6adf1b615b0bdaa2d9874549d085e55e00f0c568a94ee99a226df9942efc59"
+    },
+    "SRR39768144": {
+      "R1": "c7e6018172e561ea92eee57b1ce2b0cfb94100e97f375c8d605c6c1eb292b049",
+      "R2": "c245d8020d0160f4644f498d7a12df05504c6832b0a13fe27c002ffe59f10af2"
+    }
+  },
+  "samples": [
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 7094.0,
+      "format": "ISR",
+      "kept_pairs": 17991,
+      "mapped_pairs": 7094,
+      "orientation_basis": "CDS",
+      "percent_mapped": 39.4308,
+      "sample": "SRR39768144"
+    },
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 7102.002,
+      "format": "ISR",
+      "kept_pairs": 17990,
+      "mapped_pairs": 7102,
+      "orientation_basis": "CDS",
+      "percent_mapped": 39.4775,
+      "sample": "SRR39768121"
+    },
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 7333.001,
+      "format": "ISR",
+      "kept_pairs": 17990,
+      "mapped_pairs": 7333,
+      "orientation_basis": "CDS",
+      "percent_mapped": 40.7615,
+      "sample": "SRR39768143"
+    },
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 7839.0,
+      "format": "ISR",
+      "kept_pairs": 17996,
+      "mapped_pairs": 7839,
+      "orientation_basis": "CDS",
+      "percent_mapped": 43.5597,
+      "sample": "SRR39768122"
+    },
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 7409.0,
+      "format": "ISR",
+      "kept_pairs": 17989,
+      "mapped_pairs": 7409,
+      "orientation_basis": "CDS",
+      "percent_mapped": 41.1863,
+      "sample": "SRR39768142"
+    },
+    {
+      "compatible_ratio": 1.0,
+      "estimated": 7558.002,
+      "format": "ISR",
+      "kept_pairs": 17992,
+      "mapped_pairs": 7558,
+      "orientation_basis": "CDS",
+      "percent_mapped": 42.0076,
+      "sample": "SRR39768123"
+    }
+  ],
+  "source": "77bc288d860a30ca44381f2f89554d073fdf282afd29b231ca2e623e008fc09c",
+  "study": "plant",
+  "target": "green_plants",
+  "taxid": 3398,
+  "unfiltered": {
+    "bases": 1280658,
+    "longest": 3707,
+    "records": 2802,
+    "sha256": "0a9f24fb902b373c99a104a78f9bf4888731b293b3fc3ede4868dcfd2cee8112",
+    "shortest": 201
+  },
+  "version": "0.12.0-dev"
+}

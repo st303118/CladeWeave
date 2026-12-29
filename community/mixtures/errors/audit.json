@@ -1,0 +1,13 @@
+{
+  "below_half_coverage": 62,
+  "false_focal_queries": 1,
+  "files": {
+    "false_focal_hits.tsv": "90d5e7ce9463df9a8dc726c53e0cc8535180ea708d4be6ead3ca23fb32c1ffbf",
+    "incorrect.tsv": "9d63e8c47445d7e9934cf3ec1a687ecbeb69ea1b1f081b857552c8b0a3d2c1d7",
+    "lost_on_mRNA.tsv": "2cbbfbfaa161a7bab1e62feee55293e0ea5c7f99c41819bc909ef2485f092c62"
+  },
+  "incorrect": 117,
+  "paired_losses": 101,
+  "same_accession": 93,
+  "source": "d40c3ed84adc9e608a3496960c431dff4f5992a73dd0aab65ca7b603b05f8c00"
+}

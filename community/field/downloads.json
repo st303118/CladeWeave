@@ -1,0 +1,22 @@
+{
+  "fna.part": [
+    33554432,
+    "39ba4a2471cc0492d99cf54b8add2fb5cc70f7612afb40ff513fe1dbc3310533"
+  ],
+  "meta2.part": [
+    176160768,
+    "ead624ad1fa11187424bae2223ab30d3961ec8057979a3fa58b05a02d2c5fc80"
+  ],
+  "meta3.part": [
+    335544320,
+    "18f78d6df3c37404afa2d117222e945d230e0b7d02a610e2cef06007d557a690"
+  ],
+  "metaT.occurrences.part": [
+    25165824,
+    "658d646b18b67231edb0c80a50655ad733150e5c2e5d0dabd267fc179abac57b"
+  ],
+  "taxonomy.tsv.part": [
+    4194304,
+    "fb1c228533b71ad1be2aebc5e9ce1f6f524d1a1771a0ba5e04c98cdee8a95c46"
+  ]
+}

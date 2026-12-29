@@ -1,0 +1,4 @@
+transcript_id	accession	taxid	lineage	protein	bitscore	evalue	pident	length	qstart	qend	qlen	sstart	send	slen	qframe
+0e59e2b8b112a34d280ae4	R7QUU0	2769	Rhodophyta	15,16-dihydrobiliverdin:ferredoxin oxidoreductase	272	1.27e-90	66.3	187	564	4	612	114	300	324	-1
+0e59e2b8b112a34d280ae4	XP_005711717.1	2769	Rhodophyta	unnamed protein product	272	1.27e-90	66.3	187	564	4	612	114	300	324	-1
+0e59e2b8b112a34d280ae4	A0A2V3ILS1	448386	Rhodophyta	15,16-dihydrobiliverdin:ferredoxin oxidoreductase	245	3.73e-80	60.4	187	564	4	612	113	299	314	-1

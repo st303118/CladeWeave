@@ -1,0 +1,73 @@
+sample	channel	lineage	taxid	transcripts	estimated_fragments
+SRR16464594	coding	unresolved		9	144.407
+SRR16464594	primary	bacteria	1236	2	0.0
+SRR16464594	primary	bacteria	28211	1	2.0
+SRR16464594	primary	stramenopiles		559	1358.111
+SRR16464594	primary	stramenopiles	2870	2	11.662
+SRR16464594	primary	stramenopiles	33836	5	4.0
+SRR16464594	primary	stramenopiles	33849	1461	2371.628
+SRR16464594	recovery_only	unresolved		8	15.0
+SRR16464594	unresolved	unresolved		493	4778.19
+SRR16464596	coding	unresolved		9	138.494
+SRR16464596	primary	bacteria	1236	2	3.0
+SRR16464596	primary	bacteria	28211	1	0.0
+SRR16464596	primary	stramenopiles		559	1277.998
+SRR16464596	primary	stramenopiles	2870	2	7.0
+SRR16464596	primary	stramenopiles	33836	5	6.0
+SRR16464596	primary	stramenopiles	33849	1461	2545.891
+SRR16464596	recovery_only	unresolved		8	12.444
+SRR16464596	unresolved	unresolved		493	4596.174
+SRR16464598	coding	unresolved		9	139.812
+SRR16464598	primary	bacteria	1236	2	3.0
+SRR16464598	primary	bacteria	28211	1	1.0
+SRR16464598	primary	stramenopiles		559	1159.648
+SRR16464598	primary	stramenopiles	2870	2	4.0
+SRR16464598	primary	stramenopiles	33836	5	6.0
+SRR16464598	primary	stramenopiles	33849	1461	2516.867
+SRR16464598	recovery_only	unresolved		8	10.0
+SRR16464598	unresolved	unresolved		493	4494.672
+SRR16464600	coding	unresolved		9	231.792
+SRR16464600	primary	bacteria	1236	2	0.0
+SRR16464600	primary	bacteria	28211	1	0.0
+SRR16464600	primary	stramenopiles		559	1883.53
+SRR16464600	primary	stramenopiles	2870	2	1.0
+SRR16464600	primary	stramenopiles	33836	5	5.0
+SRR16464600	primary	stramenopiles	33849	1461	2719.026
+SRR16464600	recovery_only	unresolved		8	25.562
+SRR16464600	unresolved	unresolved		493	4905.092
+SRR16464602	coding	unresolved		9	209.164
+SRR16464602	primary	bacteria	1236	2	0.0
+SRR16464602	primary	bacteria	28211	1	0.0
+SRR16464602	primary	stramenopiles		559	2195.003
+SRR16464602	primary	stramenopiles	2870	2	17.0
+SRR16464602	primary	stramenopiles	33836	5	3.0
+SRR16464602	primary	stramenopiles	33849	1461	3280.267
+SRR16464602	recovery_only	unresolved		8	25.267
+SRR16464602	unresolved	unresolved		493	4482.298
+SRR16464604	coding	unresolved		9	190.09
+SRR16464604	primary	bacteria	1236	2	0.0
+SRR16464604	primary	bacteria	28211	1	0.0
+SRR16464604	primary	stramenopiles		559	1944.897
+SRR16464604	primary	stramenopiles	2870	2	3.0
+SRR16464604	primary	stramenopiles	33836	5	4.0
+SRR16464604	primary	stramenopiles	33849	1461	3442.654
+SRR16464604	recovery_only	unresolved		8	32.747
+SRR16464604	unresolved	unresolved		493	4417.614
+SRR16464606	coding	unresolved		9	184.046
+SRR16464606	primary	bacteria	1236	2	0.0
+SRR16464606	primary	bacteria	28211	1	0.0
+SRR16464606	primary	stramenopiles		559	2234.34
+SRR16464606	primary	stramenopiles	2870	2	7.0
+SRR16464606	primary	stramenopiles	33836	5	8.0
+SRR16464606	primary	stramenopiles	33849	1461	3305.743
+SRR16464606	recovery_only	unresolved		8	11.101
+SRR16464606	unresolved	unresolved		493	4334.767
+SRR16464608	coding	unresolved		9	188.825
+SRR16464608	primary	bacteria	1236	2	0.0
+SRR16464608	primary	bacteria	28211	1	0.0
+SRR16464608	primary	stramenopiles		559	2251.143
+SRR16464608	primary	stramenopiles	2870	2	9.0
+SRR16464608	primary	stramenopiles	33836	5	8.0
+SRR16464608	primary	stramenopiles	33849	1461	3330.06
+SRR16464608	recovery_only	unresolved		8	12.817
+SRR16464608	unresolved	unresolved		493	4378.156

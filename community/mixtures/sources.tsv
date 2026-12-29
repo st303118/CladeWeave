@@ -1,0 +1,16 @@
+assembly	taxid	organism	url	group	paired	common	rare	absent
+GCA_981602585.1	81938	Porphyra dioica	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/981/602/585/GCA_981602585.1_PdioicaOST111/	Rhodophyta	0	200	6	0
+GCA_981691865.1	60544	Porphyra linearis	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/981/691/865/GCA_981691865.1_PlinearisGOES6/	Rhodophyta	0	200	6	0
+GCA_009829735.1	2788	Pyropia yezoensis	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/829/735/GCA_009829735.1_ASM982973v1/	Rhodophyta	60	200	6	0
+GCA_008690995.1	35688	Porphyridium purpureum	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/008/690/995/GCA_008690995.1_P_purpureum_CCMP1328_Hybrid_assembly/	Rhodophyta	0	200	6	0
+GCA_022539475.1	172961	Gracilaria domingensis	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/539/475/GCA_022539475.1_USP_GDom_1.0/	Rhodophyta	0	200	6	0
+GCA_964200205.2	43935	Ectocarpus fasciculatus	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/205/GCA_964200205.2_PHAEEfasS1_V1.2/	stramenopiles	60	100	297	200
+GCA_964200245.2	3012	Fucus distichus	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/245/GCA_964200245.2_PHAEFdis_V1.2/	stramenopiles	60	100	297	200
+GCA_002245835.2	3076	Chlorella sorokiniana	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/245/835/GCA_002245835.2_Chlorella_sorokiniana_2.0/	green_plants	60	100	297	200
+GCA_023343905.1	3077	Chlorella vulgaris	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/023/343/905/GCA_023343905.1_cvul/	green_plants	0	100	297	200
+GCA_000258705.1	574566	Coccomyxa subellipsoidea C-169	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/258/705/GCA_000258705.1_Coccomyxa_subellipsoidae_v2.0/	green_plants	60	100	297	200
+GCF_021134715.1	6669	Daphnia pulex	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/134/715/GCF_021134715.1_ASM2113471v1/	animals	60	100	297	200
+GCF_021234035.1	35523	Daphnia pulicaria	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/234/035/GCF_021234035.1_SC_F0-13Bv2/	animals	60	100	297	200
+GCA_026770615.1	483367	Pavlovales sp. CCMP2436	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/770/615/GCA_026770615.1_Pavlov2436_1/	haptophytes	60	100	297	200
+GCA_000315625.1	905079	Guillardia theta CCMP2712	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/315/625/GCA_000315625.1_Guith1/	outside	60	100	297	200
+GCA_000151315.2	595528	Capsaspora owczarzaki ATCC 30864	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/151/315/GCA_000151315.2_C_owczarzaki_V2/	outside	60	100	297	200

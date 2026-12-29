@@ -1,0 +1,92 @@
+{
+  "standard": {
+    "version": "0.7.0-dev",
+    "marker_screen": true,
+    "screen_sha256": "af16d377103373c152198dc6e7f8cc6e99236403a5d9ad7ad6e43cb2e8c98b16",
+    "mode": "both",
+    "target": "Rhodophyta",
+    "queries": 4880,
+    "primary": {
+      "green_plants": 843,
+      "unresolved": 2458,
+      "Rhodophyta": 442,
+      "stramenopiles": 1134,
+      "haptophytes": 1,
+      "animals": 1,
+      "fungi": 1
+    },
+    "channels": {
+      "primary": 2422,
+      "unresolved": 2049,
+      "recovery_only": 407,
+      "coding": 2
+    },
+    "automatic_species_de": false,
+    "origin": "24f67838784c80a29c955974690374c0d153741a7e9d6377960ddf78bff9b99a",
+    "outputs": {
+      "transcripts.tsv": "b2581b4b91b0a38e14c1cc1d3df1a12590b7dbcc6bbdad52da2618906f92fa2e",
+      "exploratory.tsv": "30328661a2e5626b327f861cdc5423261879251b8812e2d428e2c987b3f5c7da",
+      "focal.tsv": "b44ca15442b278e7a4dc534205a8c248ce97bc6a526ed07ec87fe31c85833713"
+    }
+  },
+  "removed": {
+    "version": "0.7.0-dev",
+    "marker_screen": true,
+    "screen_sha256": "af16d377103373c152198dc6e7f8cc6e99236403a5d9ad7ad6e43cb2e8c98b16",
+    "mode": "both",
+    "target": "Rhodophyta",
+    "queries": 4880,
+    "primary": {
+      "green_plants": 843,
+      "unresolved": 2458,
+      "Rhodophyta": 442,
+      "stramenopiles": 1134,
+      "haptophytes": 1,
+      "animals": 1,
+      "fungi": 1
+    },
+    "channels": {
+      "primary": 2422,
+      "unresolved": 2049,
+      "recovery_only": 407,
+      "coding": 2
+    },
+    "automatic_species_de": false,
+    "origin": "5fe30e85409349a50dcae9efa56618df0ac0e6897adbb5a016281c5cf5fbe7cc",
+    "outputs": {
+      "transcripts.tsv": "e970c5a7eb2e32e61d6802cb2b0e40df2d99500433226c7d873b2b715df7c97b",
+      "exploratory.tsv": "30328661a2e5626b327f861cdc5423261879251b8812e2d428e2c987b3f5c7da",
+      "focal.tsv": "b44ca15442b278e7a4dc534205a8c248ce97bc6a526ed07ec87fe31c85833713"
+    }
+  },
+  "extended": {
+    "version": "0.7.0-dev",
+    "marker_screen": true,
+    "screen_sha256": "af16d377103373c152198dc6e7f8cc6e99236403a5d9ad7ad6e43cb2e8c98b16",
+    "mode": "both",
+    "target": "Rhodophyta",
+    "queries": 4880,
+    "primary": {
+      "green_plants": 843,
+      "unresolved": 2458,
+      "Rhodophyta": 442,
+      "stramenopiles": 1134,
+      "haptophytes": 1,
+      "animals": 1,
+      "fungi": 1
+    },
+    "channels": {
+      "primary": 2422,
+      "unresolved": 2049,
+      "recovery_only": 407,
+      "coding": 2
+    },
+    "automatic_species_de": false,
+    "origin": "ddfba54770518bda0e9f90b428a721a044006d3ff1270679ac3377acd4dd1a8e",
+    "outputs": {
+      "transcripts.tsv": "21d6673eafad603809e49bd2572e06bebbd6ee24f2426cb4017e423b42160968",
+      "exploratory.tsv": "30328661a2e5626b327f861cdc5423261879251b8812e2d428e2c987b3f5c7da",
+      "focal.tsv": "b44ca15442b278e7a4dc534205a8c248ce97bc6a526ed07ec87fe31c85833713"
+    }
+  }
+}

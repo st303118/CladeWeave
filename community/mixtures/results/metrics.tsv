@@ -1,0 +1,124 @@
+axis	stratum	method	queries	mapped_truth	called	correct	incorrect	not_called	recall_pct	precision_pct
+controls	CDS	original	600	480	131	122	9	469	25.4167	93.1298
+controls	CDS	primary	600	480	185	175	10	415	36.4583	94.5946
+controls	CDS	recovery_only	600	480	28	24	4	572	5.0	85.7143
+controls	UTR	original	600	480	1	0	1	599	0.0	0.0
+controls	UTR	primary	600	480	5	5	0	595	1.0417	100.0
+controls	UTR	recovery_only	600	480	1	1	0	599	0.2083	100.0
+controls	junction	original	600	480	3	3	0	597	0.625	100.0
+controls	junction	primary	600	480	11	11	0	589	2.2917	100.0
+controls	junction	recovery_only	600	480	3	2	1	597	0.4167	66.6667
+controls	mRNA	original	600	480	59	53	6	541	11.0417	89.8305
+controls	mRNA	primary	600	480	83	76	7	517	15.8333	91.5663
+controls	mRNA	recovery_only	600	480	12	11	1	588	2.2917	91.6667
+group	Rhodophyta	original	1030	1030	420	414	6	610	40.1942	98.5714
+group	Rhodophyta	primary	1030	1030	415	407	8	615	39.5146	98.0723
+group	Rhodophyta	recovery_only	1030	1030	17	15	2	1013	1.4563	88.2353
+group	animals	original	1194	1194	247	244	3	947	20.4355	98.7854
+group	animals	primary	1194	1194	287	286	1	907	23.9531	99.6516
+group	animals	recovery_only	1194	1194	24	24	0	1170	2.0101	100.0
+group	green_plants	original	1791	1791	792	789	3	999	44.0536	99.6212
+group	green_plants	primary	1791	1791	812	811	1	979	45.282	99.8768
+group	green_plants	recovery_only	1791	1791	25	24	1	1766	1.34	96.0
+group	haptophytes	original	597	597	191	188	3	406	31.4908	98.4293
+group	haptophytes	primary	597	597	193	189	4	404	31.6583	97.9275
+group	haptophytes	recovery_only	597	597	11	10	1	586	1.675	90.9091
+group	outside	original	1194	0	74	0	74	1120		0.0
+group	outside	primary	1194	0	81	0	81	1113		0.0
+group	outside	recovery_only	1194	0	12	0	12	1182		0.0
+group	stramenopiles	original	1194	1194	88	59	29	1106	4.9414	67.0455
+group	stramenopiles	primary	1194	1194	292	270	22	902	22.6131	92.4658
+group	stramenopiles	recovery_only	1194	1194	7	1	6	1187	0.0838	14.2857
+length	1000+	original	949	791	276	260	16	673	32.8698	94.2029
+length	1000+	primary	949	791	304	288	16	645	36.4096	94.7368
+length	1000+	recovery_only	949	791	38	30	8	911	3.7927	78.9474
+length	300-599	original	2654	2217	681	637	44	1973	28.7325	93.5389
+length	300-599	primary	2654	2217	789	747	42	1865	33.6942	94.6768
+length	300-599	recovery_only	2654	2217	9	6	3	2645	0.2706	66.6667
+length	600-999	original	1515	1233	423	399	24	1092	32.3601	94.3262
+length	600-999	primary	1515	1233	482	458	24	1033	37.1452	95.0207
+length	600-999	recovery_only	1515	1233	35	24	11	1480	1.9465	68.5714
+length	<300	original	1882	1565	432	398	34	1450	25.4313	92.1296
+length	<300	primary	1882	1565	505	470	35	1377	30.0319	93.0693
+length	<300	recovery_only	1882	1565	14	14	0	1868	0.8946	100.0
+mixture	absent	original	2000	1600	476	450	26	1524	28.125	94.5378
+mixture	absent	primary	2000	1600	568	541	27	1432	33.8125	95.2465
+mixture	absent	recovery_only	2000	1600	25	17	8	1975	1.0625	68.0
+mixture	common	original	2000	1800	660	632	28	1340	35.1111	95.7576
+mixture	common	primary	2000	1800	694	664	30	1306	36.8889	95.6772
+mixture	common	recovery_only	2000	1800	33	28	5	1967	1.5556	84.8485
+mixture	rare	original	3000	2406	676	612	64	2324	25.4364	90.5325
+mixture	rare	primary	3000	2406	818	758	60	2182	31.5046	92.665
+mixture	rare	recovery_only	3000	2406	38	29	9	2962	1.2053	76.3158
+pooled	all	original	7000	5806	1812	1694	118	5188	29.1767	93.4879
+pooled	all	primary	7000	5806	2080	1963	117	4920	33.8099	94.375
+pooled	all	recovery_only	7000	5806	96	74	22	6904	1.2745	77.0833
+pooled	mapped	original	5806	5806	1738	1694	44	4068	29.1767	97.4684
+pooled	mapped	primary	5806	5806	1999	1963	36	3807	33.8099	98.1991
+pooled	mapped	recovery_only	5806	5806	84	74	10	5722	1.2745	88.0952
+region	UTR_only	original	166	153	1	1	0	165	0.6536	100.0
+region	UTR_only	primary	166	153	5	5	0	161	3.268	100.0
+region	UTR_only	recovery_only	166	153	0	0	0	166	0.0	
+region	intact_CDS	original	846	678	235	223	12	611	32.8909	94.8936
+region	intact_CDS	primary	846	678	271	259	12	575	38.2006	95.572
+region	intact_CDS	recovery_only	846	678	23	13	10	823	1.9174	56.5217
+region	intact_CDS_with_UTR	original	752	701	123	116	7	629	16.5478	94.3089
+region	intact_CDS_with_UTR	primary	752	701	157	150	7	595	21.398	95.5414
+region	intact_CDS_with_UTR	recovery_only	752	701	11	8	3	741	1.1412	72.7273
+region	partial_CDS	original	4261	3375	1289	1197	92	2972	35.4667	92.8627
+region	partial_CDS	primary	4261	3375	1438	1348	90	2823	39.9407	93.7413
+region	partial_CDS	recovery_only	4261	3375	45	36	9	4216	1.0667	80.0
+region	partial_with_UTR	original	975	899	164	157	7	811	17.4638	95.7317
+region	partial_with_UTR	primary	975	899	209	201	8	766	22.3582	96.1722
+region	partial_with_UTR	recovery_only	975	899	17	17	0	958	1.891	100.0
+species	Capsaspora owczarzaki ATCC 30864	original	597	0	49	0	49	548		0.0
+species	Capsaspora owczarzaki ATCC 30864	primary	597	0	54	0	54	543		0.0
+species	Capsaspora owczarzaki ATCC 30864	recovery_only	597	0	7	0	7	590		0.0
+species	Chlorella sorokiniana	original	597	597	266	266	0	331	44.5561	100.0
+species	Chlorella sorokiniana	primary	597	597	267	267	0	330	44.7236	100.0
+species	Chlorella sorokiniana	recovery_only	597	597	7	7	0	590	1.1725	100.0
+species	Chlorella vulgaris	original	597	597	334	334	0	263	55.9464	100.0
+species	Chlorella vulgaris	primary	597	597	339	339	0	258	56.7839	100.0
+species	Chlorella vulgaris	recovery_only	597	597	4	4	0	593	0.67	100.0
+species	Coccomyxa subellipsoidea C-169	original	597	597	192	189	3	405	31.6583	98.4375
+species	Coccomyxa subellipsoidea C-169	primary	597	597	206	205	1	391	34.3384	99.5146
+species	Coccomyxa subellipsoidea C-169	recovery_only	597	597	14	13	1	583	2.1776	92.8571
+species	Daphnia pulex	original	597	597	137	136	1	460	22.7806	99.2701
+species	Daphnia pulex	primary	597	597	160	160	0	437	26.8007	100.0
+species	Daphnia pulex	recovery_only	597	597	14	14	0	583	2.3451	100.0
+species	Daphnia pulicaria	original	597	597	110	108	2	487	18.0905	98.1818
+species	Daphnia pulicaria	primary	597	597	127	126	1	470	21.1055	99.2126
+species	Daphnia pulicaria	recovery_only	597	597	10	10	0	587	1.675	100.0
+species	Ectocarpus fasciculatus	original	597	597	53	44	9	544	7.3702	83.0189
+species	Ectocarpus fasciculatus	primary	597	597	169	160	9	428	26.8007	94.6746
+species	Ectocarpus fasciculatus	recovery_only	597	597	6	1	5	591	0.1675	16.6667
+species	Fucus distichus	original	597	597	35	15	20	562	2.5126	42.8571
+species	Fucus distichus	primary	597	597	123	110	13	474	18.4255	89.4309
+species	Fucus distichus	recovery_only	597	597	1	0	1	596	0.0	0.0
+species	Gracilaria domingensis	original	206	206	93	93	0	113	45.1456	100.0
+species	Gracilaria domingensis	primary	206	206	93	93	0	113	45.1456	100.0
+species	Gracilaria domingensis	recovery_only	206	206	6	6	0	200	2.9126	100.0
+species	Guillardia theta CCMP2712	original	597	0	25	0	25	572		0.0
+species	Guillardia theta CCMP2712	primary	597	0	27	0	27	570		0.0
+species	Guillardia theta CCMP2712	recovery_only	597	0	5	0	5	592		0.0
+species	Pavlovales sp. CCMP2436	original	597	597	191	188	3	406	31.4908	98.4293
+species	Pavlovales sp. CCMP2436	primary	597	597	193	189	4	404	31.6583	97.9275
+species	Pavlovales sp. CCMP2436	recovery_only	597	597	11	10	1	586	1.675	90.9091
+species	Porphyra dioica	original	206	206	118	117	1	88	56.7961	99.1525
+species	Porphyra dioica	primary	206	206	116	115	1	90	55.8252	99.1379
+species	Porphyra dioica	recovery_only	206	206	5	5	0	201	2.4272	100.0
+species	Porphyra linearis	original	206	206	118	117	1	88	56.7961	99.1525
+species	Porphyra linearis	primary	206	206	117	116	1	89	56.3107	99.1453
+species	Porphyra linearis	recovery_only	206	206	1	1	0	205	0.4854	100.0
+species	Porphyridium purpureum	original	206	206	28	24	4	178	11.6505	85.7143
+species	Porphyridium purpureum	primary	206	206	26	20	6	180	9.7087	76.9231
+species	Porphyridium purpureum	recovery_only	206	206	2	0	2	204	0.0	0.0
+species	Pyropia yezoensis	original	206	206	63	63	0	143	30.5825	100.0
+species	Pyropia yezoensis	primary	206	206	63	63	0	143	30.5825	100.0
+species	Pyropia yezoensis	recovery_only	206	206	3	3	0	203	1.4563	100.0
+strand	+	original	3438	2847	909	849	60	2529	29.8209	93.3993
+strand	+	primary	3438	2847	1035	977	58	2403	34.3168	94.3961
+strand	+	recovery_only	3438	2847	52	42	10	3386	1.4752	80.7692
+strand	-	original	3562	2959	903	845	58	2659	28.5569	93.577
+strand	-	primary	3562	2959	1045	986	59	2517	33.3221	94.3541
+strand	-	recovery_only	3562	2959	44	32	12	3518	1.0814	72.7273

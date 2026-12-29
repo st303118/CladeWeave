@@ -1,0 +1,39 @@
+assembly	taxid	species	organism	genus	lineage	sample	url	role	strain
+GCA_964200065.2	2880	2880	Ectocarpus siliculosus	Ectocarpus	stramenopiles	SAMEA115803481	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/065/GCA_964200065.2_PHAEEsilM_V1.2/	anchor	strain=Ec864m
+GCA_964200205.2	43935	43935	Ectocarpus fasciculatus	Ectocarpus	stramenopiles	SAMEA115803488	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/205/GCA_964200205.2_PHAEEfasS1_V1.2/	anchor	strain=EfasUO1
+GCA_054859355.2	44689	44689	Dictyostelium discoideum	Dictyostelium	amoebozoans	SAMN50418740	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/859/355/GCA_054859355.2_ASM54859355v2/	anchor	strain=OT3A
+GCA_054859145.1	361072	361072	Dictyostelium citrinum	Dictyostelium	amoebozoans	SAMN50418744	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/859/145/GCA_054859145.1_ASM5485914v1/	anchor	strain=Cf3b
+GCA_051989455.1	3702	3702	Arabidopsis thaliana	Arabidopsis	green_plants	SAMN50083689	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/051/989/455/GCA_051989455.1_AtEden1-20190304/	anchor	Eden-1
+GCA_944990045.1	59689	59689	Arabidopsis lyrata	Arabidopsis	green_plants	SAMEA110177242	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/944/990/045/GCA_944990045.1_MN47_v2/	anchor	MN47_v2
+GCA_037830525.2	145522	145522	Nannochloropsis oceanica	Nannochloropsis	stramenopiles	SAMN39538505	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/037/830/525/GCA_037830525.2_Noce_CCAP84910_1.0/	anchor	strain=CCAP849/10
+GCA_004565275.1	1027361	2511165	Nannochloropsis salina CCMP1776	Nannochloropsis	stramenopiles	SAMN10354914	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/565/275/GCA_004565275.1_ASM456527v1/	anchor	strain=CCMP1776
+GCA_059731515.1	267566	267566	Skeletonema dohrnii	Skeletonema	stramenopiles	SAMD00735307	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/515/GCA_059731515.1_SDAri07_1.0/	anchor	strain=SC_Ari07
+GCA_059731635.1	2843	2843	Skeletonema costatum	Skeletonema	stramenopiles	SAMD00735305	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/635/GCA_059731635.1_SCAri12_1.0/	anchor	strain=SC_Ari12
+GCA_059731335.1	216823	216823	Skeletonema menzelii	Skeletonema	stramenopiles	SAMD00735311	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/335/GCA_059731335.1_Smen_1.0/	anchor	strain=NIES-2842
+GCA_000310025.1	2880	2880	Ectocarpus siliculosus	Ectocarpus	stramenopiles	SAMEA2271914	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/310/025/GCA_000310025.1_ASM31002v1/	strain	strain=Ec 32
+GCA_964200585.2	43935	43935	Ectocarpus fasciculatus	Ectocarpus	stramenopiles	SAMEA115094113	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/585/GCA_964200585.2_PHAEEfasS2_V1.2/	strain	strain=EfasUO2
+GCA_054859385.2	44689	44689	Dictyostelium discoideum	Dictyostelium	amoebozoans	SAMN50418739	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/859/385/GCA_054859385.2_ASM54859385v2/	strain	strain=CR116C
+GCA_054859325.2	361072	361072	Dictyostelium citrinum	Dictyostelium	amoebozoans	SAMN50418745	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/859/325/GCA_054859325.2_ASM54859325v2/	strain	strain=GS8b
+GCA_001651475.1	3702	3702	Arabidopsis thaliana	Arabidopsis	green_plants	SAMN04457953	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/651/475/GCA_001651475.1_Ler_Assembly/	strain	ecotype=Landsberg erecta
+GCA_975143455.1	59689	59689	Arabidopsis lyrata	Arabidopsis	green_plants	SAMEA119980873	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/975/143/455/GCA_975143455.1_PTP_v0/	strain	PTP_v0
+GCA_051622145.2	145522	145522	Nannochloropsis oceanica	Nannochloropsis	stramenopiles	SAMN49944479	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/051/622/145/GCA_051622145.2_ASM5162214v2/	strain	strain=IMET1
+GCA_964200615.2	2880	2880	Ectocarpus siliculosus	Ectocarpus	stramenopiles	SAMEA115094123	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/615/GCA_964200615.2_PHAEEsilF_V1.2/	represented	strain=Ec863f
+GCA_964275335.2	43935	43935	Ectocarpus fasciculatus	Ectocarpus	stramenopiles	SAMEA116099866	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/275/335/GCA_964275335.2_PHAEEfasF_V1.2/	represented	strain=Ec846f
+GCA_054883475.1	44689	44689	Dictyostelium discoideum	Dictyostelium	amoebozoans	SAMN50418738	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/883/475/GCA_054883475.1_ASM5488347v1/	represented	strain=AX2-214
+GCA_062066454.1	361072	361072	Dictyostelium citrinum	Dictyostelium	amoebozoans	SAMN50418743	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/062/066/454/GCA_062066454.1_ASM62066454v1/	represented	strain=KGL29A
+GCA_052361225.1	3702	3702	Arabidopsis thaliana	Arabidopsis	green_plants	SAMN50085623	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/052/361/225/GCA_052361225.1_AtNW77-20190304/	represented	NW77
+GCA_975143475.1	59689	59689	Arabidopsis lyrata	Arabidopsis	green_plants	SAMEA119980871	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/975/143/475/GCA_975143475.1_AL27_v1/	represented	AL27_v1
+GCA_054655715.1	145522	145522	Nannochloropsis oceanica	Nannochloropsis	stramenopiles	SAMD00896410	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/655/715/GCA_054655715.1_N._oceanica_NIES-2245_genome_v0.9/	represented	strain=NIES-2145
+GCA_059731425.1	267566	267566	Skeletonema dohrnii	Skeletonema	stramenopiles	SAMD00735308	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/425/GCA_059731425.1_SDMZ01_1.0/	represented	strain=SD_MZ01
+GCA_059731545.1	2843	2843	Skeletonema costatum	Skeletonema	stramenopiles	SAMD00735306	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/545/GCA_059731545.1_SCHP35_1.0/	represented	strain=SCHP35
+GCA_036940005.2	216823	216823	Skeletonema menzelii	Skeletonema	stramenopiles	SAMN27511166	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/036/940/005/GCA_036940005.2_ASM3694000v2/	represented	strain=AJA215-34
+GCA_964200395.2	690460	690460	Ectocarpus crouaniorum	Ectocarpus	stramenopiles	SAMEA115094107	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/395/GCA_964200395.2_PHAEEcroF_V1.2/	absent	strain=Ec861f
+GCA_964200165.2	1535357	1535357	Ectocarpus sp. 1 AP-2014	Ectocarpus	stramenopiles	SAMEA115094129	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/165/GCA_964200165.2_PHAEEsp1M_V1.2/	absent	strain=Ec sil Puy CHCH Z9 G3m
+GCA_054859205.2	3454433	3454433	Dictyostelium cf. discoideum	Dictyostelium	amoebozoans	SAMN50418741	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/859/205/GCA_054859205.2_ASM54859205v2/	absent	strain=M4B
+GCA_054859025.1	142830	142830	Dictyostelium dimigraforme	Dictyostelium	amoebozoans	SAMN50418746	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/054/859/025/GCA_054859025.1_ASM5485902v1/	absent	strain=Ar5b
+GCA_964271285.1	81970	81970	Arabidopsis halleri	Arabidopsis	green_plants	SAMEA114709985	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/271/285/GCA_964271285.1_ddAraHall_1.3/	absent	ddAraHall_1.3
+GCA_964263825.1	347883	347883	Arabidopsis arenicola	Arabidopsis	green_plants	SAMEA116002107	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/263/825/GCA_964263825.1_bc1012/	absent	bc1012
+GCA_030871285.1	267567	267567	Skeletonema marinoi	Skeletonema	stramenopiles	SAMN35748627	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/871/285/GCA_030871285.1_GU_Smar_1.1.8/	absent	strain=R05AC
+GCA_059731365.1	267983	267983	Skeletonema japonicum	Skeletonema	stramenopiles	SAMD00735310	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/365/GCA_059731365.1_SJ_1.0/	absent	strain=SJ_T01
+GCA_059731245.1	267982	267982	Skeletonema tropicum	Skeletonema	stramenopiles	SAMD00735314	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/245/GCA_059731245.1_STKao_1.0/	absent	strain=ST_Kao
+GCA_059731305.1	41457	41457	Skeletonema pseudocostatum	Skeletonema	stramenopiles	SAMD00735312	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/305/GCA_059731305.1_SP_1.0/	absent	strain=NIES-2843

@@ -1,0 +1,5 @@
+rule	correct	wrong	absent_calls	withdrawn_calls	chimera_calls	present_queries	precision	recall	pass_all
+legacy	459	34	34	0	0	2400	0.931034	0.19125	False
+screened	228	0	0	0	0	2400	1.0	0.095	False
+withdraw_legacy	413	0	0	0	0	2160	1.0	0.191204	False
+withdraw_screened	223	0	0	0	0	2160	1.0	0.103241	False

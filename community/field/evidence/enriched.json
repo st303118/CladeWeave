@@ -1,0 +1,12 @@
+{
+  "outputs": {
+    "labels.tsv": "7be8057a6c38c75eb383bfb6cde39564fd325811f93c618bbb1944d9e3d99720",
+    "query.fa": "7573856812d5203e5fc196087631c49a1c990ee85b6dd0d2abb6d2fa1ad5d669"
+  },
+  "sources": {
+    "alveolates": 13258,
+    "animals": 2628,
+    "stramenopiles": 6645
+  },
+  "total": 8645
+}

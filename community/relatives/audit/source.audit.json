@@ -1,0 +1,11 @@
+{
+  "checked_source_segments": {
+    "represented": 2480,
+    "absent": 2480
+  },
+  "assemblies": 31,
+  "queries": 4880,
+  "unique_de_templates": 4800,
+  "prior_locus_accession_overlap": 0,
+  "query_sha256": "0aa16b452d83ee37b16cad2efaf8fe487b3f6f7171cd19481a8a962f0292a6b1"
+}

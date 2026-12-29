@@ -1,0 +1,99 @@
+{
+  "excluded": [
+    2768,
+    2902,
+    4554,
+    4910,
+    5786,
+    6237,
+    7090,
+    35127,
+    70448,
+    81525,
+    191392
+  ],
+  "sources": {
+    "28985": {
+      "name": "Kluyveromyces lactis",
+      "assembly": "GCF_000002515.2",
+      "sha256": "337b9fe7f082d9421fca0cee48507d0de94b208fc7884d3b60030e9f7fbf0ae3",
+      "exclude": 4910
+    },
+    "431895": {
+      "name": "Monosiga brevicollis MX1",
+      "assembly": "GCF_000002865.3",
+      "sha256": "975256f7376481fddc5f0e0e13193081a4a7a92b09f4f0f35c92f5ffa5d89b6c",
+      "exclude": 81525
+    },
+    "6239": {
+      "name": "Caenorhabditis elegans",
+      "assembly": "GCF_000002985.6",
+      "sha256": "f24d1d68f4c5332d1e8b0086e208292e360543ef241151b6b3377223d7a43cc3",
+      "exclude": 6237
+    },
+    "296543": {
+      "name": "Thalassiosira pseudonana CCMP1335",
+      "assembly": "GCF_000149405.2",
+      "sha256": "cd6d5d22d23c55f49ead0a68798ef1a2ecb856de6c24da28c03409dc01c3409d",
+      "exclude": 35127
+    },
+    "5786": {
+      "name": "Dictyostelium purpureum",
+      "assembly": "GCF_000190715.1",
+      "sha256": "125d9b9f3c453a22cef5e571a138c626828b10ea4c570ce029c721ee1bfb6670",
+      "exclude": 5786
+    },
+    "70448": {
+      "name": "Ostreococcus tauri",
+      "assembly": "GCF_000214015.3",
+      "sha256": "12924a6da5bbe2503d497c6cf9a281e6bf908f12d381bcdbb9f1ba52afaa290c",
+      "exclude": 70448
+    },
+    "4555": {
+      "name": "Setaria italica",
+      "assembly": "GCF_000263155.2",
+      "sha256": "e0d3b186c508c85fd2d8bfc2d27260a64d9838b42a3f1b2b22a57b423aa2ec79",
+      "exclude": 4554
+    },
+    "2769": {
+      "name": "Chondrus crispus",
+      "assembly": "GCF_000350225.1",
+      "sha256": "d309cdcd21c214109334c3d465b4124ee8ee14ceca07683602d0a0a5e9f6abbb",
+      "exclude": 2768
+    },
+    "280463": {
+      "name": "Emiliania huxleyi CCMP1516",
+      "assembly": "GCF_000372725.1",
+      "sha256": "43c9bcf2b96e0b9b8c6857e78b52401202c52e90d88b69b0f4c82840ced37603",
+      "exclude": 2902
+    },
+    "3075": {
+      "name": "Auxenochlorella protothecoides",
+      "assembly": "GCF_000733215.1",
+      "sha256": "27465090a6f2aeb721dbfff9b6cf11a5cc3e78ce015335a8bdeea1cdf0e97317",
+      "exclude": 191392
+    },
+    "7091": {
+      "name": "Bombyx mori",
+      "assembly": "GCF_030269925.1",
+      "sha256": "76a723f599f0cfcb2832d64a20b6b131c6aad155e010ad88b2b2cb326a28a0e0",
+      "exclude": 7090
+    }
+  },
+  "counts": {
+    "faa_kept": 989959,
+    "faa_taxon": 49480,
+    "faa_exact": 368,
+    "fna_kept": 214356,
+    "fna_taxon": 21344
+  },
+  "loci": 7650,
+  "omitted_loci": 6300,
+  "extension_sha256": null,
+  "output_sha256": {
+    "queries.fa": "41c83fbff2f0421cbb2bf7121ae6b37c3fbd49bb78f434f2908d13a0f283d5e7",
+    "panel.fna": "85b0204f620621978be37c6153ad453b72d004e567ddc434bf3475ef6098763c",
+    "truth.tsv": "5715cd4b5cbd551408351681b088bcb44a99c45b604bf93ad8f71afce3e07203",
+    "panel.faa": "e51a2ab4332674e126066f35609225381b88a40abd46e8ee52a3fbf2ab5cbe0a"
+  }
+}

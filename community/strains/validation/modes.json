@@ -1,0 +1,98 @@
+{
+  "base_exploratory": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 2,
+      "amoebozoans": 4,
+      "animals": 35,
+      "bacteria": 6,
+      "fungi": 1,
+      "green_plants": 780,
+      "haptophytes": 5,
+      "stramenopiles": 1287,
+      "unresolved": 2759,
+      "viruses": 1
+    },
+    "run": "fc7754095bec7534e6e297e7f6e017b513b6c77645a85408d86f416e494cf385"
+  },
+  "base_green_plants": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 2,
+      "amoebozoans": 4,
+      "animals": 35,
+      "bacteria": 6,
+      "fungi": 1,
+      "green_plants": 780,
+      "haptophytes": 5,
+      "stramenopiles": 1287,
+      "unresolved": 2759,
+      "viruses": 1
+    },
+    "run": "fc7754095bec7534e6e297e7f6e017b513b6c77645a85408d86f416e494cf385"
+  },
+  "base_stramenopiles": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 2,
+      "amoebozoans": 4,
+      "animals": 35,
+      "bacteria": 6,
+      "fungi": 1,
+      "green_plants": 780,
+      "haptophytes": 5,
+      "stramenopiles": 1287,
+      "unresolved": 2759,
+      "viruses": 1
+    },
+    "run": "fc7754095bec7534e6e297e7f6e017b513b6c77645a85408d86f416e494cf385"
+  },
+  "broad_exploratory": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 2,
+      "amoebozoans": 4,
+      "animals": 22,
+      "bacteria": 5,
+      "fungi": 1,
+      "green_plants": 779,
+      "haptophytes": 5,
+      "stramenopiles": 1282,
+      "unresolved": 2779,
+      "viruses": 1
+    },
+    "run": "de0db40404af43fed718cecb1dce1489401c540a2ce299cd07b3b821aa20dc36"
+  },
+  "broad_green_plants": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 2,
+      "amoebozoans": 4,
+      "animals": 22,
+      "bacteria": 5,
+      "fungi": 1,
+      "green_plants": 779,
+      "haptophytes": 5,
+      "stramenopiles": 1282,
+      "unresolved": 2779,
+      "viruses": 1
+    },
+    "run": "de0db40404af43fed718cecb1dce1489401c540a2ce299cd07b3b821aa20dc36"
+  },
+  "broad_stramenopiles": {
+    "checked": 4880,
+    "lineages": {
+      "Rhodophyta": 2,
+      "amoebozoans": 4,
+      "animals": 22,
+      "bacteria": 5,
+      "fungi": 1,
+      "green_plants": 779,
+      "haptophytes": 5,
+      "stramenopiles": 1282,
+      "unresolved": 2779,
+      "viruses": 1
+    },
+    "run": "de0db40404af43fed718cecb1dce1489401c540a2ce299cd07b3b821aa20dc36"
+  }
+}

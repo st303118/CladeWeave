@@ -1,0 +1,53 @@
+{
+  "assemblies": {
+    "GCF_000091205.1_ASM9120v1": {
+      "taxid": 280699,
+      "group": "Rhodophyta",
+      "md5": "445f3edeb4fcde634694a0b58718a2cf",
+      "sha256": "62eb1b63a9b3575f54030bb7a7e788a81de17d1dbdcbae0d3a79ede56f35abfc",
+      "genus": "Cyanidioschyzon"
+    },
+    "GCF_000150955.2_ASM15095v2": {
+      "taxid": 556484,
+      "group": "stramenopiles",
+      "md5": "5aa83b6f134281fc4d9c261c4e9c1c38",
+      "sha256": "89a4d999f9796e3445371e3689019c07c77abbb8ecefeb175caddcde8b00b9ef",
+      "genus": "Phaeodactylum"
+    },
+    "GCF_000002945.2_ASM294v3": {
+      "taxid": 284812,
+      "group": "fungi",
+      "md5": "4f12034459c71b430f0c773ac5956e40",
+      "sha256": "7faced26125e14e87244e1ec31b10f5c8f0da7dab666e8510c03c56277faac41",
+      "genus": "Schizosaccharomyces"
+    },
+    "GCF_000001735.4_TAIR10.1": {
+      "taxid": 3702,
+      "group": "green_plants",
+      "md5": "50b54b33e15da4f1c873bc3015161151",
+      "sha256": "1c1230071139410faf6b5fce6d5d7ef2f7919ebebd0da45176d3cc8539a5bf45",
+      "genus": "Arabidopsis"
+    }
+  },
+  "genera": [
+    2849,
+    3701,
+    4895,
+    45156
+  ],
+  "excluded_or_retained": {
+    "kept": 554079,
+    "genus_excluded": 21901,
+    "missing_lineage": 79,
+    "sequence_excluded": 14
+  },
+  "seed": 854967,
+  "records": 6000,
+  "n_loci": 2000,
+  "fasta": "aa55988251b53a64f7eae5502065b07367182c09b9e9bce7a76bf8d9107e533c",
+  "truth": "595aa37e55dbfe4b5ba366277d896b0fe2b0b2691f52ff6c3c801001148522d8",
+  "search_panel": "4c2cfc2398ddbe4d30e157c2976c76485c7b52143459b404a02595414c3ef393",
+  "full_panel": "ee99d69f61547d4730fb5e3f71fa574447fbf51f7e841704a3b0f18b98321ac5",
+  "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304",
+  "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26"
+}

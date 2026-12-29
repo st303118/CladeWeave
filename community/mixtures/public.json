@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "CDS": 600,
+    "UTR": 600,
+    "absent": 2000,
+    "common": 2000,
+    "field": 5000,
+    "junction": 600,
+    "mRNA": 600,
+    "rare": 3000
+  },
+  "field": "ef2ae650d135e18de36b0fcdcbb8c267f6ca008b6a27b29d476869c6f4c7eb7f",
+  "files": {
+    "mask.tsv": "1d05e42f7243e27022edbee1834c67ecd036f190d28ed76a47788d129f32ac6f",
+    "query.fa": "27eabea83cbaa4772e25ae81173b8ade28c83c2a442f8bd10a59f1f15f4496dc",
+    "truth.tsv": "9601799ef1b117c92a4f1c1390bcae3f11ca567a3ec7109e123141be4706bcf5"
+  },
+  "length_profile": "3f9b7e80de6b1c898506edc106ebae0351f503dc7b7b08d35ca529db620acc1f",
+  "seed": 735127,
+  "sources": {
+    "GCA_000151315.2/cds_from_genomic.fna.gz": "43012705cc88100ae3178434ee7038ac13d5ce958491d328a70d3fd4b0b9643d",
+    "GCA_000151315.2/rna_from_genomic.fna.gz": "a489e9c4c3d52b2fc64dfc6508dfc43218c449099d349d774a291a80b3a6ef4f",
+    "GCA_000258705.1/cds_from_genomic.fna.gz": "e155685fe8a8cb857052840fd45f1a7c5d778c9913367e8a492e5042d62e30ff",
+    "GCA_000258705.1/rna_from_genomic.fna.gz": "760fcaf20353c8336a1306ff048d9627f6e4a460181ac75b9ca594d20edd103a",
+    "GCA_000315625.1/cds_from_genomic.fna.gz": "c302cb01a5a7ef57787f078644adc2ac3b2c037b89d1227f3278822746d2165f",
+    "GCA_000315625.1/rna_from_genomic.fna.gz": "3615caf193943a2480dcd79f75ae29b7d2635211a125b5b548c4fb49a9fbd595",
+    "GCA_002245835.2/cds_from_genomic.fna.gz": "2e391866ed5a20a463891bc6347163c84f78ca849eee44ba73d988b48f33a58a",
+    "GCA_002245835.2/rna_from_genomic.fna.gz": "2457d345053a4315fb21bb09c1d6097d801e4816574a7f7b64633f70f752d047",
+    "GCA_008690995.1/cds_from_genomic.fna.gz": "e902f799d23e3be35b90ddcb69e47b208b0932ef649648ae82676f666b7fdbd1",
+    "GCA_008690995.1/rna_from_genomic.fna.gz": "99913ed830074e1c6cbc62e4d7faca19867ab66bea5e89cf2430a3bdf3ab9ad6",
+    "GCA_009829735.1/cds_from_genomic.fna.gz": "51b26eaa799d6c43117b8e5f63d29f2ad32498bd12456f2721816e12f3c5bddf",
+    "GCA_009829735.1/rna_from_genomic.fna.gz": "60b358d7feb5952f09e44360969e7f2884c1ce3d7365b77ca00a460e443396a5",
+    "GCA_022539475.1/cds_from_genomic.fna.gz": "c98b3a715feb5f019d335085b544a2fa23e70560f02f71eca8a760ac0bddeb26",
+    "GCA_022539475.1/rna_from_genomic.fna.gz": "7fe92036fd27fffaba23248d3cf6912b1e220355e4470d98f070c2b062201e38",
+    "GCA_023343905.1/cds_from_genomic.fna.gz": "79728658e3287e21a7bbfcae7b083d923cd584eeb4240a90863ad7799d5ff40b",
+    "GCA_023343905.1/rna_from_genomic.fna.gz": "18810067674449ff7728bb37b133e56ffe96b87c88e144c2bfe5b3ea52e54052",
+    "GCA_026770615.1/cds_from_genomic.fna.gz": "6903123aebdf4810bc2a901eb3d626ad3590a5ede4c2cb23863382271ef703d3",
+    "GCA_026770615.1/rna_from_genomic.fna.gz": "921b28017863e868f42503a10c3251ac2c6b79441a7f5455c21cbf7b5064162f",
+    "GCA_964200205.2/cds_from_genomic.fna.gz": "750c816b8c9bf1bdebe528a1faf705b7d4b3c7baefb76908a46e1ec97f500502",
+    "GCA_964200205.2/rna_from_genomic.fna.gz": "edf9476bc9eaa948676486c3aff85db57966562990b80fc6b61f7a5de0e5d216",
+    "GCA_964200245.2/cds_from_genomic.fna.gz": "4847d992eb954bbd389671a639100b844265549e1113416b7dba7eaac274037e",
+    "GCA_964200245.2/rna_from_genomic.fna.gz": "dfc26edf51a3d365a99e48bae0d86904bd3fa0056e9c94339b401d5fd3d6fdda",
+    "GCA_981602585.1/cds_from_genomic.fna.gz": "d4abfa2a0a1f5003d41ddc880987b2f243d973adcd40e9563c9c79d703fefb45",
+    "GCA_981602585.1/rna_from_genomic.fna.gz": "e741d24a7ed78a39cafc69d4a2a7e6eda6b8255e7d96acab480a777dd1ba03bb",
+    "GCA_981691865.1/cds_from_genomic.fna.gz": "eeb173a24b0dc25ea22d2c008807b9bdb903b6b78ce8c55843ca9c6c05910889",
+    "GCA_981691865.1/rna_from_genomic.fna.gz": "1522ae719f4f6691991e8139a1f5101be4a393b9674f7b48d03fc3af69f2ab24",
+    "GCF_021134715.1/cds_from_genomic.fna.gz": "d7ec75be13ae95057b835bbf81db974883c95705694664ccfff562f34bb44c01",
+    "GCF_021134715.1/rna_from_genomic.fna.gz": "d226f8251149f0cc22e8b4838524cd77a7fbb2979b731d155a233dde00dab918",
+    "GCF_021234035.1/cds_from_genomic.fna.gz": "c98063cb675fa30fa46ae7cab9d2b7f6ea1ad362e5a0b4a4f1e8118f58cfaad4",
+    "GCF_021234035.1/rna_from_genomic.fna.gz": "89855b527f04d822275889ca3439ba3f4490f475048bba47ae89131fca9c48de"
+  }
+}

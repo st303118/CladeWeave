@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "mask.tsv": "1d05e42f7243e27022edbee1834c67ecd036f190d28ed76a47788d129f32ac6f",
+    "query.fa": "27eabea83cbaa4772e25ae81173b8ade28c83c2a442f8bd10a59f1f15f4496dc",
+    "truth.tsv": "9601799ef1b117c92a4f1c1390bcae3f11ca567a3ec7109e123141be4706bcf5"
+  },
+  "known_loci": 7600,
+  "mixtures": 7000,
+  "paired_loci": 600,
+  "field": 5000,
+  "lengths_median": 453.0,
+  "length_profile_median": 506.0,
+  "unique_oriented_mixture_sequences": 7000,
+  "regions": {
+    "intact_CDS": 846,
+    "partial_CDS": 4261,
+    "partial_with_UTR": 975,
+    "intact_CDS_with_UTR": 752,
+    "UTR_only": 166
+  },
+  "previous_locus_overlap": 0
+}

@@ -1,0 +1,19 @@
+sample	channel	n	correct	wrong	precision_pct	focal_calls	focal_correct
+absent	primary	157	157	0	100.0	0	0
+absent	recovery_only	27	27	0	100.0	0	0
+absent	unresolved	216				0	0
+balanced	primary	562	559	3	99.4662	52	52
+balanced	recovery_only	141	137	4	97.1631	24	24
+balanced	unresolved	1047				0	0
+coding	primary	1178	1173	5	99.5756	53	53
+coding	recovery_only	262	257	5	98.0916	24	24
+coding	unresolved	1909				0	0
+rare	primary	459	457	2	99.5643	1	1
+rare	recovery_only	94	93	1	98.9362	0	0
+rare	unresolved	646				0	0
+short	primary	311	307	4	98.7138	22	22
+short	recovery_only	185	182	3	98.3784	12	12
+short	unresolved	1254				0	0
+shuffled	primary	0	0	0		0	0
+shuffled	recovery_only	0	0	0		0	0
+shuffled	unresolved	1750				0	0

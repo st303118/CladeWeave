@@ -1,0 +1,26 @@
+use	assembly	taxid	organism	url
+reference	GCF_000001215.4	7227	Drosophila melanogaster	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/215/GCF_000001215.4_Release_6_plus_ISO1_MT/
+test	GCF_000002515.2	28985	Kluyveromyces lactis	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/515/GCF_000002515.2_ASM251v1/
+reference	GCF_000002595.2	3055	Chlamydomonas reinhardtii	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/595/GCF_000002595.2_Chlamydomonas_reinhardtii_v5.5/
+test	GCF_000002865.3	431895	Monosiga brevicollis MX1	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/865/GCF_000002865.3_V1.0/
+test	GCF_000002985.6	6239	Caenorhabditis elegans	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/985/GCF_000002985.6_WBcel235/
+reference	GCF_000003195.3	4558	Sorghum bicolor	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/195/GCF_000003195.3_Sorghum_bicolor_NCBIv3/
+reference	GCF_000004695.1	352472	Dictyostelium discoideum AX4	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/695/GCF_000004695.1_dicty_2.7/
+reference	GCF_000090985.2	296587	Micromonas commoda	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/090/985/GCF_000090985.2_ASM9098v2/
+reference	GCF_000091205.1	280699	Cyanidioschyzon merolae strain 10D	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/205/GCF_000091205.1_ASM9120v1/
+reference	GCF_000092065.1	436017	Ostreococcus lucimarinus CCE9901	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/092/065/GCF_000092065.1_ASM9206v1/
+reference	GCF_000143455.1	3068	Volvox carteri f. nagariensis	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/455/GCF_000143455.1_v1.0/
+reference	GCF_000146045.2	559292	Saccharomyces cerevisiae S288C	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/
+reference	GCF_000147415.1	554065	Chlorella variabilis	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/147/415/GCF_000147415.1_v_1.0/
+reference	GCF_000149405.2	296543	Thalassiosira pseudonana CCMP1335	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/405/GCF_000149405.2_ASM14940v2/
+reference	GCF_000150955.2	556484	Phaeodactylum tricornutum CCAP 1055/1	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/955/GCF_000150955.2_ASM15095v2/
+reference	GCF_000182925.2	367110	Neurospora crassa OR74A	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/925/GCF_000182925.2_NC12/
+test	GCF_000190715.1	5786	Dictyostelium purpureum	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/190/715/GCF_000190715.1_v1.0/
+test	GCF_000214015.3	70448	Ostreococcus tauri	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/214/015/GCF_000214015.3_version_140606/
+test	GCF_000263155.2	4555	Setaria italica	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/263/155/GCF_000263155.2_Setaria_italica_v2.0/
+reference	GCF_000341285.1	130081	Galdieria sulphuraria	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/341/285/GCF_000341285.1_ASM34128v1/
+reference	GCF_000350225.1	2769	Chondrus crispus	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/350/225/GCF_000350225.1_ASM35022v2/
+test	GCF_000372725.1	280463	Emiliania huxleyi CCMP1516	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/372/725/GCF_000372725.1_Emiliana_huxleyi_CCMP1516_main_genome_assembly_v1.0/
+test	GCF_000733215.1	3075	Auxenochlorella protothecoides	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/733/215/GCF_000733215.1_ASM73321v1/
+test	GCF_030269925.1	7091	Bombyx mori	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/269/925/GCF_030269925.1_ASM3026992v2/
+reference	GCF_943734735.2	7165	Anopheles gambiae	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/943/734/735/GCF_943734735.2_idAnoGambNW_F1_1/

@@ -1,0 +1,10 @@
+{
+  "decision": "Use robust edgeR quasi-likelihood provisionally for future datasets. Preserve both outputs and the original primary method on already run benchmarks.",
+  "prior_observation": "26/32 null trials with one or more Wald discoveries for n=3 in the first run. Investigate heterogeneous dispersion.",
+  "replicates":64,
+  "scenarios":["complete null","balanced alternatives (60 twofold, 60 fourfold)"],
+  "dispersion":["equal .23","200 each at .04, .15, .50"],
+  "design":"Independent fresh trials. Shared mean, effect and depth design within paired dispersion settings. The two settings have independent count draws. Groups index independent simulated trials. Adjust within each trial.",
+  "endpoints":["fraction of complete null trials with any discovery","mean of false discovery proportions including zero for no discoveries","mean power over all planted changes","direction errors"],
+  "scope":"An empirical check under two negative-binomial scenarios. This does not certify calibration on arbitrary study designs."
+}

@@ -1,0 +1,80 @@
+{
+  "base_Rhodophyta": {
+    "checked": 10180,
+    "lineages": {
+      "Rhodophyta": 916,
+      "animals": 360,
+      "bacteria": 8,
+      "green_plants": 1030,
+      "haptophytes": 4,
+      "stramenopiles": 1254,
+      "unresolved": 6608
+    },
+    "run": "476c0ccaab085cd9efa660f53c2584c5b7efb090596e3854af34eda48aa1afe5"
+  },
+  "base_exploratory": {
+    "checked": 10180,
+    "lineages": {
+      "Rhodophyta": 916,
+      "animals": 360,
+      "bacteria": 8,
+      "green_plants": 1030,
+      "haptophytes": 4,
+      "stramenopiles": 1254,
+      "unresolved": 6608
+    },
+    "run": "476c0ccaab085cd9efa660f53c2584c5b7efb090596e3854af34eda48aa1afe5"
+  },
+  "base_stramenopiles": {
+    "checked": 10180,
+    "lineages": {
+      "Rhodophyta": 916,
+      "animals": 360,
+      "bacteria": 8,
+      "green_plants": 1030,
+      "haptophytes": 4,
+      "stramenopiles": 1254,
+      "unresolved": 6608
+    },
+    "run": "476c0ccaab085cd9efa660f53c2584c5b7efb090596e3854af34eda48aa1afe5"
+  },
+  "broad_Rhodophyta": {
+    "checked": 10180,
+    "lineages": {
+      "Rhodophyta": 996,
+      "animals": 766,
+      "bacteria": 6,
+      "green_plants": 1196,
+      "haptophytes": 3,
+      "stramenopiles": 1845,
+      "unresolved": 5368
+    },
+    "run": "66cd58d41905addc986a157ac76850d154a1516a950518d9de2d3f21851663d1"
+  },
+  "broad_exploratory": {
+    "checked": 10180,
+    "lineages": {
+      "Rhodophyta": 996,
+      "animals": 766,
+      "bacteria": 6,
+      "green_plants": 1196,
+      "haptophytes": 3,
+      "stramenopiles": 1845,
+      "unresolved": 5368
+    },
+    "run": "66cd58d41905addc986a157ac76850d154a1516a950518d9de2d3f21851663d1"
+  },
+  "broad_stramenopiles": {
+    "checked": 10180,
+    "lineages": {
+      "Rhodophyta": 996,
+      "animals": 766,
+      "bacteria": 6,
+      "green_plants": 1196,
+      "haptophytes": 3,
+      "stramenopiles": 1845,
+      "unresolved": 5368
+    },
+    "run": "66cd58d41905addc986a157ac76850d154a1516a950518d9de2d3f21851663d1"
+  }
+}

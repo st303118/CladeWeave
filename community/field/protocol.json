@@ -1,0 +1,38 @@
+{
+  "ranks": [
+    "order",
+    "phylum"
+  ],
+  "focal": {
+    "order": "3042",
+    "phylum": "3041"
+  },
+  "exclude_class": [
+    "33836",
+    "75966"
+  ],
+  "field_target": "stramenopiles",
+  "field_start": 5001,
+  "field_end": 140000,
+  "field_per_sample": 3000,
+  "reference": "paired lineage panels, with or without all representatives of the two selected classes in both molecule types",
+  "eligibility": "primary only and an explicit unambiguous rank. Keep recovery separate. Require known rank for evaluating it.",
+  "tests": "Reuse the two independent locus draws and 60 libraries from the lineage benchmark. No additional simulations. DESeq2 Wald primary, edgeR QL secondary. BH < 0.05 across fitted taxa per method, comparison, rank, panel and trial in exploratory mode or within a prespecified target in focal mode.",
+  "interpretation": "Field annotations measure agreement. Known-source coding queries measure accuracy. Class scaling and species turnover may alter relative abundance within a rank even with no regulation.",
+  "occurrences": [
+    "metaT.occurrences",
+    "meta2",
+    "meta3"
+  ],
+  "samples": [
+    "100DCM1GGMM14",
+    "100DCM1GGZZ14",
+    "100DCM1MMQQ14",
+    "100MES1GGKK14",
+    "100MES2KKZZ14",
+    "100SUR1GGMM14",
+    "100SUR1GGZZ14",
+    "100SUR1MMQQ14",
+    "102DCM1GGMM14"
+  ]
+}

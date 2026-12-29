@@ -1,0 +1,13 @@
+test	origin	total	correct	wrong	unresolved	recall_pct	precision_pct	unresolved_pct
+cds	ALL	2000	1083	96	821	54.15	91.86	41.05
+cds	Rhodophyta	500	157	28	315	31.4	96.32	63.0
+cds	fungi	500	212	42	246	42.4	99.53	49.2
+cds	green_plants	500	452	4	44	90.4	96.38	8.8
+cds	stramenopiles	500	262	22	216	52.4	97.76	43.2
+short	ALL	2000	762	40	1198	38.1	95.01	59.9
+short	Rhodophyta	500	73	11	416	14.6	100.0	83.2
+short	fungi	500	118	16	366	23.6	99.16	73.2
+short	green_plants	500	421	3	76	84.2	98.14	15.2
+short	stramenopiles	500	150	10	340	30.0	100.0	68.0
+shuffled	ALL	2000	0	0	2000			100.0
+shuffled	negative	2000	0	0	2000			100.0

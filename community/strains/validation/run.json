@@ -1,0 +1,11 @@
+{
+  "automatic_species_de": false,
+  "counts": {
+    "eligible_candidate": 231,
+    "no_candidate": 4501,
+    "withheld_by_calibration": 148
+  },
+  "input": "0ccab19adf9fd9409b469d06660e7bb2350e1075cf58980d23b6657bfbb64b0f",
+  "output": "98592e8c5fd45affb98b52586c512cc2ebca9e0b649648acc14c4d577420ca42",
+  "policy": "2fa3ced4e3f7344dc4e87b23a94d60b9349f90046ec060e7ffac55f32d7cddd7"
+}

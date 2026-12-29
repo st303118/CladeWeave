@@ -1,0 +1,32 @@
+assembly	taxid	species	organism	genus	lineage	sample	url	role
+GCA_019650175.1	51714	51714	Volvox africanus	Volvox	green_plants	SAMD00239601	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/019/650/175/GCA_019650175.1_Vafri_1.0/	anchor
+GCA_019650235.1	1737510	1737510	Volvox reticuliferus	Volvox	green_plants	SAMD00239600	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/019/650/235/GCA_019650235.1_Vretifemale_1.0/	anchor
+GCA_013187285.2	29204	29204	Cyclotella cryptica	Cyclotella	stramenopiles	SAMN14906635	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/187/285/GCA_013187285.2_UArk_CyCryp_3/	anchor
+GCA_036939935.2	382360	382360	Cyclotella atomus	Cyclotella	stramenopiles	SAMN27511168	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/036/939/935/GCA_036939935.2_ASM3693993v2/	anchor
+GCA_963575595.1	1274662	1274662	Coccomyxa viridis	Coccomyxa	green_plants	SAMEA114332992	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/963/575/595/GCA_963575595.1_GTX0488_nuclear_assembly/	anchor
+GCA_040182555.1	248742	248742	Coccomyxa subellipsoidea	Coccomyxa	green_plants	SAMN24199003	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/040/182/555/GCA_040182555.1_ASM4018255v1/	anchor
+GCA_059731515.1	267566	267566	Skeletonema dohrnii	Skeletonema	stramenopiles	SAMD00735307	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/515/GCA_059731515.1_SDAri07_1.0/	anchor
+GCA_059731635.1	2843	2843	Skeletonema costatum	Skeletonema	stramenopiles	SAMD00735305	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/635/GCA_059731635.1_SCAri12_1.0/	anchor
+GCA_059731335.1	216823	216823	Skeletonema menzelii	Skeletonema	stramenopiles	SAMD00735311	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/335/GCA_059731335.1_Smen_1.0/	anchor
+GCA_000341285.1	130081	130081	Galdieria sulphuraria	Galdieria	Rhodophyta	SAMN00011278	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/341/285/GCA_000341285.1_ASM34128v1/	anchor
+GCA_025991245.1	83374	83374	Galdieria partita	Galdieria	Rhodophyta	SAMD00436389	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/025/991/245/GCA_025991245.1_GpartN1_1.0/	anchor
+GCA_030268105.1	51714	51714	Volvox africanus	Volvox	green_plants	SAMD00568193	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/268/105/GCA_030268105.1_VaThai_1.0/	represented
+GCA_019650255.1	1737510	1737510	Volvox reticuliferus	Volvox	green_plants	SAMD00239599	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/019/650/255/GCA_019650255.1_Vretimale_1.0/	represented
+GCA_036939815.2	29204	29204	Cyclotella cryptica	Cyclotella	stramenopiles	SAMN27511177	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/036/939/815/GCA_036939815.2_ASM3693981v2/	represented
+GCA_036940135.2	382360	382360	Cyclotella atomus	Cyclotella	stramenopiles	SAMN27511155	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/036/940/135/GCA_036940135.2_UArk_CyAtom_2/	represented
+GCA_964019345.2	1274662	1274662	Coccomyxa viridis	Coccomyxa	green_plants	SAMEA115444281	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/019/345/GCA_964019345.2_ucCocViri1.2a/	represented
+GCA_000258705.1	574566	248742	Coccomyxa subellipsoidea C-169	Coccomyxa	green_plants	SAMN02744078	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/258/705/GCA_000258705.1_Coccomyxa_subellipsoidae_v2.0/	represented
+GCA_059731425.1	267566	267566	Skeletonema dohrnii	Skeletonema	stramenopiles	SAMD00735308	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/425/GCA_059731425.1_SDMZ01_1.0/	represented
+GCA_059731545.1	2843	2843	Skeletonema costatum	Skeletonema	stramenopiles	SAMD00735306	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/545/GCA_059731545.1_SCHP35_1.0/	represented
+GCA_036940005.2	216823	216823	Skeletonema menzelii	Skeletonema	stramenopiles	SAMN27511166	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/036/940/005/GCA_036940005.2_ASM3694000v2/	represented
+GCA_024341865.1	130081	130081	Galdieria sulphuraria	Galdieria	Rhodophyta	SAMD00332016	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/341/865/GCA_024341865.1_Gasu_v2/	represented
+GCA_000143455.1	3068	3067	Volvox carteri f. nagariensis	Volvox	green_plants	SAMN02953753	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/143/455/GCA_000143455.1_v1.0/	absent
+GCA_036939855.2	310905	310905	Cyclotella choctawhatcheeana	Cyclotella	stramenopiles	SAMN27511173	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/036/939/855/GCA_036939855.2_ASM3693985v2/	absent
+GCA_036940065.2	443642	443642	Cyclotella cf. meneghiniana	Cyclotella	stramenopiles	SAMN27511163	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/036/940/065/GCA_036940065.2_ASM3694006v2/	absent
+GCA_964261555.1	1965095	1965095	Coccomyxa elongata	Coccomyxa	green_plants	SAMEA115943470	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/261/555/GCA_964261555.1_Celongata_SAG216_3B_v1/	absent
+GCA_020887355.1	2315456	2315456	Coccomyxa sp. Obi	Coccomyxa	green_plants	SAMD00209879	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/020/887/355/GCA_020887355.1_COCOBI_1.0/	absent
+GCA_059696245.1	2561882	2561882	Coccomyxa sp. KJ	Coccomyxa	green_plants	SAMN50566503	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/696/245/GCA_059696245.1_COCKJ_1.0/	absent
+GCA_030871285.1	267567	267567	Skeletonema marinoi	Skeletonema	stramenopiles	SAMN35748627	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/871/285/GCA_030871285.1_GU_Smar_1.1.8/	absent
+GCA_059731365.1	267983	267983	Skeletonema japonicum	Skeletonema	stramenopiles	SAMD00735310	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/365/GCA_059731365.1_SJ_1.0/	absent
+GCA_059731245.1	267982	267982	Skeletonema tropicum	Skeletonema	stramenopiles	SAMD00735314	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/245/GCA_059731245.1_STKao_1.0/	absent
+GCA_026122205.1	3028027	3028027	Galdieria yellowstonensis	Galdieria	Rhodophyta	SAMN29217978	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/122/205/GCA_026122205.1_ASM2612220v1/	absent

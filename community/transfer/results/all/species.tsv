@@ -1,0 +1,665 @@
+sample	taxid	species	origin	method	true_n	correct	wrong	unresolved	predictions	false_positives	recall_pct	precision_pct
+absent	113505	Chironomus tepperi	animals	additional	100	0	0	100	0	0	0.0	
+absent	113505	Chironomus tepperi	animals	base_upper	100	42	0	58	42	0	42.0	100.0
+absent	113505	Chironomus tepperi	animals	broad_sensitive	100	54	0	46	54	0	54.0	100.0
+absent	113505	Chironomus tepperi	animals	broad_upper	100	42	0	58	42	0	42.0	100.0
+absent	113505	Chironomus tepperi	animals	paired	100	53	0	47	53	0	53.0	100.0
+absent	113505	Chironomus tepperi	animals	previous	100	55	0	45	55	0	55.0	100.0
+absent	113505	Chironomus tepperi	animals	recovered	100	12	0	88	12	0	12.0	100.0
+absent	113505	Chironomus tepperi	animals	retained	100	41	0	59	41	0	41.0	100.0
+absent	145522	Nannochloropsis oceanica	stramenopiles	additional	100	0	0	100	0	0	0.0	
+absent	145522	Nannochloropsis oceanica	stramenopiles	base_upper	100	6	2	92	8	2	6.0	75.0
+absent	145522	Nannochloropsis oceanica	stramenopiles	broad_sensitive	100	22	1	77	23	1	22.0	95.6522
+absent	145522	Nannochloropsis oceanica	stramenopiles	broad_upper	100	15	0	85	15	0	15.0	100.0
+absent	145522	Nannochloropsis oceanica	stramenopiles	paired	100	7	1	92	8	1	7.0	87.5
+absent	145522	Nannochloropsis oceanica	stramenopiles	previous	100	7	5	88	12	5	7.0	58.3333
+absent	145522	Nannochloropsis oceanica	stramenopiles	recovered	100	1	1	98	2	1	1.0	50.0
+absent	145522	Nannochloropsis oceanica	stramenopiles	retained	100	6	0	94	6	0	6.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	additional	100	0	0	100	0	0	0.0	
+absent	2856	Cylindrotheca closterium	stramenopiles	base_upper	100	24	0	76	24	0	24.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	broad_sensitive	100	33	0	67	33	0	33.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	broad_upper	100	27	0	73	27	0	27.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	paired	100	31	0	69	31	0	31.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	previous	100	31	0	69	31	0	31.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	recovered	100	7	0	93	7	0	7.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	retained	100	24	0	76	24	0	24.0	100.0
+absent	2876	Dictyota dichotoma	stramenopiles	additional	100	9	0	91	9	0	9.0	100.0
+absent	2876	Dictyota dichotoma	stramenopiles	base_upper	100	4	2	94	6	2	4.0	66.6667
+absent	2876	Dictyota dichotoma	stramenopiles	broad_sensitive	100	61	0	39	61	0	61.0	100.0
+absent	2876	Dictyota dichotoma	stramenopiles	broad_upper	100	47	0	53	47	0	47.0	100.0
+absent	2876	Dictyota dichotoma	stramenopiles	paired	100	18	0	82	18	0	18.0	100.0
+absent	2876	Dictyota dichotoma	stramenopiles	previous	100	9	3	88	12	3	9.0	75.0
+absent	2876	Dictyota dichotoma	stramenopiles	recovered	100	14	0	86	14	0	14.0	100.0
+absent	2876	Dictyota dichotoma	stramenopiles	retained	100	4	0	96	4	0	4.0	100.0
+absent	33097	Gonium pectorale	green_plants	additional	100	0	0	100	0	0	0.0	
+absent	33097	Gonium pectorale	green_plants	base_upper	100	53	1	46	54	1	53.0	98.1481
+absent	33097	Gonium pectorale	green_plants	broad_sensitive	100	64	0	36	64	0	64.0	100.0
+absent	33097	Gonium pectorale	green_plants	broad_upper	100	54	0	46	54	0	54.0	100.0
+absent	33097	Gonium pectorale	green_plants	paired	100	63	0	37	63	0	63.0	100.0
+absent	33097	Gonium pectorale	green_plants	previous	100	63	1	36	64	1	63.0	98.4375
+absent	33097	Gonium pectorale	green_plants	recovered	100	10	0	90	10	0	10.0	100.0
+absent	33097	Gonium pectorale	green_plants	retained	100	53	0	47	53	0	53.0	100.0
+absent	35135	Chrysotila haptonemofera	haptophytes	additional	100	1	0	99	1	0	1.0	100.0
+absent	35135	Chrysotila haptonemofera	haptophytes	base_upper	100	6	0	94	6	0	6.0	100.0
+absent	35135	Chrysotila haptonemofera	haptophytes	broad_sensitive	100	16	1	83	17	1	16.0	94.1176
+absent	35135	Chrysotila haptonemofera	haptophytes	broad_upper	100	13	1	86	14	1	13.0	92.8571
+absent	35135	Chrysotila haptonemofera	haptophytes	paired	100	11	0	89	11	0	11.0	100.0
+absent	35135	Chrysotila haptonemofera	haptophytes	previous	100	11	0	89	11	0	11.0	100.0
+absent	35135	Chrysotila haptonemofera	haptophytes	recovered	100	5	0	95	5	0	5.0	100.0
+absent	35135	Chrysotila haptonemofera	haptophytes	retained	100	6	0	94	6	0	6.0	100.0
+absent	35525	Daphnia magna	animals	additional	100	7	0	93	7	0	7.0	100.0
+absent	35525	Daphnia magna	animals	base_upper	100	37	0	63	37	0	37.0	100.0
+absent	35525	Daphnia magna	animals	broad_sensitive	100	48	0	52	48	0	48.0	100.0
+absent	35525	Daphnia magna	animals	broad_upper	100	40	0	60	40	0	40.0	100.0
+absent	35525	Daphnia magna	animals	paired	100	47	0	53	47	0	47.0	100.0
+absent	35525	Daphnia magna	animals	previous	100	42	0	58	42	0	42.0	100.0
+absent	35525	Daphnia magna	animals	recovered	100	11	0	89	11	0	11.0	100.0
+absent	35525	Daphnia magna	animals	retained	100	36	0	64	36	0	36.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	additional	100	0	0	100	0	0	0.0	
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	base_upper	100	35	0	65	35	0	35.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	broad_sensitive	100	41	0	59	41	0	41.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	broad_upper	100	36	0	64	36	0	36.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	paired	100	40	0	60	40	0	40.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	previous	100	41	1	58	42	1	41.0	97.619
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	recovered	100	6	0	94	6	0	6.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	retained	100	34	0	66	34	0	34.0	100.0
+absent	574566	Coccomyxa subellipsoidea C-169	green_plants	additional	100	1	0	99	1	0	1.0	100.0
+absent	574566	Coccomyxa subellipsoidea C-169	green_plants	base_upper	100	32	0	68	32	0	32.0	100.0
+absent	574566	Coccomyxa subellipsoidea C-169	green_plants	broad_sensitive	100	42	0	58	42	0	42.0	100.0
+absent	574566	Coccomyxa subellipsoidea C-169	green_plants	broad_upper	100	32	0	68	32	0	32.0	100.0
+absent	574566	Coccomyxa subellipsoidea C-169	green_plants	paired	100	41	0	59	41	0	41.0	100.0
+absent	574566	Coccomyxa subellipsoidea C-169	green_plants	previous	100	41	0	59	41	0	41.0	100.0
+absent	574566	Coccomyxa subellipsoidea C-169	green_plants	recovered	100	9	0	91	9	0	9.0	100.0
+absent	574566	Coccomyxa subellipsoidea C-169	green_plants	retained	100	32	0	68	32	0	32.0	100.0
+absent	6082	Hydra viridissima	animals	additional	100	2	0	98	2	0	2.0	100.0
+absent	6082	Hydra viridissima	animals	base_upper	100	18	0	82	18	0	18.0	100.0
+absent	6082	Hydra viridissima	animals	broad_sensitive	100	26	1	73	27	1	26.0	96.2963
+absent	6082	Hydra viridissima	animals	broad_upper	100	22	0	78	22	0	22.0	100.0
+absent	6082	Hydra viridissima	animals	paired	100	22	1	77	23	1	22.0	95.6522
+absent	6082	Hydra viridissima	animals	previous	100	22	1	77	23	1	22.0	95.6522
+absent	6082	Hydra viridissima	animals	recovered	100	6	1	93	7	1	6.0	85.7143
+absent	6082	Hydra viridissima	animals	retained	100	16	0	84	16	0	16.0	100.0
+absent	69332	Chara braunii	green_plants	additional	100	0	0	100	0	0	0.0	
+absent	69332	Chara braunii	green_plants	base_upper	100	9	0	91	9	0	9.0	100.0
+absent	69332	Chara braunii	green_plants	broad_sensitive	100	10	0	90	10	0	10.0	100.0
+absent	69332	Chara braunii	green_plants	broad_upper	100	9	0	91	9	0	9.0	100.0
+absent	69332	Chara braunii	green_plants	paired	100	9	0	91	9	0	9.0	100.0
+absent	69332	Chara braunii	green_plants	previous	100	9	0	91	9	0	9.0	100.0
+absent	69332	Chara braunii	green_plants	recovered	100	0	0	100	0	0	0.0	
+absent	69332	Chara braunii	green_plants	retained	100	9	0	91	9	0	9.0	100.0
+balanced	101924	Rhodosorus marinus	Rhodophyta	additional	350	0	0	350	0	0	0.0	
+balanced	101924	Rhodosorus marinus	Rhodophyta	base_upper	350	54	2	294	56	2	15.4286	96.4286
+balanced	101924	Rhodosorus marinus	Rhodophyta	broad_sensitive	350	78	7	265	85	7	22.2857	91.7647
+balanced	101924	Rhodosorus marinus	Rhodophyta	broad_upper	350	52	3	295	55	3	14.8571	94.5455
+balanced	101924	Rhodosorus marinus	Rhodophyta	paired	350	74	5	271	79	5	21.1429	93.6709
+balanced	101924	Rhodosorus marinus	Rhodophyta	previous	350	80	7	263	87	7	22.8571	91.954
+balanced	101924	Rhodosorus marinus	Rhodophyta	recovered	350	24	3	323	27	3	6.8571	88.8889
+balanced	101924	Rhodosorus marinus	Rhodophyta	retained	350	50	2	298	52	2	14.2857	96.1538
+balanced	113505	Chironomus tepperi	animals	additional	350	0	0	350	0	0	0.0	
+balanced	113505	Chironomus tepperi	animals	base_upper	350	177	0	173	177	0	50.5714	100.0
+balanced	113505	Chironomus tepperi	animals	broad_sensitive	350	222	0	128	222	0	63.4286	100.0
+balanced	113505	Chironomus tepperi	animals	broad_upper	350	181	0	169	181	0	51.7143	100.0
+balanced	113505	Chironomus tepperi	animals	paired	350	218	0	132	218	0	62.2857	100.0
+balanced	113505	Chironomus tepperi	animals	previous	350	218	0	132	218	0	62.2857	100.0
+balanced	113505	Chironomus tepperi	animals	recovered	350	41	0	309	41	0	11.7143	100.0
+balanced	113505	Chironomus tepperi	animals	retained	350	177	0	173	177	0	50.5714	100.0
+balanced	145522	Nannochloropsis oceanica	stramenopiles	additional	350	3	1	346	4	1	0.8571	75.0
+balanced	145522	Nannochloropsis oceanica	stramenopiles	base_upper	350	21	4	325	25	4	6.0	84.0
+balanced	145522	Nannochloropsis oceanica	stramenopiles	broad_sensitive	350	52	10	288	62	10	14.8571	83.871
+balanced	145522	Nannochloropsis oceanica	stramenopiles	broad_upper	350	33	5	312	38	5	9.4286	86.8421
+balanced	145522	Nannochloropsis oceanica	stramenopiles	paired	350	27	7	316	34	7	7.7143	79.4118
+balanced	145522	Nannochloropsis oceanica	stramenopiles	previous	350	25	11	314	36	11	7.1429	69.4444
+balanced	145522	Nannochloropsis oceanica	stramenopiles	recovered	350	6	4	340	10	4	1.7143	60.0
+balanced	145522	Nannochloropsis oceanica	stramenopiles	retained	350	21	3	326	24	3	6.0	87.5
+balanced	172961	Gracilaria domingensis	Rhodophyta	additional	350	0	0	350	0	0	0.0	
+balanced	172961	Gracilaria domingensis	Rhodophyta	base_upper	350	170	0	180	170	0	48.5714	100.0
+balanced	172961	Gracilaria domingensis	Rhodophyta	broad_sensitive	350	192	0	158	192	0	54.8571	100.0
+balanced	172961	Gracilaria domingensis	Rhodophyta	broad_upper	350	169	0	181	169	0	48.2857	100.0
+balanced	172961	Gracilaria domingensis	Rhodophyta	paired	350	192	0	158	192	0	54.8571	100.0
+balanced	172961	Gracilaria domingensis	Rhodophyta	previous	350	193	0	157	193	0	55.1429	100.0
+balanced	172961	Gracilaria domingensis	Rhodophyta	recovered	350	23	0	327	23	0	6.5714	100.0
+balanced	172961	Gracilaria domingensis	Rhodophyta	retained	350	169	0	181	169	0	48.2857	100.0
+balanced	2771	Cyanidium caldarium	Rhodophyta	additional	350	15	0	335	15	0	4.2857	100.0
+balanced	2771	Cyanidium caldarium	Rhodophyta	base_upper	350	118	0	232	118	0	33.7143	100.0
+balanced	2771	Cyanidium caldarium	Rhodophyta	broad_sensitive	350	215	1	134	216	1	61.4286	99.537
+balanced	2771	Cyanidium caldarium	Rhodophyta	broad_upper	350	175	0	175	175	0	50.0	100.0
+balanced	2771	Cyanidium caldarium	Rhodophyta	paired	350	197	1	152	198	1	56.2857	99.4949
+balanced	2771	Cyanidium caldarium	Rhodophyta	previous	350	192	1	157	193	1	54.8571	99.4819
+balanced	2771	Cyanidium caldarium	Rhodophyta	recovered	350	86	1	263	87	1	24.5714	98.8506
+balanced	2771	Cyanidium caldarium	Rhodophyta	retained	350	111	0	239	111	0	31.7143	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	additional	350	10	0	340	10	0	2.8571	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	base_upper	350	89	0	261	89	0	25.4286	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	broad_sensitive	350	132	0	218	132	0	37.7143	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	broad_upper	350	98	0	252	98	0	28.0	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	paired	350	129	0	221	129	0	36.8571	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	previous	350	122	0	228	122	0	34.8571	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	recovered	350	42	0	308	42	0	12.0	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	retained	350	87	0	263	87	0	24.8571	100.0
+balanced	2876	Dictyota dichotoma	stramenopiles	additional	350	24	0	326	24	0	6.8571	100.0
+balanced	2876	Dictyota dichotoma	stramenopiles	base_upper	350	19	6	325	25	6	5.4286	76.0
+balanced	2876	Dictyota dichotoma	stramenopiles	broad_sensitive	350	203	1	146	204	1	58.0	99.5098
+balanced	2876	Dictyota dichotoma	stramenopiles	broad_upper	350	173	1	176	174	1	49.4286	99.4253
+balanced	2876	Dictyota dichotoma	stramenopiles	paired	350	48	1	301	49	1	13.7143	97.9592
+balanced	2876	Dictyota dichotoma	stramenopiles	previous	350	24	10	316	34	10	6.8571	70.5882
+balanced	2876	Dictyota dichotoma	stramenopiles	recovered	350	29	0	321	29	0	8.2857	100.0
+balanced	2876	Dictyota dichotoma	stramenopiles	retained	350	19	1	330	20	1	5.4286	95.0
+balanced	33097	Gonium pectorale	green_plants	additional	350	0	0	350	0	0	0.0	
+balanced	33097	Gonium pectorale	green_plants	base_upper	350	173	0	177	173	0	49.4286	100.0
+balanced	33097	Gonium pectorale	green_plants	broad_sensitive	350	200	0	150	200	0	57.1429	100.0
+balanced	33097	Gonium pectorale	green_plants	broad_upper	350	171	0	179	171	0	48.8571	100.0
+balanced	33097	Gonium pectorale	green_plants	paired	350	200	0	150	200	0	57.1429	100.0
+balanced	33097	Gonium pectorale	green_plants	previous	350	202	0	148	202	0	57.7143	100.0
+balanced	33097	Gonium pectorale	green_plants	recovered	350	29	0	321	29	0	8.2857	100.0
+balanced	33097	Gonium pectorale	green_plants	retained	350	171	0	179	171	0	48.8571	100.0
+balanced	35135	Chrysotila haptonemofera	haptophytes	additional	350	3	0	347	3	0	0.8571	100.0
+balanced	35135	Chrysotila haptonemofera	haptophytes	base_upper	350	18	1	331	19	1	5.1429	94.7368
+balanced	35135	Chrysotila haptonemofera	haptophytes	broad_sensitive	350	56	3	291	59	3	16.0	94.9153
+balanced	35135	Chrysotila haptonemofera	haptophytes	broad_upper	350	37	1	312	38	1	10.5714	97.3684
+balanced	35135	Chrysotila haptonemofera	haptophytes	paired	350	31	0	319	31	0	8.8571	100.0
+balanced	35135	Chrysotila haptonemofera	haptophytes	previous	350	29	2	319	31	2	8.2857	93.5484
+balanced	35135	Chrysotila haptonemofera	haptophytes	recovered	350	14	0	336	14	0	4.0	100.0
+balanced	35135	Chrysotila haptonemofera	haptophytes	retained	350	17	0	333	17	0	4.8571	100.0
+balanced	35525	Daphnia magna	animals	additional	350	18	0	332	18	0	5.1429	100.0
+balanced	35525	Daphnia magna	animals	base_upper	350	105	0	245	105	0	30.0	100.0
+balanced	35525	Daphnia magna	animals	broad_sensitive	350	169	0	181	169	0	48.2857	100.0
+balanced	35525	Daphnia magna	animals	broad_upper	350	120	0	230	120	0	34.2857	100.0
+balanced	35525	Daphnia magna	animals	paired	350	153	0	197	153	0	43.7143	100.0
+balanced	35525	Daphnia magna	animals	previous	350	136	0	214	136	0	38.8571	100.0
+balanced	35525	Daphnia magna	animals	recovered	350	49	0	301	49	0	14.0	100.0
+balanced	35525	Daphnia magna	animals	retained	350	104	0	246	104	0	29.7143	100.0
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	additional	350	1	0	349	1	0	0.2857	100.0
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	base_upper	350	116	0	234	116	0	33.1429	100.0
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	broad_sensitive	350	138	2	210	140	2	39.4286	98.5714
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	broad_upper	350	118	0	232	118	0	33.7143	100.0
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	paired	350	133	1	216	134	1	38.0	99.2537
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	previous	350	136	2	212	138	2	38.8571	98.5507
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	recovered	350	21	1	328	22	1	6.0	95.4545
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	retained	350	112	0	238	112	0	32.0	100.0
+balanced	574566	Coccomyxa subellipsoidea C-169	green_plants	additional	350	1	0	349	1	0	0.2857	100.0
+balanced	574566	Coccomyxa subellipsoidea C-169	green_plants	base_upper	350	130	0	220	130	0	37.1429	100.0
+balanced	574566	Coccomyxa subellipsoidea C-169	green_plants	broad_sensitive	350	161	1	188	162	1	46.0	99.3827
+balanced	574566	Coccomyxa subellipsoidea C-169	green_plants	broad_upper	350	136	0	214	136	0	38.8571	100.0
+balanced	574566	Coccomyxa subellipsoidea C-169	green_plants	paired	350	157	0	193	157	0	44.8571	100.0
+balanced	574566	Coccomyxa subellipsoidea C-169	green_plants	previous	350	159	0	191	159	0	45.4286	100.0
+balanced	574566	Coccomyxa subellipsoidea C-169	green_plants	recovered	350	29	0	321	29	0	8.2857	100.0
+balanced	574566	Coccomyxa subellipsoidea C-169	green_plants	retained	350	128	0	222	128	0	36.5714	100.0
+balanced	6082	Hydra viridissima	animals	additional	350	11	0	339	11	0	3.1429	100.0
+balanced	6082	Hydra viridissima	animals	base_upper	350	55	4	291	59	4	15.7143	93.2203
+balanced	6082	Hydra viridissima	animals	broad_sensitive	350	96	4	250	100	4	27.4286	96.0
+balanced	6082	Hydra viridissima	animals	broad_upper	350	60	3	287	63	3	17.1429	95.2381
+balanced	6082	Hydra viridissima	animals	paired	350	77	4	269	81	4	22.0	95.0617
+balanced	6082	Hydra viridissima	animals	previous	350	69	6	275	75	6	19.7143	92.0
+balanced	6082	Hydra viridissima	animals	recovered	350	25	1	324	26	1	7.1429	96.1538
+balanced	6082	Hydra viridissima	animals	retained	350	52	3	295	55	3	14.8571	94.5455
+balanced	69332	Chara braunii	green_plants	additional	350	5	0	345	5	0	1.4286	100.0
+balanced	69332	Chara braunii	green_plants	base_upper	350	34	0	316	34	0	9.7143	100.0
+balanced	69332	Chara braunii	green_plants	broad_sensitive	350	47	0	303	47	0	13.4286	100.0
+balanced	69332	Chara braunii	green_plants	broad_upper	350	38	0	312	38	0	10.8571	100.0
+balanced	69332	Chara braunii	green_plants	paired	350	41	0	309	41	0	11.7143	100.0
+balanced	69332	Chara braunii	green_plants	previous	350	37	0	313	37	0	10.5714	100.0
+balanced	69332	Chara braunii	green_plants	recovered	350	8	0	342	8	0	2.2857	100.0
+balanced	69332	Chara braunii	green_plants	retained	350	33	0	317	33	0	9.4286	100.0
+coding	101924	Rhodosorus marinus	Rhodophyta	additional	361	0	0	361	0	0	0.0	
+coding	101924	Rhodosorus marinus	Rhodophyta	base_upper	361	56	2	303	58	2	15.5125	96.5517
+coding	101924	Rhodosorus marinus	Rhodophyta	broad_sensitive	361	79	7	275	86	7	21.8837	91.8605
+coding	101924	Rhodosorus marinus	Rhodophyta	broad_upper	361	53	3	305	56	3	14.6814	94.6429
+coding	101924	Rhodosorus marinus	Rhodophyta	paired	361	75	5	281	80	5	20.7756	93.75
+coding	101924	Rhodosorus marinus	Rhodophyta	previous	361	83	7	271	90	7	22.9917	92.2222
+coding	101924	Rhodosorus marinus	Rhodophyta	recovered	361	24	3	334	27	3	6.6482	88.8889
+coding	101924	Rhodosorus marinus	Rhodophyta	retained	361	51	2	308	53	2	14.1274	96.2264
+coding	113505	Chironomus tepperi	animals	additional	747	2	0	745	2	0	0.2677	100.0
+coding	113505	Chironomus tepperi	animals	base_upper	747	355	1	391	356	1	47.5234	99.7191
+coding	113505	Chironomus tepperi	animals	broad_sensitive	747	455	1	291	456	1	60.9103	99.7807
+coding	113505	Chironomus tepperi	animals	broad_upper	747	360	1	386	361	1	48.1928	99.723
+coding	113505	Chironomus tepperi	animals	paired	747	448	1	298	449	1	59.9732	99.7773
+coding	113505	Chironomus tepperi	animals	previous	747	449	1	297	450	1	60.1071	99.7778
+coding	113505	Chironomus tepperi	animals	recovered	747	95	0	652	95	0	12.7175	100.0
+coding	113505	Chironomus tepperi	animals	retained	747	353	1	393	354	1	47.2557	99.7175
+coding	145522	Nannochloropsis oceanica	stramenopiles	additional	747	8	2	737	10	2	1.071	80.0
+coding	145522	Nannochloropsis oceanica	stramenopiles	base_upper	747	49	15	683	64	15	6.5596	76.5625
+coding	145522	Nannochloropsis oceanica	stramenopiles	broad_sensitive	747	137	18	592	155	18	18.34	88.3871
+coding	145522	Nannochloropsis oceanica	stramenopiles	broad_upper	747	100	10	637	110	10	13.3869	90.9091
+coding	145522	Nannochloropsis oceanica	stramenopiles	paired	747	62	14	671	76	14	8.2999	81.5789
+coding	145522	Nannochloropsis oceanica	stramenopiles	previous	747	56	26	665	82	26	7.4967	68.2927
+coding	145522	Nannochloropsis oceanica	stramenopiles	recovered	747	14	6	727	20	6	1.8742	70.0
+coding	145522	Nannochloropsis oceanica	stramenopiles	retained	747	48	8	691	56	8	6.4257	85.7143
+coding	172961	Gracilaria domingensis	Rhodophyta	additional	361	0	0	361	0	0	0.0	
+coding	172961	Gracilaria domingensis	Rhodophyta	base_upper	361	176	0	185	176	0	48.7535	100.0
+coding	172961	Gracilaria domingensis	Rhodophyta	broad_sensitive	361	198	0	163	198	0	54.8476	100.0
+coding	172961	Gracilaria domingensis	Rhodophyta	broad_upper	361	175	0	186	175	0	48.4765	100.0
+coding	172961	Gracilaria domingensis	Rhodophyta	paired	361	198	0	163	198	0	54.8476	100.0
+coding	172961	Gracilaria domingensis	Rhodophyta	previous	361	199	0	162	199	0	55.1247	100.0
+coding	172961	Gracilaria domingensis	Rhodophyta	recovered	361	23	0	338	23	0	6.3712	100.0
+coding	172961	Gracilaria domingensis	Rhodophyta	retained	361	175	0	186	175	0	48.4765	100.0
+coding	2771	Cyanidium caldarium	Rhodophyta	additional	361	15	0	346	15	0	4.1551	100.0
+coding	2771	Cyanidium caldarium	Rhodophyta	base_upper	361	124	0	237	124	0	34.349	100.0
+coding	2771	Cyanidium caldarium	Rhodophyta	broad_sensitive	361	223	1	137	224	1	61.7729	99.5536
+coding	2771	Cyanidium caldarium	Rhodophyta	broad_upper	361	182	0	179	182	0	50.4155	100.0
+coding	2771	Cyanidium caldarium	Rhodophyta	paired	361	205	1	155	206	1	56.7867	99.5146
+coding	2771	Cyanidium caldarium	Rhodophyta	previous	361	201	1	159	202	1	55.6787	99.505
+coding	2771	Cyanidium caldarium	Rhodophyta	recovered	361	88	1	272	89	1	24.3767	98.8764
+coding	2771	Cyanidium caldarium	Rhodophyta	retained	361	117	0	244	117	0	32.41	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	additional	747	17	0	730	17	0	2.2758	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	base_upper	747	196	0	551	196	0	26.2383	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	broad_sensitive	747	288	0	459	288	0	38.5542	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	broad_upper	747	210	0	537	210	0	28.1124	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	paired	747	280	0	467	280	0	37.4833	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	previous	747	269	0	478	269	0	36.0107	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	recovered	747	89	0	658	89	0	11.9143	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	retained	747	191	0	556	191	0	25.5689	100.0
+coding	2876	Dictyota dichotoma	stramenopiles	additional	747	57	0	690	57	0	7.6305	100.0
+coding	2876	Dictyota dichotoma	stramenopiles	base_upper	747	38	14	695	52	14	5.087	73.0769
+coding	2876	Dictyota dichotoma	stramenopiles	broad_sensitive	747	429	1	317	430	1	57.4297	99.7674
+coding	2876	Dictyota dichotoma	stramenopiles	broad_upper	747	358	1	388	359	1	47.925	99.7214
+coding	2876	Dictyota dichotoma	stramenopiles	paired	747	109	1	637	110	1	14.5917	99.0909
+coding	2876	Dictyota dichotoma	stramenopiles	previous	747	53	22	672	75	22	7.095	70.6667
+coding	2876	Dictyota dichotoma	stramenopiles	recovered	747	72	0	675	72	0	9.6386	100.0
+coding	2876	Dictyota dichotoma	stramenopiles	retained	747	37	1	709	38	1	4.9531	97.3684
+coding	33097	Gonium pectorale	green_plants	additional	747	0	0	747	0	0	0.0	
+coding	33097	Gonium pectorale	green_plants	base_upper	747	390	1	356	391	1	52.2088	99.7442
+coding	33097	Gonium pectorale	green_plants	broad_sensitive	747	452	1	294	453	1	60.5087	99.7792
+coding	33097	Gonium pectorale	green_plants	broad_upper	747	390	0	357	390	0	52.2088	100.0
+coding	33097	Gonium pectorale	green_plants	paired	747	450	0	297	450	0	60.241	100.0
+coding	33097	Gonium pectorale	green_plants	previous	747	452	1	294	453	1	60.5087	99.7792
+coding	33097	Gonium pectorale	green_plants	recovered	747	62	0	685	62	0	8.2999	100.0
+coding	33097	Gonium pectorale	green_plants	retained	747	388	0	359	388	0	51.9411	100.0
+coding	35135	Chrysotila haptonemofera	haptophytes	additional	747	7	1	739	8	1	0.9371	87.5
+coding	35135	Chrysotila haptonemofera	haptophytes	base_upper	747	34	3	710	37	3	4.5515	91.8919
+coding	35135	Chrysotila haptonemofera	haptophytes	broad_sensitive	747	118	9	620	127	9	15.7965	92.9134
+coding	35135	Chrysotila haptonemofera	haptophytes	broad_upper	747	77	5	665	82	5	10.3079	93.9024
+coding	35135	Chrysotila haptonemofera	haptophytes	paired	747	69	4	674	73	4	9.2369	94.5205
+coding	35135	Chrysotila haptonemofera	haptophytes	previous	747	65	6	676	71	6	8.7015	91.5493
+coding	35135	Chrysotila haptonemofera	haptophytes	recovered	747	37	3	707	40	3	4.9531	92.5
+coding	35135	Chrysotila haptonemofera	haptophytes	retained	747	32	1	714	33	1	4.2838	96.9697
+coding	35525	Daphnia magna	animals	additional	747	42	0	705	42	0	5.6225	100.0
+coding	35525	Daphnia magna	animals	base_upper	747	227	2	518	229	2	30.3882	99.1266
+coding	35525	Daphnia magna	animals	broad_sensitive	747	347	2	398	349	2	46.4525	99.4269
+coding	35525	Daphnia magna	animals	broad_upper	747	260	1	486	261	1	34.8059	99.6169
+coding	35525	Daphnia magna	animals	paired	747	317	2	428	319	2	42.4364	99.373
+coding	35525	Daphnia magna	animals	previous	747	280	3	464	283	3	37.4833	98.9399
+coding	35525	Daphnia magna	animals	recovered	747	93	1	653	94	1	12.4498	98.9362
+coding	35525	Daphnia magna	animals	retained	747	224	1	522	225	1	29.9866	99.5556
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	additional	747	1	0	746	1	0	0.1339	100.0
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	base_upper	747	255	1	491	256	1	34.1365	99.6094
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	broad_sensitive	747	302	3	442	305	3	40.4284	99.0164
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	broad_upper	747	260	1	486	261	1	34.8059	99.6169
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	paired	747	292	2	453	294	2	39.0897	99.3197
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	previous	747	297	5	445	302	5	39.759	98.3444
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	recovered	747	43	1	703	44	1	5.7564	97.7273
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	retained	747	249	1	497	250	1	33.3333	99.6
+coding	574566	Coccomyxa subellipsoidea C-169	green_plants	additional	747	6	0	741	6	0	0.8032	100.0
+coding	574566	Coccomyxa subellipsoidea C-169	green_plants	base_upper	747	268	2	477	270	2	35.8768	99.2593
+coding	574566	Coccomyxa subellipsoidea C-169	green_plants	broad_sensitive	747	341	1	405	342	1	45.6493	99.7076
+coding	574566	Coccomyxa subellipsoidea C-169	green_plants	broad_upper	747	282	0	465	282	0	37.751	100.0
+coding	574566	Coccomyxa subellipsoidea C-169	green_plants	paired	747	327	0	420	327	0	43.7751	100.0
+coding	574566	Coccomyxa subellipsoidea C-169	green_plants	previous	747	328	3	416	331	3	43.909	99.0937
+coding	574566	Coccomyxa subellipsoidea C-169	green_plants	recovered	747	63	0	684	63	0	8.4337	100.0
+coding	574566	Coccomyxa subellipsoidea C-169	green_plants	retained	747	264	0	483	264	0	35.3414	100.0
+coding	6082	Hydra viridissima	animals	additional	747	28	0	719	28	0	3.7483	100.0
+coding	6082	Hydra viridissima	animals	base_upper	747	118	7	622	125	7	15.7965	94.4
+coding	6082	Hydra viridissima	animals	broad_sensitive	747	215	7	525	222	7	28.7818	96.8468
+coding	6082	Hydra viridissima	animals	broad_upper	747	132	5	610	137	5	17.6707	96.3504
+coding	6082	Hydra viridissima	animals	paired	747	172	7	568	179	7	23.0254	96.0894
+coding	6082	Hydra viridissima	animals	previous	747	151	10	586	161	10	20.2142	93.7888
+coding	6082	Hydra viridissima	animals	recovered	747	60	2	685	62	2	8.0321	96.7742
+coding	6082	Hydra viridissima	animals	retained	747	112	5	630	117	5	14.9933	95.7265
+coding	69332	Chara braunii	green_plants	additional	747	7	0	740	7	0	0.9371	100.0
+coding	69332	Chara braunii	green_plants	base_upper	747	79	0	668	79	0	10.5756	100.0
+coding	69332	Chara braunii	green_plants	broad_sensitive	747	101	0	646	101	0	13.5207	100.0
+coding	69332	Chara braunii	green_plants	broad_upper	747	85	0	662	85	0	11.3788	100.0
+coding	69332	Chara braunii	green_plants	paired	747	90	0	657	90	0	12.0482	100.0
+coding	69332	Chara braunii	green_plants	previous	747	84	1	662	85	1	11.245	98.8235
+coding	69332	Chara braunii	green_plants	recovered	747	12	0	735	12	0	1.6064	100.0
+coding	69332	Chara braunii	green_plants	retained	747	78	0	669	78	0	10.4418	100.0
+outside	595528	Capsaspora owczarzaki ATCC 30864	outside	additional	350	0	0	350	0	0		
+outside	595528	Capsaspora owczarzaki ATCC 30864	outside	base_upper	350	0	35	315	35	35		
+outside	595528	Capsaspora owczarzaki ATCC 30864	outside	broad_sensitive	350	0	49	301	49	49		
+outside	595528	Capsaspora owczarzaki ATCC 30864	outside	broad_upper	350	0	35	315	35	35		
+outside	595528	Capsaspora owczarzaki ATCC 30864	outside	paired	350	0	40	310	40	40		
+outside	595528	Capsaspora owczarzaki ATCC 30864	outside	previous	350	0	46	304	46	46		
+outside	595528	Capsaspora owczarzaki ATCC 30864	outside	recovered	350	0	9	341	9	9		
+outside	595528	Capsaspora owczarzaki ATCC 30864	outside	retained	350	0	31	319	31	31		
+outside	905079	Guillardia theta CCMP2712	outside	additional	350	0	0	350	0	0		
+outside	905079	Guillardia theta CCMP2712	outside	base_upper	350	0	15	335	15	15		
+outside	905079	Guillardia theta CCMP2712	outside	broad_sensitive	350	0	20	330	20	20		
+outside	905079	Guillardia theta CCMP2712	outside	broad_upper	350	0	14	336	14	14		
+outside	905079	Guillardia theta CCMP2712	outside	paired	350	0	13	337	13	13		
+outside	905079	Guillardia theta CCMP2712	outside	previous	350	0	17	333	17	17		
+outside	905079	Guillardia theta CCMP2712	outside	recovered	350	0	0	350	0	0		
+outside	905079	Guillardia theta CCMP2712	outside	retained	350	0	13	337	13	13		
+rare	101924	Rhodosorus marinus	Rhodophyta	additional	11	0	0	11	0	0	0.0	
+rare	101924	Rhodosorus marinus	Rhodophyta	base_upper	11	2	0	9	2	0	18.1818	100.0
+rare	101924	Rhodosorus marinus	Rhodophyta	broad_sensitive	11	1	0	10	1	0	9.0909	100.0
+rare	101924	Rhodosorus marinus	Rhodophyta	broad_upper	11	1	0	10	1	0	9.0909	100.0
+rare	101924	Rhodosorus marinus	Rhodophyta	paired	11	1	0	10	1	0	9.0909	100.0
+rare	101924	Rhodosorus marinus	Rhodophyta	previous	11	3	0	8	3	0	27.2727	100.0
+rare	101924	Rhodosorus marinus	Rhodophyta	recovered	11	0	0	11	0	0	0.0	
+rare	101924	Rhodosorus marinus	Rhodophyta	retained	11	1	0	10	1	0	9.0909	100.0
+rare	113505	Chironomus tepperi	animals	additional	297	2	0	295	2	0	0.6734	100.0
+rare	113505	Chironomus tepperi	animals	base_upper	297	136	1	160	137	1	45.7912	99.2701
+rare	113505	Chironomus tepperi	animals	broad_sensitive	297	179	1	117	180	1	60.2694	99.4444
+rare	113505	Chironomus tepperi	animals	broad_upper	297	137	1	159	138	1	46.1279	99.2754
+rare	113505	Chironomus tepperi	animals	paired	297	177	1	119	178	1	59.596	99.4382
+rare	113505	Chironomus tepperi	animals	previous	297	176	1	120	177	1	59.2593	99.435
+rare	113505	Chironomus tepperi	animals	recovered	297	42	0	255	42	0	14.1414	100.0
+rare	113505	Chironomus tepperi	animals	retained	297	135	1	161	136	1	45.4545	99.2647
+rare	145522	Nannochloropsis oceanica	stramenopiles	additional	297	5	1	291	6	1	1.6835	83.3333
+rare	145522	Nannochloropsis oceanica	stramenopiles	base_upper	297	22	9	266	31	9	7.4074	70.9677
+rare	145522	Nannochloropsis oceanica	stramenopiles	broad_sensitive	297	63	7	227	70	7	21.2121	90.0
+rare	145522	Nannochloropsis oceanica	stramenopiles	broad_upper	297	52	5	240	57	5	17.5084	91.2281
+rare	145522	Nannochloropsis oceanica	stramenopiles	paired	297	28	6	263	34	6	9.4276	82.3529
+rare	145522	Nannochloropsis oceanica	stramenopiles	previous	297	24	10	263	34	10	8.0808	70.5882
+rare	145522	Nannochloropsis oceanica	stramenopiles	recovered	297	7	1	289	8	1	2.3569	87.5
+rare	145522	Nannochloropsis oceanica	stramenopiles	retained	297	21	5	271	26	5	7.0707	80.7692
+rare	172961	Gracilaria domingensis	Rhodophyta	additional	11	0	0	11	0	0	0.0	
+rare	172961	Gracilaria domingensis	Rhodophyta	base_upper	11	6	0	5	6	0	54.5455	100.0
+rare	172961	Gracilaria domingensis	Rhodophyta	broad_sensitive	11	6	0	5	6	0	54.5455	100.0
+rare	172961	Gracilaria domingensis	Rhodophyta	broad_upper	11	6	0	5	6	0	54.5455	100.0
+rare	172961	Gracilaria domingensis	Rhodophyta	paired	11	6	0	5	6	0	54.5455	100.0
+rare	172961	Gracilaria domingensis	Rhodophyta	previous	11	6	0	5	6	0	54.5455	100.0
+rare	172961	Gracilaria domingensis	Rhodophyta	recovered	11	0	0	11	0	0	0.0	
+rare	172961	Gracilaria domingensis	Rhodophyta	retained	11	6	0	5	6	0	54.5455	100.0
+rare	2771	Cyanidium caldarium	Rhodophyta	additional	11	0	0	11	0	0	0.0	
+rare	2771	Cyanidium caldarium	Rhodophyta	base_upper	11	6	0	5	6	0	54.5455	100.0
+rare	2771	Cyanidium caldarium	Rhodophyta	broad_sensitive	11	8	0	3	8	0	72.7273	100.0
+rare	2771	Cyanidium caldarium	Rhodophyta	broad_upper	11	7	0	4	7	0	63.6364	100.0
+rare	2771	Cyanidium caldarium	Rhodophyta	paired	11	8	0	3	8	0	72.7273	100.0
+rare	2771	Cyanidium caldarium	Rhodophyta	previous	11	9	0	2	9	0	81.8182	100.0
+rare	2771	Cyanidium caldarium	Rhodophyta	recovered	11	2	0	9	2	0	18.1818	100.0
+rare	2771	Cyanidium caldarium	Rhodophyta	retained	11	6	0	5	6	0	54.5455	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	additional	297	7	0	290	7	0	2.3569	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	base_upper	297	83	0	214	83	0	27.9461	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	broad_sensitive	297	123	0	174	123	0	41.4141	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	broad_upper	297	85	0	212	85	0	28.6195	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	paired	297	120	0	177	120	0	40.404	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	previous	297	116	0	181	116	0	39.0572	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	recovered	297	40	0	257	40	0	13.468	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	retained	297	80	0	217	80	0	26.936	100.0
+rare	2876	Dictyota dichotoma	stramenopiles	additional	297	24	0	273	24	0	8.0808	100.0
+rare	2876	Dictyota dichotoma	stramenopiles	base_upper	297	15	6	276	21	6	5.0505	71.4286
+rare	2876	Dictyota dichotoma	stramenopiles	broad_sensitive	297	165	0	132	165	0	55.5556	100.0
+rare	2876	Dictyota dichotoma	stramenopiles	broad_upper	297	138	0	159	138	0	46.4646	100.0
+rare	2876	Dictyota dichotoma	stramenopiles	paired	297	43	0	254	43	0	14.4781	100.0
+rare	2876	Dictyota dichotoma	stramenopiles	previous	297	20	9	268	29	9	6.734	68.9655
+rare	2876	Dictyota dichotoma	stramenopiles	recovered	297	29	0	268	29	0	9.7643	100.0
+rare	2876	Dictyota dichotoma	stramenopiles	retained	297	14	0	283	14	0	4.7138	100.0
+rare	33097	Gonium pectorale	green_plants	additional	297	0	0	297	0	0	0.0	
+rare	33097	Gonium pectorale	green_plants	base_upper	297	164	0	133	164	0	55.2189	100.0
+rare	33097	Gonium pectorale	green_plants	broad_sensitive	297	188	1	108	189	1	63.2997	99.4709
+rare	33097	Gonium pectorale	green_plants	broad_upper	297	165	0	132	165	0	55.5556	100.0
+rare	33097	Gonium pectorale	green_plants	paired	297	187	0	110	187	0	62.963	100.0
+rare	33097	Gonium pectorale	green_plants	previous	297	187	0	110	187	0	62.963	100.0
+rare	33097	Gonium pectorale	green_plants	recovered	297	23	0	274	23	0	7.7441	100.0
+rare	33097	Gonium pectorale	green_plants	retained	297	164	0	133	164	0	55.2189	100.0
+rare	35135	Chrysotila haptonemofera	haptophytes	additional	297	3	1	293	4	1	1.0101	75.0
+rare	35135	Chrysotila haptonemofera	haptophytes	base_upper	297	10	2	285	12	2	3.367	83.3333
+rare	35135	Chrysotila haptonemofera	haptophytes	broad_sensitive	297	46	5	246	51	5	15.4882	90.1961
+rare	35135	Chrysotila haptonemofera	haptophytes	broad_upper	297	27	3	267	30	3	9.0909	90.0
+rare	35135	Chrysotila haptonemofera	haptophytes	paired	297	27	4	266	31	4	9.0909	87.0968
+rare	35135	Chrysotila haptonemofera	haptophytes	previous	297	25	4	268	29	4	8.4175	86.2069
+rare	35135	Chrysotila haptonemofera	haptophytes	recovered	297	18	3	276	21	3	6.0606	85.7143
+rare	35135	Chrysotila haptonemofera	haptophytes	retained	297	9	1	287	10	1	3.0303	90.0
+rare	35525	Daphnia magna	animals	additional	297	17	0	280	17	0	5.7239	100.0
+rare	35525	Daphnia magna	animals	base_upper	297	85	2	210	87	2	28.6195	97.7011
+rare	35525	Daphnia magna	animals	broad_sensitive	297	130	2	165	132	2	43.771	98.4848
+rare	35525	Daphnia magna	animals	broad_upper	297	100	1	196	101	1	33.67	99.0099
+rare	35525	Daphnia magna	animals	paired	297	117	2	178	119	2	39.3939	98.3193
+rare	35525	Daphnia magna	animals	previous	297	102	3	192	105	3	34.3434	97.1429
+rare	35525	Daphnia magna	animals	recovered	297	33	1	263	34	1	11.1111	97.0588
+rare	35525	Daphnia magna	animals	retained	297	84	1	212	85	1	28.2828	98.8235
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	additional	297	0	0	297	0	0	0.0	
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	base_upper	297	104	1	192	105	1	35.0168	99.0476
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	broad_sensitive	297	123	1	173	124	1	41.4141	99.1935
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	broad_upper	297	106	1	190	107	1	35.6902	99.0654
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	paired	297	119	1	177	120	1	40.0673	99.1667
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	previous	297	120	2	175	122	2	40.404	98.3607
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	recovered	297	16	0	281	16	0	5.3872	100.0
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	retained	297	103	1	193	104	1	34.6801	99.0385
+rare	574566	Coccomyxa subellipsoidea C-169	green_plants	additional	297	4	0	293	4	0	1.3468	100.0
+rare	574566	Coccomyxa subellipsoidea C-169	green_plants	base_upper	297	106	2	189	108	2	35.6902	98.1481
+rare	574566	Coccomyxa subellipsoidea C-169	green_plants	broad_sensitive	297	138	0	159	138	0	46.4646	100.0
+rare	574566	Coccomyxa subellipsoidea C-169	green_plants	broad_upper	297	114	0	183	114	0	38.3838	100.0
+rare	574566	Coccomyxa subellipsoidea C-169	green_plants	paired	297	129	0	168	129	0	43.4343	100.0
+rare	574566	Coccomyxa subellipsoidea C-169	green_plants	previous	297	128	3	166	131	3	43.0976	97.7099
+rare	574566	Coccomyxa subellipsoidea C-169	green_plants	recovered	297	25	0	272	25	0	8.4175	100.0
+rare	574566	Coccomyxa subellipsoidea C-169	green_plants	retained	297	104	0	193	104	0	35.0168	100.0
+rare	6082	Hydra viridissima	animals	additional	297	15	0	282	15	0	5.0505	100.0
+rare	6082	Hydra viridissima	animals	base_upper	297	45	3	249	48	3	15.1515	93.75
+rare	6082	Hydra viridissima	animals	broad_sensitive	297	93	2	202	95	2	31.3131	97.8947
+rare	6082	Hydra viridissima	animals	broad_upper	297	50	2	245	52	2	16.835	96.1538
+rare	6082	Hydra viridissima	animals	paired	297	73	2	222	75	2	24.5791	97.3333
+rare	6082	Hydra viridissima	animals	previous	297	60	3	234	63	3	20.202	95.2381
+rare	6082	Hydra viridissima	animals	recovered	297	29	0	268	29	0	9.7643	100.0
+rare	6082	Hydra viridissima	animals	retained	297	44	2	251	46	2	14.8148	95.6522
+rare	69332	Chara braunii	green_plants	additional	297	2	0	295	2	0	0.6734	100.0
+rare	69332	Chara braunii	green_plants	base_upper	297	36	0	261	36	0	12.1212	100.0
+rare	69332	Chara braunii	green_plants	broad_sensitive	297	44	0	253	44	0	14.8148	100.0
+rare	69332	Chara braunii	green_plants	broad_upper	297	38	0	259	38	0	12.7946	100.0
+rare	69332	Chara braunii	green_plants	paired	297	40	0	257	40	0	13.468	100.0
+rare	69332	Chara braunii	green_plants	previous	297	38	1	258	39	1	12.7946	97.4359
+rare	69332	Chara braunii	green_plants	recovered	297	4	0	293	4	0	1.3468	100.0
+rare	69332	Chara braunii	green_plants	retained	297	36	0	261	36	0	12.1212	100.0
+short	101924	Rhodosorus marinus	Rhodophyta	additional	350	0	0	350	0	0	0.0	
+short	101924	Rhodosorus marinus	Rhodophyta	base_upper	350	26	3	321	29	3	7.4286	89.6552
+short	101924	Rhodosorus marinus	Rhodophyta	broad_sensitive	350	34	7	309	41	7	9.7143	82.9268
+short	101924	Rhodosorus marinus	Rhodophyta	broad_upper	350	22	4	324	26	4	6.2857	84.6154
+short	101924	Rhodosorus marinus	Rhodophyta	paired	350	34	6	310	40	6	9.7143	85.0
+short	101924	Rhodosorus marinus	Rhodophyta	previous	350	40	8	302	48	8	11.4286	83.3333
+short	101924	Rhodosorus marinus	Rhodophyta	recovered	350	12	3	335	15	3	3.4286	80.0
+short	101924	Rhodosorus marinus	Rhodophyta	retained	350	22	3	325	25	3	6.2857	88.0
+short	113505	Chironomus tepperi	animals	additional	350	1	0	349	1	0	0.2857	100.0
+short	113505	Chironomus tepperi	animals	base_upper	350	91	0	259	91	0	26.0	100.0
+short	113505	Chironomus tepperi	animals	broad_sensitive	350	160	1	189	161	1	45.7143	99.3789
+short	113505	Chironomus tepperi	animals	broad_upper	350	93	0	257	93	0	26.5714	100.0
+short	113505	Chironomus tepperi	animals	paired	350	158	1	191	159	1	45.1429	99.3711
+short	113505	Chironomus tepperi	animals	previous	350	157	1	192	158	1	44.8571	99.3671
+short	113505	Chironomus tepperi	animals	recovered	350	67	1	282	68	1	19.1429	98.5294
+short	113505	Chironomus tepperi	animals	retained	350	91	0	259	91	0	26.0	100.0
+short	145522	Nannochloropsis oceanica	stramenopiles	additional	350	3	0	347	3	0	0.8571	100.0
+short	145522	Nannochloropsis oceanica	stramenopiles	base_upper	350	6	6	338	12	6	1.7143	50.0
+short	145522	Nannochloropsis oceanica	stramenopiles	broad_sensitive	350	27	7	316	34	7	7.7143	79.4118
+short	145522	Nannochloropsis oceanica	stramenopiles	broad_upper	350	12	3	335	15	3	3.4286	80.0
+short	145522	Nannochloropsis oceanica	stramenopiles	paired	350	12	5	333	17	5	3.4286	70.5882
+short	145522	Nannochloropsis oceanica	stramenopiles	previous	350	12	12	326	24	12	3.4286	50.0
+short	145522	Nannochloropsis oceanica	stramenopiles	recovered	350	9	2	339	11	2	2.5714	81.8182
+short	145522	Nannochloropsis oceanica	stramenopiles	retained	350	3	3	344	6	3	0.8571	50.0
+short	172961	Gracilaria domingensis	Rhodophyta	additional	350	1	0	349	1	0	0.2857	100.0
+short	172961	Gracilaria domingensis	Rhodophyta	base_upper	350	102	0	248	102	0	29.1429	100.0
+short	172961	Gracilaria domingensis	Rhodophyta	broad_sensitive	350	149	0	201	149	0	42.5714	100.0
+short	172961	Gracilaria domingensis	Rhodophyta	broad_upper	350	102	0	248	102	0	29.1429	100.0
+short	172961	Gracilaria domingensis	Rhodophyta	paired	350	149	0	201	149	0	42.5714	100.0
+short	172961	Gracilaria domingensis	Rhodophyta	previous	350	149	0	201	149	0	42.5714	100.0
+short	172961	Gracilaria domingensis	Rhodophyta	recovered	350	48	0	302	48	0	13.7143	100.0
+short	172961	Gracilaria domingensis	Rhodophyta	retained	350	101	0	249	101	0	28.8571	100.0
+short	2771	Cyanidium caldarium	Rhodophyta	additional	350	7	0	343	7	0	2.0	100.0
+short	2771	Cyanidium caldarium	Rhodophyta	base_upper	350	63	0	287	63	0	18.0	100.0
+short	2771	Cyanidium caldarium	Rhodophyta	broad_sensitive	350	132	0	218	132	0	37.7143	100.0
+short	2771	Cyanidium caldarium	Rhodophyta	broad_upper	350	74	0	276	74	0	21.1429	100.0
+short	2771	Cyanidium caldarium	Rhodophyta	paired	350	116	0	234	116	0	33.1429	100.0
+short	2771	Cyanidium caldarium	Rhodophyta	previous	350	112	1	237	113	1	32.0	99.115
+short	2771	Cyanidium caldarium	Rhodophyta	recovered	350	55	0	295	55	0	15.7143	100.0
+short	2771	Cyanidium caldarium	Rhodophyta	retained	350	61	0	289	61	0	17.4286	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	additional	350	3	0	347	3	0	0.8571	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	base_upper	350	66	0	284	66	0	18.8571	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	broad_sensitive	350	96	0	254	96	0	27.4286	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	broad_upper	350	71	0	279	71	0	20.2857	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	paired	350	93	0	257	93	0	26.5714	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	previous	350	91	0	259	91	0	26.0	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	recovered	350	27	0	323	27	0	7.7143	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	retained	350	66	0	284	66	0	18.8571	100.0
+short	2876	Dictyota dichotoma	stramenopiles	additional	350	24	0	326	24	0	6.8571	100.0
+short	2876	Dictyota dichotoma	stramenopiles	base_upper	350	8	3	339	11	3	2.2857	72.7273
+short	2876	Dictyota dichotoma	stramenopiles	broad_sensitive	350	146	2	202	148	2	41.7143	98.6486
+short	2876	Dictyota dichotoma	stramenopiles	broad_upper	350	89	1	260	90	1	25.4286	98.8889
+short	2876	Dictyota dichotoma	stramenopiles	paired	350	38	2	310	40	2	10.8571	95.0
+short	2876	Dictyota dichotoma	stramenopiles	previous	350	14	9	327	23	9	4.0	60.8696
+short	2876	Dictyota dichotoma	stramenopiles	recovered	350	30	1	319	31	1	8.5714	96.7742
+short	2876	Dictyota dichotoma	stramenopiles	retained	350	8	1	341	9	1	2.2857	88.8889
+short	33097	Gonium pectorale	green_plants	additional	350	0	0	350	0	0	0.0	
+short	33097	Gonium pectorale	green_plants	base_upper	350	102	0	248	102	0	29.1429	100.0
+short	33097	Gonium pectorale	green_plants	broad_sensitive	350	157	0	193	157	0	44.8571	100.0
+short	33097	Gonium pectorale	green_plants	broad_upper	350	102	0	248	102	0	29.1429	100.0
+short	33097	Gonium pectorale	green_plants	paired	350	157	0	193	157	0	44.8571	100.0
+short	33097	Gonium pectorale	green_plants	previous	350	158	0	192	158	0	45.1429	100.0
+short	33097	Gonium pectorale	green_plants	recovered	350	55	0	295	55	0	15.7143	100.0
+short	33097	Gonium pectorale	green_plants	retained	350	102	0	248	102	0	29.1429	100.0
+short	35135	Chrysotila haptonemofera	haptophytes	additional	350	1	0	349	1	0	0.2857	100.0
+short	35135	Chrysotila haptonemofera	haptophytes	base_upper	350	12	1	337	13	1	3.4286	92.3077
+short	35135	Chrysotila haptonemofera	haptophytes	broad_sensitive	350	44	4	302	48	4	12.5714	91.6667
+short	35135	Chrysotila haptonemofera	haptophytes	broad_upper	350	21	2	327	23	2	6.0	91.3043
+short	35135	Chrysotila haptonemofera	haptophytes	paired	350	33	3	314	36	3	9.4286	91.6667
+short	35135	Chrysotila haptonemofera	haptophytes	previous	350	34	3	313	37	3	9.7143	91.8919
+short	35135	Chrysotila haptonemofera	haptophytes	recovered	350	22	2	326	24	2	6.2857	91.6667
+short	35135	Chrysotila haptonemofera	haptophytes	retained	350	11	1	338	12	1	3.1429	91.6667
+short	35525	Daphnia magna	animals	additional	350	14	0	336	14	0	4.0	100.0
+short	35525	Daphnia magna	animals	base_upper	350	38	0	312	38	0	10.8571	100.0
+short	35525	Daphnia magna	animals	broad_sensitive	350	106	0	244	106	0	30.2857	100.0
+short	35525	Daphnia magna	animals	broad_upper	350	53	0	297	53	0	15.1429	100.0
+short	35525	Daphnia magna	animals	paired	350	90	0	260	90	0	25.7143	100.0
+short	35525	Daphnia magna	animals	previous	350	78	0	272	78	0	22.2857	100.0
+short	35525	Daphnia magna	animals	recovered	350	54	0	296	54	0	15.4286	100.0
+short	35525	Daphnia magna	animals	retained	350	36	0	314	36	0	10.2857	100.0
+short	483367	Pavlovales sp. CCMP2436	haptophytes	additional	350	0	0	350	0	0	0.0	
+short	483367	Pavlovales sp. CCMP2436	haptophytes	base_upper	350	61	1	288	62	1	17.4286	98.3871
+short	483367	Pavlovales sp. CCMP2436	haptophytes	broad_sensitive	350	110	1	239	111	1	31.4286	99.0991
+short	483367	Pavlovales sp. CCMP2436	haptophytes	broad_upper	350	59	0	291	59	0	16.8571	100.0
+short	483367	Pavlovales sp. CCMP2436	haptophytes	paired	350	109	0	241	109	0	31.1429	100.0
+short	483367	Pavlovales sp. CCMP2436	haptophytes	previous	350	111	1	238	112	1	31.7143	99.1071
+short	483367	Pavlovales sp. CCMP2436	haptophytes	recovered	350	50	0	300	50	0	14.2857	100.0
+short	483367	Pavlovales sp. CCMP2436	haptophytes	retained	350	59	0	291	59	0	16.8571	100.0
+short	574566	Coccomyxa subellipsoidea C-169	green_plants	additional	350	6	0	344	6	0	1.7143	100.0
+short	574566	Coccomyxa subellipsoidea C-169	green_plants	base_upper	350	57	0	293	57	0	16.2857	100.0
+short	574566	Coccomyxa subellipsoidea C-169	green_plants	broad_sensitive	350	101	1	248	102	1	28.8571	99.0196
+short	574566	Coccomyxa subellipsoidea C-169	green_plants	broad_upper	350	55	1	294	56	1	15.7143	98.2143
+short	574566	Coccomyxa subellipsoidea C-169	green_plants	paired	350	92	0	258	92	0	26.2857	100.0
+short	574566	Coccomyxa subellipsoidea C-169	green_plants	previous	350	96	0	254	96	0	27.4286	100.0
+short	574566	Coccomyxa subellipsoidea C-169	green_plants	recovered	350	43	0	307	43	0	12.2857	100.0
+short	574566	Coccomyxa subellipsoidea C-169	green_plants	retained	350	49	0	301	49	0	14.0	100.0
+short	6082	Hydra viridissima	animals	additional	350	4	0	346	4	0	1.1429	100.0
+short	6082	Hydra viridissima	animals	base_upper	350	23	1	326	24	1	6.5714	95.8333
+short	6082	Hydra viridissima	animals	broad_sensitive	350	55	2	293	57	2	15.7143	96.4912
+short	6082	Hydra viridissima	animals	broad_upper	350	28	1	321	29	1	8.0	96.5517
+short	6082	Hydra viridissima	animals	paired	350	43	2	305	45	2	12.2857	95.5556
+short	6082	Hydra viridissima	animals	previous	350	39	4	307	43	4	11.1429	90.6977
+short	6082	Hydra viridissima	animals	recovered	350	20	1	329	21	1	5.7143	95.2381
+short	6082	Hydra viridissima	animals	retained	350	23	1	326	24	1	6.5714	95.8333
+short	69332	Chara braunii	green_plants	additional	350	3	0	347	3	0	0.8571	100.0
+short	69332	Chara braunii	green_plants	base_upper	350	17	1	332	18	1	4.8571	94.4444
+short	69332	Chara braunii	green_plants	broad_sensitive	350	35	0	315	35	0	10.0	100.0
+short	69332	Chara braunii	green_plants	broad_upper	350	20	0	330	20	0	5.7143	100.0
+short	69332	Chara braunii	green_plants	paired	350	32	0	318	32	0	9.1429	100.0
+short	69332	Chara braunii	green_plants	previous	350	31	3	316	34	3	8.8571	91.1765
+short	69332	Chara braunii	green_plants	recovered	350	16	0	334	16	0	4.5714	100.0
+short	69332	Chara braunii	green_plants	retained	350	16	0	334	16	0	4.5714	100.0
+shuffled	101924	Rhodosorus marinus	control	additional	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	base_upper	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	broad_upper	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	paired	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	previous	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	recovered	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	retained	350	0	0	350	0	0		
+shuffled	113505	Chironomus tepperi	control	additional	350	0	0	350	0	0		
+shuffled	113505	Chironomus tepperi	control	base_upper	350	0	0	350	0	0		
+shuffled	113505	Chironomus tepperi	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	113505	Chironomus tepperi	control	broad_upper	350	0	0	350	0	0		
+shuffled	113505	Chironomus tepperi	control	paired	350	0	0	350	0	0		
+shuffled	113505	Chironomus tepperi	control	previous	350	0	0	350	0	0		
+shuffled	113505	Chironomus tepperi	control	recovered	350	0	0	350	0	0		
+shuffled	113505	Chironomus tepperi	control	retained	350	0	0	350	0	0		
+shuffled	145522	Nannochloropsis oceanica	control	additional	350	0	0	350	0	0		
+shuffled	145522	Nannochloropsis oceanica	control	base_upper	350	0	0	350	0	0		
+shuffled	145522	Nannochloropsis oceanica	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	145522	Nannochloropsis oceanica	control	broad_upper	350	0	0	350	0	0		
+shuffled	145522	Nannochloropsis oceanica	control	paired	350	0	0	350	0	0		
+shuffled	145522	Nannochloropsis oceanica	control	previous	350	0	0	350	0	0		
+shuffled	145522	Nannochloropsis oceanica	control	recovered	350	0	0	350	0	0		
+shuffled	145522	Nannochloropsis oceanica	control	retained	350	0	0	350	0	0		
+shuffled	172961	Gracilaria domingensis	control	additional	350	0	0	350	0	0		
+shuffled	172961	Gracilaria domingensis	control	base_upper	350	0	0	350	0	0		
+shuffled	172961	Gracilaria domingensis	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	172961	Gracilaria domingensis	control	broad_upper	350	0	0	350	0	0		
+shuffled	172961	Gracilaria domingensis	control	paired	350	0	0	350	0	0		
+shuffled	172961	Gracilaria domingensis	control	previous	350	0	0	350	0	0		
+shuffled	172961	Gracilaria domingensis	control	recovered	350	0	0	350	0	0		
+shuffled	172961	Gracilaria domingensis	control	retained	350	0	0	350	0	0		
+shuffled	2771	Cyanidium caldarium	control	additional	350	0	0	350	0	0		
+shuffled	2771	Cyanidium caldarium	control	base_upper	350	0	0	350	0	0		
+shuffled	2771	Cyanidium caldarium	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	2771	Cyanidium caldarium	control	broad_upper	350	0	0	350	0	0		
+shuffled	2771	Cyanidium caldarium	control	paired	350	0	0	350	0	0		
+shuffled	2771	Cyanidium caldarium	control	previous	350	0	0	350	0	0		
+shuffled	2771	Cyanidium caldarium	control	recovered	350	0	0	350	0	0		
+shuffled	2771	Cyanidium caldarium	control	retained	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	additional	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	base_upper	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	broad_upper	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	paired	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	previous	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	recovered	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	retained	350	0	0	350	0	0		
+shuffled	2876	Dictyota dichotoma	control	additional	350	0	0	350	0	0		
+shuffled	2876	Dictyota dichotoma	control	base_upper	350	0	0	350	0	0		
+shuffled	2876	Dictyota dichotoma	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	2876	Dictyota dichotoma	control	broad_upper	350	0	0	350	0	0		
+shuffled	2876	Dictyota dichotoma	control	paired	350	0	0	350	0	0		
+shuffled	2876	Dictyota dichotoma	control	previous	350	0	0	350	0	0		
+shuffled	2876	Dictyota dichotoma	control	recovered	350	0	0	350	0	0		
+shuffled	2876	Dictyota dichotoma	control	retained	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	additional	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	base_upper	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	broad_upper	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	paired	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	previous	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	recovered	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	retained	350	0	0	350	0	0		
+shuffled	35135	Chrysotila haptonemofera	control	additional	350	0	0	350	0	0		
+shuffled	35135	Chrysotila haptonemofera	control	base_upper	350	0	0	350	0	0		
+shuffled	35135	Chrysotila haptonemofera	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	35135	Chrysotila haptonemofera	control	broad_upper	350	0	0	350	0	0		
+shuffled	35135	Chrysotila haptonemofera	control	paired	350	0	0	350	0	0		
+shuffled	35135	Chrysotila haptonemofera	control	previous	350	0	0	350	0	0		
+shuffled	35135	Chrysotila haptonemofera	control	recovered	350	0	0	350	0	0		
+shuffled	35135	Chrysotila haptonemofera	control	retained	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	additional	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	base_upper	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	broad_upper	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	paired	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	previous	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	recovered	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	retained	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	additional	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	base_upper	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	broad_upper	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	paired	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	previous	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	recovered	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	retained	350	0	0	350	0	0		
+shuffled	574566	Coccomyxa subellipsoidea C-169	control	additional	350	0	0	350	0	0		
+shuffled	574566	Coccomyxa subellipsoidea C-169	control	base_upper	350	0	0	350	0	0		
+shuffled	574566	Coccomyxa subellipsoidea C-169	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	574566	Coccomyxa subellipsoidea C-169	control	broad_upper	350	0	0	350	0	0		
+shuffled	574566	Coccomyxa subellipsoidea C-169	control	paired	350	0	0	350	0	0		
+shuffled	574566	Coccomyxa subellipsoidea C-169	control	previous	350	0	0	350	0	0		
+shuffled	574566	Coccomyxa subellipsoidea C-169	control	recovered	350	0	0	350	0	0		
+shuffled	574566	Coccomyxa subellipsoidea C-169	control	retained	350	0	0	350	0	0		
+shuffled	6082	Hydra viridissima	control	additional	350	0	0	350	0	0		
+shuffled	6082	Hydra viridissima	control	base_upper	350	0	0	350	0	0		
+shuffled	6082	Hydra viridissima	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	6082	Hydra viridissima	control	broad_upper	350	0	0	350	0	0		
+shuffled	6082	Hydra viridissima	control	paired	350	0	0	350	0	0		
+shuffled	6082	Hydra viridissima	control	previous	350	0	0	350	0	0		
+shuffled	6082	Hydra viridissima	control	recovered	350	0	0	350	0	0		
+shuffled	6082	Hydra viridissima	control	retained	350	0	0	350	0	0		
+shuffled	69332	Chara braunii	control	additional	350	0	0	350	0	0		
+shuffled	69332	Chara braunii	control	base_upper	350	0	0	350	0	0		
+shuffled	69332	Chara braunii	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	69332	Chara braunii	control	broad_upper	350	0	0	350	0	0		
+shuffled	69332	Chara braunii	control	paired	350	0	0	350	0	0		
+shuffled	69332	Chara braunii	control	previous	350	0	0	350	0	0		
+shuffled	69332	Chara braunii	control	recovered	350	0	0	350	0	0		
+shuffled	69332	Chara braunii	control	retained	350	0	0	350	0	0		

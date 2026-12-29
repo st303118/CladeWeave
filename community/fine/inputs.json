@@ -1,0 +1,14 @@
+{
+  "plants.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297489/suppl/GSE297489_lasy-seq_map_result_rawCounts_potFreezing.txt.gz",
+    "sha256": "d23904c75ecc75bfdacce4bd7ef6266328b8d2b7df64250775cfa375549c8440"
+  },
+  "tair.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/GCF_000001735.4_TAIR10.1_cds_from_genomic.fna.gz",
+    "sha256": "1c1230071139410faf6b5fce6d5d7ef2f7919ebebd0da45176d3cc8539a5bf45"
+  },
+  "GSE297489.soft.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297489/soft/GSE297489_family.soft.gz",
+    "sha256": "984169353f7c0d403d786e05d90260e9cf2342863ab74bdfe4e8493e9195b4a7"
+  }
+}

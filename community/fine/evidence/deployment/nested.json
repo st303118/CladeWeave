@@ -1,0 +1,19 @@
+{
+  "arms": {
+    "faa": {
+      "base": "54c289fc4fc54a658eb0ff2d5babd1b792da1045314a287490976c25d7d7d81f",
+      "expanded": "9b5b731251d8b3b63f2b43737c0490fbfb5d3fbf67e9ade9ac290890dd70589f",
+      "expanded_count": 1881019,
+      "parent_count": 1377314
+    },
+    "fna": {
+      "base": "936519655de37d78ed69eb19ec0047d2757b2c14f3370babc1840943d9b14295",
+      "expanded": "2c31aa5c0cf679cd757c4de41c5a6979e0238e754cb2065f2e7206a9e923dfb7",
+      "expanded_count": 1130980,
+      "parent_count": 627275
+    }
+  },
+  "exact_dna": [],
+  "queries": [],
+  "source": "e2e692d2ce4e91bd27570e107911dd58c6e5d1804390329d586e481b504aad6f"
+}

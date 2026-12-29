@@ -1,0 +1,1051 @@
+[
+  {
+    "modes": {
+      "base_alveolates": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 10,
+          "animals": 632,
+          "bacteria": 14,
+          "fungi": 3,
+          "green_plants": 14,
+          "haptophytes": 39,
+          "stramenopiles": 565,
+          "unresolved": 6479
+        },
+        "run": "68243024a2f5e1ce7370f2de4659ea71c742521be929dd3666a27b704dd29762"
+      },
+      "base_exploratory": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 10,
+          "animals": 632,
+          "bacteria": 14,
+          "fungi": 3,
+          "green_plants": 14,
+          "haptophytes": 39,
+          "stramenopiles": 565,
+          "unresolved": 6479
+        },
+        "run": "68243024a2f5e1ce7370f2de4659ea71c742521be929dd3666a27b704dd29762"
+      },
+      "base_stramenopiles": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 10,
+          "animals": 632,
+          "bacteria": 14,
+          "fungi": 3,
+          "green_plants": 14,
+          "haptophytes": 39,
+          "stramenopiles": 565,
+          "unresolved": 6479
+        },
+        "run": "68243024a2f5e1ce7370f2de4659ea71c742521be929dd3666a27b704dd29762"
+      },
+      "broad_alveolates": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 1115,
+          "animals": 1825,
+          "bacteria": 5,
+          "green_plants": 3,
+          "haptophytes": 8,
+          "stramenopiles": 561,
+          "unresolved": 4239
+        },
+        "run": "5e77a7aba164627385e412d292aa474fb6cb92d57030d18b915a31775e740b8a"
+      },
+      "broad_exploratory": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 1115,
+          "animals": 1825,
+          "bacteria": 5,
+          "green_plants": 3,
+          "haptophytes": 8,
+          "stramenopiles": 561,
+          "unresolved": 4239
+        },
+        "run": "5e77a7aba164627385e412d292aa474fb6cb92d57030d18b915a31775e740b8a"
+      },
+      "broad_stramenopiles": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 1115,
+          "animals": 1825,
+          "bacteria": 5,
+          "green_plants": 3,
+          "haptophytes": 8,
+          "stramenopiles": 561,
+          "unresolved": 4239
+        },
+        "run": "5e77a7aba164627385e412d292aa474fb6cb92d57030d18b915a31775e740b8a"
+      }
+    },
+    "profile": {
+      "code": "090ea357b38a4ef8e9c5e1af96623b728cfd737a6f8fb35910983f802e8ed432",
+      "inputs": {
+        "base": "68243024a2f5e1ce7370f2de4659ea71c742521be929dd3666a27b704dd29762",
+        "broad": "5e77a7aba164627385e412d292aa474fb6cb92d57030d18b915a31775e740b8a",
+        "fasta": "e595a95a16e94865223d103c66f9a2099ed1a3dcae9b5722729a2edeb7452837"
+      },
+      "mode": "both",
+      "outputs": {
+        "catalog.tsv": "0216e836d609b44eca8cd773915cf3ee1557c355afab4781ebc488da90a6db4a",
+        "exploratory.tsv": "e28f631f54c2866867748668e8a45ac53aa6ba73552c741a135c45d06021e01d",
+        "focal.tsv": "b8d0646a3cc20fec52c717eacfe41de6c258dcfa4ae9b8f4f7a1d52927cca6a3",
+        "recovery_only.tsv": "66965045b338caf8b1fe5cefdaef4bce4b38793a8fa0da4a0ffcb10f8c768ac6"
+      },
+      "queries": 7756,
+      "target": "alveolates",
+      "version": "0.6.0-dev"
+    },
+    "search": {
+      "channels": {
+        "coding": 670,
+        "primary": 3517,
+        "recovery_only": 123,
+        "unresolved": 3446
+      },
+      "fasta": "e595a95a16e94865223d103c66f9a2099ed1a3dcae9b5722729a2edeb7452837",
+      "output": "e2cabd8db729cfc4439eea59f63fda787f08b544629a9d87cb2bba807c1c3d62",
+      "profile": "2a2a542500d78190ce73587cba19fdb6b7005a92dda0d33a5f4251350201d548",
+      "queries": 7756,
+      "ranks": {
+        "class": {
+          "2864": 150,
+          "3028117": 1,
+          "33836": 179,
+          "33849": 19,
+          "35675": 2,
+          "6101": 923,
+          "72037": 27,
+          "unassigned": 6455
+        },
+        "family": {
+          "252141": 19,
+          "2943": 2,
+          "3235057": 1,
+          "33852": 4,
+          "49236": 17,
+          "512265": 1,
+          "6126": 45,
+          "unassigned": 7667
+        },
+        "genus": {
+          "2486699": 1,
+          "49237": 1,
+          "6127": 14,
+          "unassigned": 7740
+        },
+        "order": {
+          "265576": 56,
+          "2922898": 1,
+          "2942": 4,
+          "33851": 8,
+          "41212": 7,
+          "54409": 2,
+          "6103": 3,
+          "6125": 58,
+          "73020": 1,
+          "89954": 65,
+          "unassigned": 7551
+        },
+        "phylum": {
+          "1117": 1,
+          "1224": 2,
+          "2830": 6,
+          "2836": 400,
+          "6073": 998,
+          "6656": 63,
+          "unassigned": 6286
+        }
+      },
+      "source": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    }
+  },
+  {
+    "modes": {
+      "base_alveolates": {
+        "checked": 7755,
+        "lineages": {
+          "Rhodophyta": 2,
+          "alveolates": 19,
+          "animals": 628,
+          "bacteria": 8,
+          "green_plants": 26,
+          "haptophytes": 49,
+          "stramenopiles": 588,
+          "unresolved": 6435
+        },
+        "run": "1db75f0d26ba4e91fdab17b01b3a2524620d13736f9f6e5c01307636a3c09172"
+      },
+      "base_exploratory": {
+        "checked": 7755,
+        "lineages": {
+          "Rhodophyta": 2,
+          "alveolates": 19,
+          "animals": 628,
+          "bacteria": 8,
+          "green_plants": 26,
+          "haptophytes": 49,
+          "stramenopiles": 588,
+          "unresolved": 6435
+        },
+        "run": "1db75f0d26ba4e91fdab17b01b3a2524620d13736f9f6e5c01307636a3c09172"
+      },
+      "base_stramenopiles": {
+        "checked": 7755,
+        "lineages": {
+          "Rhodophyta": 2,
+          "alveolates": 19,
+          "animals": 628,
+          "bacteria": 8,
+          "green_plants": 26,
+          "haptophytes": 49,
+          "stramenopiles": 588,
+          "unresolved": 6435
+        },
+        "run": "1db75f0d26ba4e91fdab17b01b3a2524620d13736f9f6e5c01307636a3c09172"
+      },
+      "broad_alveolates": {
+        "checked": 7755,
+        "lineages": {
+          "alveolates": 1087,
+          "animals": 1790,
+          "bacteria": 2,
+          "green_plants": 4,
+          "haptophytes": 11,
+          "stramenopiles": 591,
+          "unresolved": 4270
+        },
+        "run": "7d700ff18a3fda851326ff67b22eba88c221a7020d557bad1945d8e675a526c2"
+      },
+      "broad_exploratory": {
+        "checked": 7755,
+        "lineages": {
+          "alveolates": 1087,
+          "animals": 1790,
+          "bacteria": 2,
+          "green_plants": 4,
+          "haptophytes": 11,
+          "stramenopiles": 591,
+          "unresolved": 4270
+        },
+        "run": "7d700ff18a3fda851326ff67b22eba88c221a7020d557bad1945d8e675a526c2"
+      },
+      "broad_stramenopiles": {
+        "checked": 7755,
+        "lineages": {
+          "alveolates": 1087,
+          "animals": 1790,
+          "bacteria": 2,
+          "green_plants": 4,
+          "haptophytes": 11,
+          "stramenopiles": 591,
+          "unresolved": 4270
+        },
+        "run": "7d700ff18a3fda851326ff67b22eba88c221a7020d557bad1945d8e675a526c2"
+      }
+    },
+    "profile": {
+      "code": "090ea357b38a4ef8e9c5e1af96623b728cfd737a6f8fb35910983f802e8ed432",
+      "inputs": {
+        "base": "1db75f0d26ba4e91fdab17b01b3a2524620d13736f9f6e5c01307636a3c09172",
+        "broad": "7d700ff18a3fda851326ff67b22eba88c221a7020d557bad1945d8e675a526c2",
+        "fasta": "fdb47e6bce0ca6516c645174df97d19e3bfafb0991e767b6b8513791226a830f"
+      },
+      "mode": "both",
+      "outputs": {
+        "catalog.tsv": "82226c2f0618eaec92713925ee078b12fc009b9f39f803f12f209a0986eef148",
+        "exploratory.tsv": "4c1fe6167d581ab50f1dc199f1d99a14f485d3d988c16889ae90e60377ef960f",
+        "focal.tsv": "b0fff4520e6ea080906f6443a98cd613cbdac8c1a57979cb4504470321a29556",
+        "recovery_only.tsv": "e82b42120cc645aefc4fb43db5f1b7d06df0e79271a5f9926d11a7ca1e900242"
+      },
+      "queries": 7755,
+      "target": "alveolates",
+      "version": "0.6.0-dev"
+    },
+    "search": {
+      "channels": {
+        "coding": 708,
+        "primary": 3485,
+        "recovery_only": 118,
+        "unresolved": 3444
+      },
+      "fasta": "fdb47e6bce0ca6516c645174df97d19e3bfafb0991e767b6b8513791226a830f",
+      "output": "cef96eeed1696783d70deaa19facebfbe2b6e335704ff05699fa0aca993b3636",
+      "profile": "c195ba4798afac842d2b2c5ccdd0f69e0c9e1ca4678f727ae50727dc7d65db23",
+      "queries": 7755,
+      "ranks": {
+        "class": {
+          "2864": 149,
+          "3028117": 1,
+          "33829": 1,
+          "33836": 184,
+          "33849": 17,
+          "33853": 1,
+          "3435358": 1,
+          "6101": 882,
+          "72037": 44,
+          "unassigned": 6475
+        },
+        "family": {
+          "252141": 17,
+          "2910922": 1,
+          "2943": 3,
+          "33852": 4,
+          "418966": 1,
+          "49236": 21,
+          "512265": 2,
+          "6126": 36,
+          "unassigned": 7670
+        },
+        "genus": {
+          "2486699": 1,
+          "2944": 1,
+          "6127": 2,
+          "unassigned": 7751
+        },
+        "order": {
+          "265576": 48,
+          "2922898": 1,
+          "2942": 4,
+          "33851": 8,
+          "40984": 2,
+          "41212": 11,
+          "6103": 2,
+          "6125": 52,
+          "693921": 1,
+          "73020": 2,
+          "89954": 52,
+          "unassigned": 7572
+        },
+        "phylum": {
+          "1117": 1,
+          "2830": 6,
+          "2836": 396,
+          "5878": 1,
+          "6073": 969,
+          "6656": 79,
+          "unassigned": 6303
+        }
+      },
+      "source": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    }
+  },
+  {
+    "modes": {
+      "base_alveolates": {
+        "checked": 7756,
+        "lineages": {
+          "Rhodophyta": 2,
+          "alveolates": 9,
+          "animals": 652,
+          "bacteria": 8,
+          "green_plants": 14,
+          "haptophytes": 40,
+          "stramenopiles": 588,
+          "unresolved": 6443
+        },
+        "run": "1515732677a7eab94a563f53e6e4b1453fcfc305656bcd69b0e1399e6e4e2b27"
+      },
+      "base_exploratory": {
+        "checked": 7756,
+        "lineages": {
+          "Rhodophyta": 2,
+          "alveolates": 9,
+          "animals": 652,
+          "bacteria": 8,
+          "green_plants": 14,
+          "haptophytes": 40,
+          "stramenopiles": 588,
+          "unresolved": 6443
+        },
+        "run": "1515732677a7eab94a563f53e6e4b1453fcfc305656bcd69b0e1399e6e4e2b27"
+      },
+      "base_stramenopiles": {
+        "checked": 7756,
+        "lineages": {
+          "Rhodophyta": 2,
+          "alveolates": 9,
+          "animals": 652,
+          "bacteria": 8,
+          "green_plants": 14,
+          "haptophytes": 40,
+          "stramenopiles": 588,
+          "unresolved": 6443
+        },
+        "run": "1515732677a7eab94a563f53e6e4b1453fcfc305656bcd69b0e1399e6e4e2b27"
+      },
+      "broad_alveolates": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 1038,
+          "animals": 1860,
+          "bacteria": 3,
+          "green_plants": 3,
+          "haptophytes": 7,
+          "stramenopiles": 585,
+          "unresolved": 4260
+        },
+        "run": "2451bc17d09e9e915e5a4fd2f7b31554ba072f4094e0a979a92e5aa09d282c9e"
+      },
+      "broad_exploratory": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 1038,
+          "animals": 1860,
+          "bacteria": 3,
+          "green_plants": 3,
+          "haptophytes": 7,
+          "stramenopiles": 585,
+          "unresolved": 4260
+        },
+        "run": "2451bc17d09e9e915e5a4fd2f7b31554ba072f4094e0a979a92e5aa09d282c9e"
+      },
+      "broad_stramenopiles": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 1038,
+          "animals": 1860,
+          "bacteria": 3,
+          "green_plants": 3,
+          "haptophytes": 7,
+          "stramenopiles": 585,
+          "unresolved": 4260
+        },
+        "run": "2451bc17d09e9e915e5a4fd2f7b31554ba072f4094e0a979a92e5aa09d282c9e"
+      }
+    },
+    "profile": {
+      "code": "090ea357b38a4ef8e9c5e1af96623b728cfd737a6f8fb35910983f802e8ed432",
+      "inputs": {
+        "base": "1515732677a7eab94a563f53e6e4b1453fcfc305656bcd69b0e1399e6e4e2b27",
+        "broad": "2451bc17d09e9e915e5a4fd2f7b31554ba072f4094e0a979a92e5aa09d282c9e",
+        "fasta": "508f4f14f78be3e2e6c0d8caf74f1dc72f8e271714c5e31a7f08d14d07d1fe67"
+      },
+      "mode": "both",
+      "outputs": {
+        "catalog.tsv": "cd6d913df8ec9491ea07ef5114d1c8b397adf02b3dfb54519b2f9b8a57a25db2",
+        "exploratory.tsv": "86ca41d99d0d90b6c1368531ceda6ed4f43af427a3384ba1e0a866d26ecb0134",
+        "focal.tsv": "f0e2fbe88838aefc8e2cf8a4ff100eea437746bbb09b94c4db4cb6136b0e1ec8",
+        "recovery_only.tsv": "fe35f59bc4e59bc86ae2a4cf148a9d4f07de32f7fbade144b3dd1953f2ed569c"
+      },
+      "queries": 7756,
+      "target": "alveolates",
+      "version": "0.6.0-dev"
+    },
+    "search": {
+      "channels": {
+        "coding": 743,
+        "primary": 3496,
+        "recovery_only": 102,
+        "unresolved": 3415
+      },
+      "fasta": "508f4f14f78be3e2e6c0d8caf74f1dc72f8e271714c5e31a7f08d14d07d1fe67",
+      "output": "db99347045e1dee256de10143b9afda5e90522141e4cc9f3bcb507ffbfd3fb39",
+      "profile": "2d0a8378fef7fb54c0bc924d6ec19e0a9a12851c16ae5a5a4df80ecd67f718be",
+      "queries": 7756,
+      "ranks": {
+        "class": {
+          "1035538": 1,
+          "2864": 149,
+          "33836": 189,
+          "33849": 25,
+          "35675": 1,
+          "6101": 927,
+          "6658": 1,
+          "72037": 31,
+          "unassigned": 6432
+        },
+        "family": {
+          "252141": 35,
+          "2943": 1,
+          "33852": 9,
+          "45349": 1,
+          "49236": 15,
+          "512265": 1,
+          "6126": 47,
+          "unassigned": 7647
+        },
+        "genus": {
+          "186035": 1,
+          "2486699": 1,
+          "2944": 1,
+          "6127": 12,
+          "unassigned": 7741
+        },
+        "order": {
+          "13792": 1,
+          "265576": 45,
+          "2922898": 1,
+          "2942": 1,
+          "33847": 2,
+          "33851": 16,
+          "41212": 10,
+          "54409": 1,
+          "6103": 2,
+          "6125": 55,
+          "89954": 66,
+          "unassigned": 7556
+        },
+        "phylum": {
+          "1117": 1,
+          "2830": 3,
+          "2836": 415,
+          "3041": 2,
+          "6073": 1025,
+          "6656": 74,
+          "unassigned": 6236
+        }
+      },
+      "source": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    }
+  },
+  {
+    "modes": {
+      "base_alveolates": {
+        "checked": 7757,
+        "lineages": {
+          "Rhodophyta": 2,
+          "alveolates": 13,
+          "animals": 647,
+          "bacteria": 13,
+          "fungi": 1,
+          "green_plants": 15,
+          "haptophytes": 32,
+          "stramenopiles": 554,
+          "unresolved": 6480
+        },
+        "run": "884cf854c6f925edaffc6b78d316cc51efe42d68273b139d29ce71548ead868a"
+      },
+      "base_exploratory": {
+        "checked": 7757,
+        "lineages": {
+          "Rhodophyta": 2,
+          "alveolates": 13,
+          "animals": 647,
+          "bacteria": 13,
+          "fungi": 1,
+          "green_plants": 15,
+          "haptophytes": 32,
+          "stramenopiles": 554,
+          "unresolved": 6480
+        },
+        "run": "884cf854c6f925edaffc6b78d316cc51efe42d68273b139d29ce71548ead868a"
+      },
+      "base_stramenopiles": {
+        "checked": 7757,
+        "lineages": {
+          "Rhodophyta": 2,
+          "alveolates": 13,
+          "animals": 647,
+          "bacteria": 13,
+          "fungi": 1,
+          "green_plants": 15,
+          "haptophytes": 32,
+          "stramenopiles": 554,
+          "unresolved": 6480
+        },
+        "run": "884cf854c6f925edaffc6b78d316cc51efe42d68273b139d29ce71548ead868a"
+      },
+      "broad_alveolates": {
+        "checked": 7757,
+        "lineages": {
+          "alveolates": 1064,
+          "animals": 1834,
+          "bacteria": 6,
+          "fungi": 1,
+          "green_plants": 3,
+          "haptophytes": 6,
+          "stramenopiles": 549,
+          "unresolved": 4294
+        },
+        "run": "151ca403689d211880ec054730cff9e30f2bfc5e557707aacfa1aeb3be8b95d3"
+      },
+      "broad_exploratory": {
+        "checked": 7757,
+        "lineages": {
+          "alveolates": 1064,
+          "animals": 1834,
+          "bacteria": 6,
+          "fungi": 1,
+          "green_plants": 3,
+          "haptophytes": 6,
+          "stramenopiles": 549,
+          "unresolved": 4294
+        },
+        "run": "151ca403689d211880ec054730cff9e30f2bfc5e557707aacfa1aeb3be8b95d3"
+      },
+      "broad_stramenopiles": {
+        "checked": 7757,
+        "lineages": {
+          "alveolates": 1064,
+          "animals": 1834,
+          "bacteria": 6,
+          "fungi": 1,
+          "green_plants": 3,
+          "haptophytes": 6,
+          "stramenopiles": 549,
+          "unresolved": 4294
+        },
+        "run": "151ca403689d211880ec054730cff9e30f2bfc5e557707aacfa1aeb3be8b95d3"
+      }
+    },
+    "profile": {
+      "code": "090ea357b38a4ef8e9c5e1af96623b728cfd737a6f8fb35910983f802e8ed432",
+      "inputs": {
+        "base": "884cf854c6f925edaffc6b78d316cc51efe42d68273b139d29ce71548ead868a",
+        "broad": "151ca403689d211880ec054730cff9e30f2bfc5e557707aacfa1aeb3be8b95d3",
+        "fasta": "15e69e298e863162eec8b535ede0e25d49ec2e3bd85a97540e05afbce0d56ff6"
+      },
+      "mode": "both",
+      "outputs": {
+        "catalog.tsv": "e6f3b7d6f9a892b4653a15ce606d6e2e600a38114c252ce1f4a1c185a8ba77c4",
+        "exploratory.tsv": "ae2b619c3f3067aaa5763ab0a5b7418a4fd05412e68ce8a81451def1fd77646a",
+        "focal.tsv": "dc1e2e3107570eb07ba6c6b49a2bb8b88269a6f7d012fd43c5dae98e6a557586",
+        "recovery_only.tsv": "23d4646e1c5d9c64539df64409a395027b28ae7622fa186981d1089b439c902f"
+      },
+      "queries": 7757,
+      "target": "alveolates",
+      "version": "0.6.0-dev"
+    },
+    "search": {
+      "channels": {
+        "coding": 746,
+        "primary": 3463,
+        "recovery_only": 122,
+        "unresolved": 3426
+      },
+      "fasta": "15e69e298e863162eec8b535ede0e25d49ec2e3bd85a97540e05afbce0d56ff6",
+      "output": "c04c959ad9e854cccbcc349b5da7296797c67115942a8898e1fc11391e6cdc97",
+      "profile": "105e1388b2e559a9aecd55908c9e060a57893faaddbe1b50119bda756da60bf9",
+      "queries": 7757,
+      "ranks": {
+        "class": {
+          "203683": 1,
+          "2864": 169,
+          "33836": 188,
+          "33849": 25,
+          "6101": 969,
+          "72037": 41,
+          "unassigned": 6364
+        },
+        "family": {
+          "252141": 24,
+          "2910922": 1,
+          "2943": 1,
+          "33852": 9,
+          "45349": 1,
+          "49236": 9,
+          "512265": 4,
+          "6126": 48,
+          "unassigned": 7660
+        },
+        "genus": {
+          "2486699": 1,
+          "6127": 7,
+          "unassigned": 7749
+        },
+        "order": {
+          "265576": 47,
+          "2910910": 1,
+          "2922898": 2,
+          "2942": 3,
+          "33851": 16,
+          "40984": 2,
+          "41212": 16,
+          "6103": 3,
+          "6125": 64,
+          "89954": 65,
+          "unassigned": 7538
+        },
+        "phylum": {
+          "1117": 1,
+          "1224": 1,
+          "203682": 1,
+          "2830": 4,
+          "2836": 392,
+          "6073": 1040,
+          "6656": 76,
+          "unassigned": 6242
+        }
+      },
+      "source": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    }
+  },
+  {
+    "modes": {
+      "base_alveolates": {
+        "checked": 7757,
+        "lineages": {
+          "Rhodophyta": 1,
+          "alveolates": 17,
+          "animals": 682,
+          "bacteria": 8,
+          "fungi": 3,
+          "green_plants": 24,
+          "haptophytes": 32,
+          "stramenopiles": 574,
+          "unresolved": 6416
+        },
+        "run": "a1d863cdd28c3fc4ca1e3f67b74f920e8e76e8b050c827d1a72f0c71520e3502"
+      },
+      "base_exploratory": {
+        "checked": 7757,
+        "lineages": {
+          "Rhodophyta": 1,
+          "alveolates": 17,
+          "animals": 682,
+          "bacteria": 8,
+          "fungi": 3,
+          "green_plants": 24,
+          "haptophytes": 32,
+          "stramenopiles": 574,
+          "unresolved": 6416
+        },
+        "run": "a1d863cdd28c3fc4ca1e3f67b74f920e8e76e8b050c827d1a72f0c71520e3502"
+      },
+      "base_stramenopiles": {
+        "checked": 7757,
+        "lineages": {
+          "Rhodophyta": 1,
+          "alveolates": 17,
+          "animals": 682,
+          "bacteria": 8,
+          "fungi": 3,
+          "green_plants": 24,
+          "haptophytes": 32,
+          "stramenopiles": 574,
+          "unresolved": 6416
+        },
+        "run": "a1d863cdd28c3fc4ca1e3f67b74f920e8e76e8b050c827d1a72f0c71520e3502"
+      },
+      "broad_alveolates": {
+        "checked": 7757,
+        "lineages": {
+          "alveolates": 1072,
+          "animals": 1926,
+          "bacteria": 2,
+          "green_plants": 5,
+          "haptophytes": 8,
+          "stramenopiles": 579,
+          "unresolved": 4165
+        },
+        "run": "1ec8603a2d5a88b7622de0625439fd7b9a89808215beab8ed1ed35ad18f11ef9"
+      },
+      "broad_exploratory": {
+        "checked": 7757,
+        "lineages": {
+          "alveolates": 1072,
+          "animals": 1926,
+          "bacteria": 2,
+          "green_plants": 5,
+          "haptophytes": 8,
+          "stramenopiles": 579,
+          "unresolved": 4165
+        },
+        "run": "1ec8603a2d5a88b7622de0625439fd7b9a89808215beab8ed1ed35ad18f11ef9"
+      },
+      "broad_stramenopiles": {
+        "checked": 7757,
+        "lineages": {
+          "alveolates": 1072,
+          "animals": 1926,
+          "bacteria": 2,
+          "green_plants": 5,
+          "haptophytes": 8,
+          "stramenopiles": 579,
+          "unresolved": 4165
+        },
+        "run": "1ec8603a2d5a88b7622de0625439fd7b9a89808215beab8ed1ed35ad18f11ef9"
+      }
+    },
+    "profile": {
+      "code": "090ea357b38a4ef8e9c5e1af96623b728cfd737a6f8fb35910983f802e8ed432",
+      "inputs": {
+        "base": "a1d863cdd28c3fc4ca1e3f67b74f920e8e76e8b050c827d1a72f0c71520e3502",
+        "broad": "1ec8603a2d5a88b7622de0625439fd7b9a89808215beab8ed1ed35ad18f11ef9",
+        "fasta": "acbe63ae893d9ff4fe1471f51e6b5d185ac582839df1506377cf617db5514368"
+      },
+      "mode": "both",
+      "outputs": {
+        "catalog.tsv": "66feff650af41257ee395475e171a874d6e36234ee838d2813de528f584c0161",
+        "exploratory.tsv": "fe8b0239614bc43b5c8c3358e4d73e66090c26b7d73bfa62492b78d955551845",
+        "focal.tsv": "3e7981700fe85c10c4d000d327172c20738152c24afd0bc2721da37520ec3f1d",
+        "recovery_only.tsv": "1af29a496df4fb16e3d5ef57269244e755f884a4718d7ffb99bd8b6bfc78154b"
+      },
+      "queries": 7757,
+      "target": "alveolates",
+      "version": "0.6.0-dev"
+    },
+    "search": {
+      "channels": {
+        "coding": 673,
+        "primary": 3592,
+        "recovery_only": 106,
+        "unresolved": 3386
+      },
+      "fasta": "acbe63ae893d9ff4fe1471f51e6b5d185ac582839df1506377cf617db5514368",
+      "output": "f3e9490a0479530daeceb4c09accaa994bbabf3af8de7a9631cb2c8f5ae4c3d1",
+      "profile": "6eafd7b32ca90ea89c850729c4d8ab71eece64b4fec2ee5faffd8116e5887f5b",
+      "queries": 7757,
+      "ranks": {
+        "class": {
+          "2864": 141,
+          "33829": 1,
+          "33836": 210,
+          "33849": 32,
+          "3435358": 1,
+          "35675": 2,
+          "6101": 993,
+          "72037": 39,
+          "unassigned": 6338
+        },
+        "family": {
+          "252141": 17,
+          "2943": 3,
+          "3235057": 1,
+          "33852": 5,
+          "49236": 22,
+          "512265": 3,
+          "6126": 49,
+          "unassigned": 7657
+        },
+        "genus": {
+          "2944": 1,
+          "2949": 1,
+          "35676": 1,
+          "6127": 6,
+          "unassigned": 7748
+        },
+        "order": {
+          "265576": 58,
+          "2922898": 1,
+          "2942": 3,
+          "33851": 12,
+          "40984": 1,
+          "41212": 15,
+          "54409": 1,
+          "6103": 3,
+          "6125": 63,
+          "89954": 56,
+          "unassigned": 7544
+        },
+        "phylum": {
+          "2830": 5,
+          "2836": 385,
+          "5878": 2,
+          "6073": 1088,
+          "6656": 63,
+          "unassigned": 6214
+        }
+      },
+      "source": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    }
+  },
+  {
+    "modes": {
+      "base_alveolates": {
+        "checked": 7756,
+        "lineages": {
+          "Rhodophyta": 1,
+          "alveolates": 12,
+          "animals": 641,
+          "bacteria": 13,
+          "fungi": 1,
+          "green_plants": 21,
+          "haptophytes": 36,
+          "stramenopiles": 536,
+          "unresolved": 6495
+        },
+        "run": "38382494588abcabad22cb097a63094175d48c4e5a190ff000584d885ff5758b"
+      },
+      "base_exploratory": {
+        "checked": 7756,
+        "lineages": {
+          "Rhodophyta": 1,
+          "alveolates": 12,
+          "animals": 641,
+          "bacteria": 13,
+          "fungi": 1,
+          "green_plants": 21,
+          "haptophytes": 36,
+          "stramenopiles": 536,
+          "unresolved": 6495
+        },
+        "run": "38382494588abcabad22cb097a63094175d48c4e5a190ff000584d885ff5758b"
+      },
+      "base_stramenopiles": {
+        "checked": 7756,
+        "lineages": {
+          "Rhodophyta": 1,
+          "alveolates": 12,
+          "animals": 641,
+          "bacteria": 13,
+          "fungi": 1,
+          "green_plants": 21,
+          "haptophytes": 36,
+          "stramenopiles": 536,
+          "unresolved": 6495
+        },
+        "run": "38382494588abcabad22cb097a63094175d48c4e5a190ff000584d885ff5758b"
+      },
+      "broad_alveolates": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 1139,
+          "animals": 1876,
+          "bacteria": 4,
+          "green_plants": 2,
+          "haptophytes": 14,
+          "stramenopiles": 528,
+          "unresolved": 4193
+        },
+        "run": "851d8dd3ba5d8c8efff2458987ba0b438b82cc1785fa5d398ddccca0db2c764f"
+      },
+      "broad_exploratory": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 1139,
+          "animals": 1876,
+          "bacteria": 4,
+          "green_plants": 2,
+          "haptophytes": 14,
+          "stramenopiles": 528,
+          "unresolved": 4193
+        },
+        "run": "851d8dd3ba5d8c8efff2458987ba0b438b82cc1785fa5d398ddccca0db2c764f"
+      },
+      "broad_stramenopiles": {
+        "checked": 7756,
+        "lineages": {
+          "alveolates": 1139,
+          "animals": 1876,
+          "bacteria": 4,
+          "green_plants": 2,
+          "haptophytes": 14,
+          "stramenopiles": 528,
+          "unresolved": 4193
+        },
+        "run": "851d8dd3ba5d8c8efff2458987ba0b438b82cc1785fa5d398ddccca0db2c764f"
+      }
+    },
+    "profile": {
+      "code": "090ea357b38a4ef8e9c5e1af96623b728cfd737a6f8fb35910983f802e8ed432",
+      "inputs": {
+        "base": "38382494588abcabad22cb097a63094175d48c4e5a190ff000584d885ff5758b",
+        "broad": "851d8dd3ba5d8c8efff2458987ba0b438b82cc1785fa5d398ddccca0db2c764f",
+        "fasta": "ebb2701825c535e8226760c9e9aaeca50de48288c1e876cc73bc63a1ccece018"
+      },
+      "mode": "both",
+      "outputs": {
+        "catalog.tsv": "00bfbc460433cb6133ec0dfd3b5888ba18a0a6bd021d92f8f0b2a126d22f3bc7",
+        "exploratory.tsv": "166fd33a831d19eb2090a7d6c3035c6899e107dbc90bb393fac1f6a0b22bae74",
+        "focal.tsv": "1658ab1ba00fdad6f678586aff9191863090fffb1b5e70dac48da6d86aea1c5c",
+        "recovery_only.tsv": "39a0d610cc6b1980f5713ba6b9efc8e29cf850abf94d76fbbf5c57f7fc2f47f8"
+      },
+      "queries": 7756,
+      "target": "alveolates",
+      "version": "0.6.0-dev"
+    },
+    "search": {
+      "channels": {
+        "coding": 670,
+        "primary": 3563,
+        "recovery_only": 116,
+        "unresolved": 3407
+      },
+      "fasta": "ebb2701825c535e8226760c9e9aaeca50de48288c1e876cc73bc63a1ccece018",
+      "output": "be968061e51aa3733fbabfe2136577041d01c91373adc76c07d0748ce2adb926",
+      "profile": "3679e1fe6b24dbf06c7b7b85df5824c22af558748376460259eb4dcfbf4ece64",
+      "queries": 7756,
+      "ranks": {
+        "class": {
+          "2864": 159,
+          "33836": 163,
+          "33849": 20,
+          "35675": 1,
+          "6101": 977,
+          "72037": 33,
+          "unassigned": 6403
+        },
+        "family": {
+          "252141": 30,
+          "3235057": 1,
+          "33852": 5,
+          "45349": 2,
+          "49236": 12,
+          "512265": 1,
+          "6126": 42,
+          "unassigned": 7663
+        },
+        "genus": {
+          "2949": 1,
+          "6127": 13,
+          "unassigned": 7742
+        },
+        "order": {
+          "265576": 56,
+          "2922898": 2,
+          "2942": 1,
+          "33851": 13,
+          "41212": 11,
+          "54409": 1,
+          "6103": 4,
+          "6125": 61,
+          "73020": 1,
+          "89954": 65,
+          "unassigned": 7541
+        },
+        "phylum": {
+          "2830": 9,
+          "2836": 352,
+          "35493": 1,
+          "6073": 1050,
+          "6656": 58,
+          "unassigned": 6286
+        }
+      },
+      "source": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+      "taxonomy": {
+        "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+        "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+        "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+      },
+      "version": "0.9.0-dev"
+    }
+  }
+]

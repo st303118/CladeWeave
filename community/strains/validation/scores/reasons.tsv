@@ -1,0 +1,13 @@
+status	queries	called	correct	correct_new
+close_or_saturated	548	0	0	0
+cross_strain	56	56	35	35
+limited_alignment	105	0	0	0
+lineage_conflict	10	0	0	0
+no_dual_match	920	0	0	0
+opposing_marker	93	0	0	0
+opposing_species	2	0	0	0
+outside_primary	2702	0	0	0
+single_strain	27	27	27	0
+stringent_match	296	296	231	53
+weak_dna	10	0	0	0
+weak_peptide	31	0	0	0

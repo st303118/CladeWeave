@@ -1,0 +1,5 @@
+assembly	taxid	organism	url	group	sample	species
+GCA_059731635.1	2843	Skeletonema costatum	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/635/GCA_059731635.1_SCAri12_1.0/	anchor	SAMD00735305	2843
+GCA_059731515.1	267566	Skeletonema dohrnii	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/059/731/515/GCA_059731515.1_SDAri07_1.0/	anchor	SAMD00735307	267566
+GCA_964200395.2	690460	Ectocarpus crouaniorum	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/395/GCA_964200395.2_PHAEEcroF_V1.2/	anchor	SAMEA115094107	690460
+GCA_964200615.2	2880	Ectocarpus siliculosus	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/964/200/615/GCA_964200615.2_PHAEEsilF_V1.2/	anchor	SAMEA115094123	2880

@@ -1,0 +1,25 @@
+{
+  "audit": {
+    "incomplete": 20,
+    "kept": 7666,
+    "low_count": 12188,
+    "no_unique_nuclear_CDS": 7542
+  },
+  "bases": [
+    4309237,
+    4309237,
+    4309229,
+    4309228
+  ],
+  "files": {
+    "counts.tsv": "d7ac398589d07fd455981ac3b6eeb5da754f4c82b97bfa7ee68974e0dc198220",
+    "design.tsv": "2512a56c9dc5709d4d8d170b04de019f76a7faeef23b0683add827355a214a21",
+    "labels.tsv": "27bea646399ecd84c540b3cf53bc845831c1a22be03dfb74dd26be04af7bb371",
+    "q0.fa": "c03d7ad3722e531a7351f89c8d65ccdd193602ab4302d7080ea0d955bbb9488b",
+    "q1.fa": "c33dc4de66e5a5042334ad192834b5b4dc620d1af70a2b535b6e9bc5ec7bc128",
+    "q2.fa": "b3fbf885abf7950fcec3fee0712f5c4da638dd7443ab10c10a6cd457dc2ed2e8",
+    "q3.fa": "b91cfffcd4c7956fe1934038729b0cdd6ac3c72d9edb9ba873da3266092aac0d",
+    "samples.tsv": "bd79ee9d78f1b4f8e2838cf86877c2fca32fc58bb934bdcd6405f10bbc4ecad5"
+  },
+  "queries": 17872
+}

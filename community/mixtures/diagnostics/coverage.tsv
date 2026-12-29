@@ -1,0 +1,55 @@
+source	method	region	n	correct	recall_pct	median_length	median_correct_length
+Rhodophyta	original	intact	227	77	33.9207	612	678
+Rhodophyta	original	partial	789	336	42.5856	386	398.0
+Rhodophyta	original	noncoding	14	1	7.1429	408.5	543
+Rhodophyta	primary	intact	227	75	33.0396	612	687
+Rhodophyta	primary	partial	789	331	41.9518	386	405
+Rhodophyta	primary	noncoding	14	1	7.1429	408.5	543
+Rhodophyta	recovery_only	intact	227	6	2.6432	612	787.5
+Rhodophyta	recovery_only	partial	789	9	1.1407	386	629
+Rhodophyta	recovery_only	noncoding	14	0	0.0	408.5	
+animals	original	intact	193	28	14.5078	941	927.0
+animals	original	partial	941	216	22.9543	411	482.5
+animals	original	noncoding	60	0	0.0	323.0	
+animals	primary	intact	193	34	17.6166	941	975.0
+animals	primary	partial	941	251	26.6738	411	465
+animals	primary	noncoding	60	1	1.6667	323.0	587
+animals	recovery_only	intact	193	7	3.6269	941	1188
+animals	recovery_only	partial	941	17	1.8066	411	1095
+animals	recovery_only	noncoding	60	0	0.0	323.0	
+green_plants	original	intact	339	162	47.7876	741	764.5
+green_plants	original	partial	1439	627	43.5719	396	405
+green_plants	original	noncoding	13	0	0.0	280	
+green_plants	primary	intact	339	162	47.7876	741	764.5
+green_plants	primary	partial	1439	649	45.1008	396	405
+green_plants	primary	noncoding	13	0	0.0	280	
+green_plants	recovery_only	intact	339	6	1.7699	741	825.0
+green_plants	recovery_only	partial	1439	18	1.2509	396	695.0
+green_plants	recovery_only	noncoding	13	0	0.0	280	
+haptophytes	original	intact	181	53	29.2818	657	692
+haptophytes	original	partial	415	135	32.5301	342	353
+haptophytes	original	noncoding	1	0	0.0	214	
+haptophytes	primary	intact	181	54	29.8343	657	698.5
+haptophytes	primary	partial	415	135	32.5301	342	353
+haptophytes	primary	noncoding	1	0	0.0	214	
+haptophytes	recovery_only	intact	181	1	0.5525	657	1430
+haptophytes	recovery_only	partial	415	9	2.1687	342	644
+haptophytes	recovery_only	noncoding	1	0	0.0	214	
+outside	original	intact	219	0		696	
+outside	original	partial	962	0		414.0	
+outside	original	noncoding	13	0		344	
+outside	primary	intact	219	0		696	
+outside	primary	partial	962	0		414.0	
+outside	primary	noncoding	13	0		344	
+outside	recovery_only	intact	219	0		696	
+outside	recovery_only	partial	962	0		414.0	
+outside	recovery_only	noncoding	13	0		344	
+stramenopiles	original	intact	439	19	4.328	531	573
+stramenopiles	original	partial	690	40	5.7971	333.0	309.0
+stramenopiles	original	noncoding	65	0	0.0	327	
+stramenopiles	primary	intact	439	84	19.1344	531	544.5
+stramenopiles	primary	partial	690	183	26.5217	333.0	362
+stramenopiles	primary	noncoding	65	3	4.6154	327	255
+stramenopiles	recovery_only	intact	439	1	0.2278	531	885
+stramenopiles	recovery_only	partial	690	0	0.0	333.0	
+stramenopiles	recovery_only	noncoding	65	0	0.0	327	

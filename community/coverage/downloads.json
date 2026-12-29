@@ -1,0 +1,18 @@
+{
+  "GSE145030_RSEM.isoform.Rawcounts.coral.matrix.gz": {
+    "sha256": "a26815994fc79f9cc9e3c61d3044d0ce07710d3ca18c32dc8933452603981f49",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE145nnn/GSE145030/suppl/GSE145030_RSEM.isoform.Rawcounts.coral.matrix.gz"
+  },
+  "GSE145030_express_Symbiontgenes_rawCounts.matrix.gz": {
+    "sha256": "c53b262973628d682e53fa2b1858a0c82850eec0cf3d4743809be2a5a5c3194c",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE145nnn/GSE145030/suppl/GSE145030_express_Symbiontgenes_rawCounts.matrix.gz"
+  },
+  "MI.gz": {
+    "sha256": "c2530479020b3c9de3eaa064db8452644c554b27adb989c73932201ffa39b7c4",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE72nnn/GSE72763/suppl/GSE72763_MI_transcriptome.fasta.gz"
+  },
+  "aten.gz": {
+    "sha256": "b0715d5e2106fb2cf33536580ce8a335c0794c4cbd4dcb589686728b97a6dabf",
+    "url": "http://aten.reefgenomics.org/download/aten_0.11.maker_post_001.transcripts.fasta.gz"
+  }
+}

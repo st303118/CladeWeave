@@ -1,0 +1,62 @@
+{
+  "base_exploratory": {
+    "checked": 8645,
+    "lineages": {
+      "Rhodophyta": 7,
+      "green_plants": 28,
+      "stramenopiles": 2645,
+      "unresolved": 5965
+    },
+    "run": "f55230260e73b2e0e647e240382a7301028ad09d6e27db5b19982539f27e88d3"
+  },
+  "base_green_plants": {
+    "checked": 8645,
+    "lineages": {
+      "Rhodophyta": 7,
+      "green_plants": 28,
+      "stramenopiles": 2645,
+      "unresolved": 5965
+    },
+    "run": "f55230260e73b2e0e647e240382a7301028ad09d6e27db5b19982539f27e88d3"
+  },
+  "base_stramenopiles": {
+    "checked": 8645,
+    "lineages": {
+      "Rhodophyta": 7,
+      "green_plants": 28,
+      "stramenopiles": 2645,
+      "unresolved": 5965
+    },
+    "run": "f55230260e73b2e0e647e240382a7301028ad09d6e27db5b19982539f27e88d3"
+  },
+  "broad_exploratory": {
+    "checked": 8645,
+    "lineages": {
+      "Rhodophyta": 2,
+      "green_plants": 26,
+      "stramenopiles": 2903,
+      "unresolved": 5714
+    },
+    "run": "8f56760812c844e49d44ffb46e69ec3f7496c69cffbccf51c10638f8afc9a028"
+  },
+  "broad_green_plants": {
+    "checked": 8645,
+    "lineages": {
+      "Rhodophyta": 2,
+      "green_plants": 26,
+      "stramenopiles": 2903,
+      "unresolved": 5714
+    },
+    "run": "8f56760812c844e49d44ffb46e69ec3f7496c69cffbccf51c10638f8afc9a028"
+  },
+  "broad_stramenopiles": {
+    "checked": 8645,
+    "lineages": {
+      "Rhodophyta": 2,
+      "green_plants": 26,
+      "stramenopiles": 2903,
+      "unresolved": 5714
+    },
+    "run": "8f56760812c844e49d44ffb46e69ec3f7496c69cffbccf51c10638f8afc9a028"
+  }
+}

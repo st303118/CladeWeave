@@ -1,0 +1,16 @@
+taxid	source	group	n	original	primary	recovery_only
+81938	Porphyra dioica	Rhodophyta	206	117	115	5
+60544	Porphyra linearis	Rhodophyta	206	117	116	1
+2788	Pyropia yezoensis	Rhodophyta	206	63	63	3
+35688	Porphyridium purpureum	Rhodophyta	206	24	20	0
+172961	Gracilaria domingensis	Rhodophyta	206	93	93	6
+43935	Ectocarpus fasciculatus	stramenopiles	597	0	0	0
+3012	Fucus distichus	stramenopiles	597	3	0	0
+3076	Chlorella sorokiniana	green_plants	597	0	0	0
+3077	Chlorella vulgaris	green_plants	597	0	0	0
+574566	Coccomyxa subellipsoidea C-169	green_plants	597	0	0	0
+6669	Daphnia pulex	animals	597	0	0	0
+35523	Daphnia pulicaria	animals	597	0	0	0
+483367	Pavlovales sp. CCMP2436	haptophytes	597	0	0	0
+905079	Guillardia theta CCMP2712	outside	597	1	1	0
+595528	Capsaspora owczarzaki ATCC 30864	outside	597	1	0	0

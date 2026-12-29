@@ -1,0 +1,16 @@
+cohort	panel	rank	target	source	assigned	agreement	other_bin	miss
+study	base	lineage	alveolates	4011	42	42	0	3969
+study	standard	lineage	alveolates	4011	2665	2665	0	1346
+study	standard	order	89954	4011	235	235	0	3776
+study	standard	class	2864	4011	460	460	0	3551
+study	standard	phylum	6073	18302	6165	6165	0	12137
+study	guarded	lineage	alveolates	4011	341	341	0	3670
+study	guarded	order	89954	4011	9	9	0	4002
+study	guarded	class	2864	4011	57	57	0	3954
+study	guarded	phylum	6073	18302	5426	5426	0	12876
+tara	base	lineage	stramenopiles	340	195	103	92	237
+tara	standard	lineage	stramenopiles	340	131	108	23	232
+tara	guarded	lineage	stramenopiles	340	67	63	4	277
+enriched	base	lineage	stramenopiles	6645	3162	3153	9	3492
+enriched	standard	lineage	stramenopiles	6645	3256	3253	3	3392
+enriched	guarded	lineage	stramenopiles	6645	1697	1697	0	4948

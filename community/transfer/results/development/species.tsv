@@ -1,0 +1,233 @@
+sample	taxid	species	origin	method	true_n	correct	wrong	unresolved	predictions	false_positives	recall_pct	precision_pct
+absent	2856	Cylindrotheca closterium	stramenopiles	additional	100	0	0	100	0	0	0.0	
+absent	2856	Cylindrotheca closterium	stramenopiles	base_upper	100	24	0	76	24	0	24.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	broad_sensitive	100	33	0	67	33	0	33.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	broad_upper	100	27	0	73	27	0	27.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	paired	100	31	0	69	31	0	31.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	previous	100	31	0	69	31	0	31.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	recovered	100	7	0	93	7	0	7.0	100.0
+absent	2856	Cylindrotheca closterium	stramenopiles	retained	100	24	0	76	24	0	24.0	100.0
+absent	33097	Gonium pectorale	green_plants	additional	100	0	0	100	0	0	0.0	
+absent	33097	Gonium pectorale	green_plants	base_upper	100	53	1	46	54	1	53.0	98.1481
+absent	33097	Gonium pectorale	green_plants	broad_sensitive	100	64	0	36	64	0	64.0	100.0
+absent	33097	Gonium pectorale	green_plants	broad_upper	100	54	0	46	54	0	54.0	100.0
+absent	33097	Gonium pectorale	green_plants	paired	100	63	0	37	63	0	63.0	100.0
+absent	33097	Gonium pectorale	green_plants	previous	100	63	1	36	64	1	63.0	98.4375
+absent	33097	Gonium pectorale	green_plants	recovered	100	10	0	90	10	0	10.0	100.0
+absent	33097	Gonium pectorale	green_plants	retained	100	53	0	47	53	0	53.0	100.0
+absent	35525	Daphnia magna	animals	additional	100	7	0	93	7	0	7.0	100.0
+absent	35525	Daphnia magna	animals	base_upper	100	37	0	63	37	0	37.0	100.0
+absent	35525	Daphnia magna	animals	broad_sensitive	100	48	0	52	48	0	48.0	100.0
+absent	35525	Daphnia magna	animals	broad_upper	100	40	0	60	40	0	40.0	100.0
+absent	35525	Daphnia magna	animals	paired	100	47	0	53	47	0	47.0	100.0
+absent	35525	Daphnia magna	animals	previous	100	42	0	58	42	0	42.0	100.0
+absent	35525	Daphnia magna	animals	recovered	100	11	0	89	11	0	11.0	100.0
+absent	35525	Daphnia magna	animals	retained	100	36	0	64	36	0	36.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	additional	100	0	0	100	0	0	0.0	
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	base_upper	100	35	0	65	35	0	35.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	broad_sensitive	100	41	0	59	41	0	41.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	broad_upper	100	36	0	64	36	0	36.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	paired	100	40	0	60	40	0	40.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	previous	100	41	1	58	42	1	41.0	97.619
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	recovered	100	6	0	94	6	0	6.0	100.0
+absent	483367	Pavlovales sp. CCMP2436	haptophytes	retained	100	34	0	66	34	0	34.0	100.0
+balanced	101924	Rhodosorus marinus	Rhodophyta	additional	350	0	0	350	0	0	0.0	
+balanced	101924	Rhodosorus marinus	Rhodophyta	base_upper	350	54	2	294	56	2	15.4286	96.4286
+balanced	101924	Rhodosorus marinus	Rhodophyta	broad_sensitive	350	78	7	265	85	7	22.2857	91.7647
+balanced	101924	Rhodosorus marinus	Rhodophyta	broad_upper	350	52	3	295	55	3	14.8571	94.5455
+balanced	101924	Rhodosorus marinus	Rhodophyta	paired	350	74	5	271	79	5	21.1429	93.6709
+balanced	101924	Rhodosorus marinus	Rhodophyta	previous	350	80	7	263	87	7	22.8571	91.954
+balanced	101924	Rhodosorus marinus	Rhodophyta	recovered	350	24	3	323	27	3	6.8571	88.8889
+balanced	101924	Rhodosorus marinus	Rhodophyta	retained	350	50	2	298	52	2	14.2857	96.1538
+balanced	2856	Cylindrotheca closterium	stramenopiles	additional	350	10	0	340	10	0	2.8571	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	base_upper	350	89	0	261	89	0	25.4286	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	broad_sensitive	350	132	0	218	132	0	37.7143	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	broad_upper	350	98	0	252	98	0	28.0	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	paired	350	129	0	221	129	0	36.8571	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	previous	350	122	0	228	122	0	34.8571	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	recovered	350	42	0	308	42	0	12.0	100.0
+balanced	2856	Cylindrotheca closterium	stramenopiles	retained	350	87	0	263	87	0	24.8571	100.0
+balanced	33097	Gonium pectorale	green_plants	additional	350	0	0	350	0	0	0.0	
+balanced	33097	Gonium pectorale	green_plants	base_upper	350	173	0	177	173	0	49.4286	100.0
+balanced	33097	Gonium pectorale	green_plants	broad_sensitive	350	200	0	150	200	0	57.1429	100.0
+balanced	33097	Gonium pectorale	green_plants	broad_upper	350	171	0	179	171	0	48.8571	100.0
+balanced	33097	Gonium pectorale	green_plants	paired	350	200	0	150	200	0	57.1429	100.0
+balanced	33097	Gonium pectorale	green_plants	previous	350	202	0	148	202	0	57.7143	100.0
+balanced	33097	Gonium pectorale	green_plants	recovered	350	29	0	321	29	0	8.2857	100.0
+balanced	33097	Gonium pectorale	green_plants	retained	350	171	0	179	171	0	48.8571	100.0
+balanced	35525	Daphnia magna	animals	additional	350	18	0	332	18	0	5.1429	100.0
+balanced	35525	Daphnia magna	animals	base_upper	350	105	0	245	105	0	30.0	100.0
+balanced	35525	Daphnia magna	animals	broad_sensitive	350	169	0	181	169	0	48.2857	100.0
+balanced	35525	Daphnia magna	animals	broad_upper	350	120	0	230	120	0	34.2857	100.0
+balanced	35525	Daphnia magna	animals	paired	350	153	0	197	153	0	43.7143	100.0
+balanced	35525	Daphnia magna	animals	previous	350	136	0	214	136	0	38.8571	100.0
+balanced	35525	Daphnia magna	animals	recovered	350	49	0	301	49	0	14.0	100.0
+balanced	35525	Daphnia magna	animals	retained	350	104	0	246	104	0	29.7143	100.0
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	additional	350	1	0	349	1	0	0.2857	100.0
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	base_upper	350	116	0	234	116	0	33.1429	100.0
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	broad_sensitive	350	138	2	210	140	2	39.4286	98.5714
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	broad_upper	350	118	0	232	118	0	33.7143	100.0
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	paired	350	133	1	216	134	1	38.0	99.2537
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	previous	350	136	2	212	138	2	38.8571	98.5507
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	recovered	350	21	1	328	22	1	6.0	95.4545
+balanced	483367	Pavlovales sp. CCMP2436	haptophytes	retained	350	112	0	238	112	0	32.0	100.0
+coding	101924	Rhodosorus marinus	Rhodophyta	additional	361	0	0	361	0	0	0.0	
+coding	101924	Rhodosorus marinus	Rhodophyta	base_upper	361	56	2	303	58	2	15.5125	96.5517
+coding	101924	Rhodosorus marinus	Rhodophyta	broad_sensitive	361	79	7	275	86	7	21.8837	91.8605
+coding	101924	Rhodosorus marinus	Rhodophyta	broad_upper	361	53	3	305	56	3	14.6814	94.6429
+coding	101924	Rhodosorus marinus	Rhodophyta	paired	361	75	5	281	80	5	20.7756	93.75
+coding	101924	Rhodosorus marinus	Rhodophyta	previous	361	83	7	271	90	7	22.9917	92.2222
+coding	101924	Rhodosorus marinus	Rhodophyta	recovered	361	24	3	334	27	3	6.6482	88.8889
+coding	101924	Rhodosorus marinus	Rhodophyta	retained	361	51	2	308	53	2	14.1274	96.2264
+coding	2856	Cylindrotheca closterium	stramenopiles	additional	747	17	0	730	17	0	2.2758	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	base_upper	747	196	0	551	196	0	26.2383	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	broad_sensitive	747	288	0	459	288	0	38.5542	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	broad_upper	747	210	0	537	210	0	28.1124	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	paired	747	280	0	467	280	0	37.4833	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	previous	747	269	0	478	269	0	36.0107	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	recovered	747	89	0	658	89	0	11.9143	100.0
+coding	2856	Cylindrotheca closterium	stramenopiles	retained	747	191	0	556	191	0	25.5689	100.0
+coding	33097	Gonium pectorale	green_plants	additional	747	0	0	747	0	0	0.0	
+coding	33097	Gonium pectorale	green_plants	base_upper	747	390	1	356	391	1	52.2088	99.7442
+coding	33097	Gonium pectorale	green_plants	broad_sensitive	747	452	1	294	453	1	60.5087	99.7792
+coding	33097	Gonium pectorale	green_plants	broad_upper	747	390	0	357	390	0	52.2088	100.0
+coding	33097	Gonium pectorale	green_plants	paired	747	450	0	297	450	0	60.241	100.0
+coding	33097	Gonium pectorale	green_plants	previous	747	452	1	294	453	1	60.5087	99.7792
+coding	33097	Gonium pectorale	green_plants	recovered	747	62	0	685	62	0	8.2999	100.0
+coding	33097	Gonium pectorale	green_plants	retained	747	388	0	359	388	0	51.9411	100.0
+coding	35525	Daphnia magna	animals	additional	747	42	0	705	42	0	5.6225	100.0
+coding	35525	Daphnia magna	animals	base_upper	747	227	2	518	229	2	30.3882	99.1266
+coding	35525	Daphnia magna	animals	broad_sensitive	747	347	2	398	349	2	46.4525	99.4269
+coding	35525	Daphnia magna	animals	broad_upper	747	260	1	486	261	1	34.8059	99.6169
+coding	35525	Daphnia magna	animals	paired	747	317	2	428	319	2	42.4364	99.373
+coding	35525	Daphnia magna	animals	previous	747	280	3	464	283	3	37.4833	98.9399
+coding	35525	Daphnia magna	animals	recovered	747	93	1	653	94	1	12.4498	98.9362
+coding	35525	Daphnia magna	animals	retained	747	224	1	522	225	1	29.9866	99.5556
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	additional	747	1	0	746	1	0	0.1339	100.0
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	base_upper	747	255	1	491	256	1	34.1365	99.6094
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	broad_sensitive	747	302	3	442	305	3	40.4284	99.0164
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	broad_upper	747	260	1	486	261	1	34.8059	99.6169
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	paired	747	292	2	453	294	2	39.0897	99.3197
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	previous	747	297	5	445	302	5	39.759	98.3444
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	recovered	747	43	1	703	44	1	5.7564	97.7273
+coding	483367	Pavlovales sp. CCMP2436	haptophytes	retained	747	249	1	497	250	1	33.3333	99.6
+rare	101924	Rhodosorus marinus	Rhodophyta	additional	11	0	0	11	0	0	0.0	
+rare	101924	Rhodosorus marinus	Rhodophyta	base_upper	11	2	0	9	2	0	18.1818	100.0
+rare	101924	Rhodosorus marinus	Rhodophyta	broad_sensitive	11	1	0	10	1	0	9.0909	100.0
+rare	101924	Rhodosorus marinus	Rhodophyta	broad_upper	11	1	0	10	1	0	9.0909	100.0
+rare	101924	Rhodosorus marinus	Rhodophyta	paired	11	1	0	10	1	0	9.0909	100.0
+rare	101924	Rhodosorus marinus	Rhodophyta	previous	11	3	0	8	3	0	27.2727	100.0
+rare	101924	Rhodosorus marinus	Rhodophyta	recovered	11	0	0	11	0	0	0.0	
+rare	101924	Rhodosorus marinus	Rhodophyta	retained	11	1	0	10	1	0	9.0909	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	additional	297	7	0	290	7	0	2.3569	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	base_upper	297	83	0	214	83	0	27.9461	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	broad_sensitive	297	123	0	174	123	0	41.4141	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	broad_upper	297	85	0	212	85	0	28.6195	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	paired	297	120	0	177	120	0	40.404	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	previous	297	116	0	181	116	0	39.0572	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	recovered	297	40	0	257	40	0	13.468	100.0
+rare	2856	Cylindrotheca closterium	stramenopiles	retained	297	80	0	217	80	0	26.936	100.0
+rare	33097	Gonium pectorale	green_plants	additional	297	0	0	297	0	0	0.0	
+rare	33097	Gonium pectorale	green_plants	base_upper	297	164	0	133	164	0	55.2189	100.0
+rare	33097	Gonium pectorale	green_plants	broad_sensitive	297	188	1	108	189	1	63.2997	99.4709
+rare	33097	Gonium pectorale	green_plants	broad_upper	297	165	0	132	165	0	55.5556	100.0
+rare	33097	Gonium pectorale	green_plants	paired	297	187	0	110	187	0	62.963	100.0
+rare	33097	Gonium pectorale	green_plants	previous	297	187	0	110	187	0	62.963	100.0
+rare	33097	Gonium pectorale	green_plants	recovered	297	23	0	274	23	0	7.7441	100.0
+rare	33097	Gonium pectorale	green_plants	retained	297	164	0	133	164	0	55.2189	100.0
+rare	35525	Daphnia magna	animals	additional	297	17	0	280	17	0	5.7239	100.0
+rare	35525	Daphnia magna	animals	base_upper	297	85	2	210	87	2	28.6195	97.7011
+rare	35525	Daphnia magna	animals	broad_sensitive	297	130	2	165	132	2	43.771	98.4848
+rare	35525	Daphnia magna	animals	broad_upper	297	100	1	196	101	1	33.67	99.0099
+rare	35525	Daphnia magna	animals	paired	297	117	2	178	119	2	39.3939	98.3193
+rare	35525	Daphnia magna	animals	previous	297	102	3	192	105	3	34.3434	97.1429
+rare	35525	Daphnia magna	animals	recovered	297	33	1	263	34	1	11.1111	97.0588
+rare	35525	Daphnia magna	animals	retained	297	84	1	212	85	1	28.2828	98.8235
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	additional	297	0	0	297	0	0	0.0	
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	base_upper	297	104	1	192	105	1	35.0168	99.0476
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	broad_sensitive	297	123	1	173	124	1	41.4141	99.1935
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	broad_upper	297	106	1	190	107	1	35.6902	99.0654
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	paired	297	119	1	177	120	1	40.0673	99.1667
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	previous	297	120	2	175	122	2	40.404	98.3607
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	recovered	297	16	0	281	16	0	5.3872	100.0
+rare	483367	Pavlovales sp. CCMP2436	haptophytes	retained	297	103	1	193	104	1	34.6801	99.0385
+short	101924	Rhodosorus marinus	Rhodophyta	additional	350	0	0	350	0	0	0.0	
+short	101924	Rhodosorus marinus	Rhodophyta	base_upper	350	26	3	321	29	3	7.4286	89.6552
+short	101924	Rhodosorus marinus	Rhodophyta	broad_sensitive	350	34	7	309	41	7	9.7143	82.9268
+short	101924	Rhodosorus marinus	Rhodophyta	broad_upper	350	22	4	324	26	4	6.2857	84.6154
+short	101924	Rhodosorus marinus	Rhodophyta	paired	350	34	6	310	40	6	9.7143	85.0
+short	101924	Rhodosorus marinus	Rhodophyta	previous	350	40	8	302	48	8	11.4286	83.3333
+short	101924	Rhodosorus marinus	Rhodophyta	recovered	350	12	3	335	15	3	3.4286	80.0
+short	101924	Rhodosorus marinus	Rhodophyta	retained	350	22	3	325	25	3	6.2857	88.0
+short	2856	Cylindrotheca closterium	stramenopiles	additional	350	3	0	347	3	0	0.8571	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	base_upper	350	66	0	284	66	0	18.8571	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	broad_sensitive	350	96	0	254	96	0	27.4286	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	broad_upper	350	71	0	279	71	0	20.2857	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	paired	350	93	0	257	93	0	26.5714	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	previous	350	91	0	259	91	0	26.0	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	recovered	350	27	0	323	27	0	7.7143	100.0
+short	2856	Cylindrotheca closterium	stramenopiles	retained	350	66	0	284	66	0	18.8571	100.0
+short	33097	Gonium pectorale	green_plants	additional	350	0	0	350	0	0	0.0	
+short	33097	Gonium pectorale	green_plants	base_upper	350	102	0	248	102	0	29.1429	100.0
+short	33097	Gonium pectorale	green_plants	broad_sensitive	350	157	0	193	157	0	44.8571	100.0
+short	33097	Gonium pectorale	green_plants	broad_upper	350	102	0	248	102	0	29.1429	100.0
+short	33097	Gonium pectorale	green_plants	paired	350	157	0	193	157	0	44.8571	100.0
+short	33097	Gonium pectorale	green_plants	previous	350	158	0	192	158	0	45.1429	100.0
+short	33097	Gonium pectorale	green_plants	recovered	350	55	0	295	55	0	15.7143	100.0
+short	33097	Gonium pectorale	green_plants	retained	350	102	0	248	102	0	29.1429	100.0
+short	35525	Daphnia magna	animals	additional	350	14	0	336	14	0	4.0	100.0
+short	35525	Daphnia magna	animals	base_upper	350	38	0	312	38	0	10.8571	100.0
+short	35525	Daphnia magna	animals	broad_sensitive	350	106	0	244	106	0	30.2857	100.0
+short	35525	Daphnia magna	animals	broad_upper	350	53	0	297	53	0	15.1429	100.0
+short	35525	Daphnia magna	animals	paired	350	90	0	260	90	0	25.7143	100.0
+short	35525	Daphnia magna	animals	previous	350	78	0	272	78	0	22.2857	100.0
+short	35525	Daphnia magna	animals	recovered	350	54	0	296	54	0	15.4286	100.0
+short	35525	Daphnia magna	animals	retained	350	36	0	314	36	0	10.2857	100.0
+short	483367	Pavlovales sp. CCMP2436	haptophytes	additional	350	0	0	350	0	0	0.0	
+short	483367	Pavlovales sp. CCMP2436	haptophytes	base_upper	350	61	1	288	62	1	17.4286	98.3871
+short	483367	Pavlovales sp. CCMP2436	haptophytes	broad_sensitive	350	110	1	239	111	1	31.4286	99.0991
+short	483367	Pavlovales sp. CCMP2436	haptophytes	broad_upper	350	59	0	291	59	0	16.8571	100.0
+short	483367	Pavlovales sp. CCMP2436	haptophytes	paired	350	109	0	241	109	0	31.1429	100.0
+short	483367	Pavlovales sp. CCMP2436	haptophytes	previous	350	111	1	238	112	1	31.7143	99.1071
+short	483367	Pavlovales sp. CCMP2436	haptophytes	recovered	350	50	0	300	50	0	14.2857	100.0
+short	483367	Pavlovales sp. CCMP2436	haptophytes	retained	350	59	0	291	59	0	16.8571	100.0
+shuffled	101924	Rhodosorus marinus	control	additional	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	base_upper	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	broad_upper	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	paired	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	previous	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	recovered	350	0	0	350	0	0		
+shuffled	101924	Rhodosorus marinus	control	retained	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	additional	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	base_upper	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	broad_upper	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	paired	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	previous	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	recovered	350	0	0	350	0	0		
+shuffled	2856	Cylindrotheca closterium	control	retained	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	additional	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	base_upper	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	broad_upper	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	paired	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	previous	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	recovered	350	0	0	350	0	0		
+shuffled	33097	Gonium pectorale	control	retained	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	additional	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	base_upper	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	broad_upper	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	paired	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	previous	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	recovered	350	0	0	350	0	0		
+shuffled	35525	Daphnia magna	control	retained	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	additional	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	base_upper	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	broad_sensitive	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	broad_upper	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	paired	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	previous	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	recovered	350	0	0	350	0	0		
+shuffled	483367	Pavlovales sp. CCMP2436	control	retained	350	0	0	350	0	0		

@@ -1,0 +1,386 @@
+sample	method	group	true_n	correct	wrong	unresolved	predictions	false_positives	recall_pct	precision_pct
+absent	additional	ALL	1100	20	0	1080	20	0	1.8182	100.0
+absent	additional	Rhodophyta	0	0	0	0	0	0		
+absent	additional	animals	300	9	0	291	9	0	3.0	100.0
+absent	additional	green_plants	300	1	0	299	1	0	0.3333	100.0
+absent	additional	haptophytes	200	1	0	199	1	0	0.5	100.0
+absent	additional	stramenopiles	300	9	0	291	9	0	3.0	100.0
+absent	base_upper	ALL	1100	266	5	829	271	5	24.1818	98.155
+absent	base_upper	Rhodophyta	0	0	0	0	1	1		0.0
+absent	base_upper	animals	300	97	0	203	98	1	32.3333	98.9796
+absent	base_upper	green_plants	300	94	1	205	97	3	31.3333	96.9072
+absent	base_upper	haptophytes	200	41	0	159	41	0	20.5	100.0
+absent	base_upper	stramenopiles	300	34	4	262	34	0	11.3333	100.0
+absent	broad_sensitive	ALL	1100	417	3	680	420	3	37.9091	99.2857
+absent	broad_sensitive	Rhodophyta	0	0	0	0	0	0		
+absent	broad_sensitive	animals	300	128	1	171	128	0	42.6667	100.0
+absent	broad_sensitive	fungi	0	0	0	0	1	1		0.0
+absent	broad_sensitive	green_plants	300	116	0	184	116	0	38.6667	100.0
+absent	broad_sensitive	haptophytes	200	57	1	142	58	1	28.5	98.2759
+absent	broad_sensitive	stramenopiles	300	116	1	183	117	1	38.6667	99.1453
+absent	broad_upper	ALL	1100	337	1	762	338	1	30.6364	99.7041
+absent	broad_upper	Rhodophyta	0	0	0	0	0	0		
+absent	broad_upper	animals	300	104	0	196	104	0	34.6667	100.0
+absent	broad_upper	green_plants	300	95	0	205	95	0	31.6667	100.0
+absent	broad_upper	haptophytes	200	49	1	150	49	0	24.5	100.0
+absent	broad_upper	stramenopiles	300	89	0	211	90	1	29.6667	98.8889
+absent	paired	ALL	1100	342	2	756	344	2	31.0909	99.4186
+absent	paired	Rhodophyta	0	0	0	0	0	0		
+absent	paired	animals	300	122	1	177	122	0	40.6667	100.0
+absent	paired	fungi	0	0	0	0	1	1		0.0
+absent	paired	green_plants	300	113	0	187	113	0	37.6667	100.0
+absent	paired	haptophytes	200	51	0	149	52	1	25.5	98.0769
+absent	paired	stramenopiles	300	56	1	243	56	0	18.6667	100.0
+absent	previous	ALL	1100	331	11	758	342	11	30.0909	96.7836
+absent	previous	Rhodophyta	0	0	0	0	2	2		0.0
+absent	previous	animals	300	119	1	180	120	1	39.6667	99.1667
+absent	previous	fungi	0	0	0	0	1	1		0.0
+absent	previous	green_plants	300	113	1	186	117	4	37.6667	96.5812
+absent	previous	haptophytes	200	52	1	147	55	3	26.0	94.5455
+absent	previous	stramenopiles	300	47	8	245	47	0	15.6667	100.0
+absent	recovered	ALL	1100	81	2	1017	83	2	7.3636	97.5904
+absent	recovered	Rhodophyta	0	0	0	0	0	0		
+absent	recovered	animals	300	29	1	270	29	0	9.6667	100.0
+absent	recovered	fungi	0	0	0	0	1	1		0.0
+absent	recovered	green_plants	300	19	0	281	19	0	6.3333	100.0
+absent	recovered	haptophytes	200	11	0	189	12	1	5.5	91.6667
+absent	recovered	stramenopiles	300	22	1	277	22	0	7.3333	100.0
+absent	retained	ALL	1100	261	0	839	261	0	23.7273	100.0
+absent	retained	Rhodophyta	0	0	0	0	0	0		
+absent	retained	animals	300	93	0	207	93	0	31.0	100.0
+absent	retained	green_plants	300	94	0	206	94	0	31.3333	100.0
+absent	retained	haptophytes	200	40	0	160	40	0	20.0	100.0
+absent	retained	stramenopiles	300	34	0	266	34	0	11.3333	100.0
+balanced	additional	ALL	4900	91	1	4808	92	1	1.8571	98.913
+balanced	additional	Rhodophyta	1050	15	0	1035	15	0	1.4286	100.0
+balanced	additional	animals	1050	29	0	1021	29	0	2.7619	100.0
+balanced	additional	green_plants	1050	6	0	1044	7	1	0.5714	85.7143
+balanced	additional	haptophytes	700	4	0	696	4	0	0.5714	100.0
+balanced	additional	stramenopiles	1050	37	1	1012	37	0	3.5238	100.0
+balanced	base_upper	ALL	4900	1279	17	3604	1296	17	26.102	98.6883
+balanced	base_upper	Rhodophyta	1050	342	2	706	342	0	32.5714	100.0
+balanced	base_upper	animals	1050	337	4	709	337	0	32.0952	100.0
+balanced	base_upper	bacteria	0	0	0	0	4	4		0.0
+balanced	base_upper	green_plants	1050	337	0	713	349	12	32.0952	96.5616
+balanced	base_upper	haptophytes	700	134	1	565	134	0	19.1429	100.0
+balanced	base_upper	stramenopiles	1050	129	10	911	130	1	12.2857	99.2308
+balanced	broad_sensitive	ALL	4900	1961	29	2910	1990	29	40.0204	98.5427
+balanced	broad_sensitive	Rhodophyta	1050	485	8	557	485	0	46.1905	100.0
+balanced	broad_sensitive	amoebozoans	0	0	0	0	2	2		0.0
+balanced	broad_sensitive	animals	1050	487	4	559	489	2	46.381	99.591
+balanced	broad_sensitive	bacteria	0	0	0	0	2	2		0.0
+balanced	broad_sensitive	fungi	0	0	0	0	1	1		0.0
+balanced	broad_sensitive	green_plants	1050	408	1	641	422	14	38.8571	96.6825
+balanced	broad_sensitive	haptophytes	700	194	5	501	195	1	27.7143	99.4872
+balanced	broad_sensitive	stramenopiles	1050	387	11	652	394	7	36.8571	98.2234
+balanced	broad_upper	ALL	4900	1561	13	3326	1574	13	31.8571	99.1741
+balanced	broad_upper	Rhodophyta	1050	396	3	651	396	0	37.7143	100.0
+balanced	broad_upper	animals	1050	361	3	686	362	1	34.381	99.7238
+balanced	broad_upper	bacteria	0	0	0	0	1	1		0.0
+balanced	broad_upper	green_plants	1050	345	0	705	355	10	32.8571	97.1831
+balanced	broad_upper	haptophytes	700	155	1	544	155	0	22.1429	100.0
+balanced	broad_upper	stramenopiles	1050	304	6	740	305	1	28.9524	99.6721
+balanced	paired	ALL	4900	1677	19	3204	1696	19	34.2245	98.8797
+balanced	paired	Rhodophyta	1050	463	6	581	463	0	44.0952	100.0
+balanced	paired	amoebozoans	0	0	0	0	2	2		0.0
+balanced	paired	animals	1050	448	4	598	448	0	42.6667	100.0
+balanced	paired	bacteria	0	0	0	0	2	2		0.0
+balanced	paired	fungi	0	0	0	0	1	1		0.0
+balanced	paired	green_plants	1050	398	0	652	410	12	37.9048	97.0732
+balanced	paired	haptophytes	700	164	1	535	164	0	23.4286	100.0
+balanced	paired	stramenopiles	1050	204	8	838	206	2	19.4286	99.0291
+balanced	previous	ALL	4900	1622	39	3239	1661	39	33.102	97.652
+balanced	previous	Rhodophyta	1050	465	8	577	470	5	44.2857	98.9362
+balanced	previous	amoebozoans	0	0	0	0	2	2		0.0
+balanced	previous	animals	1050	423	6	621	423	0	40.2857	100.0
+balanced	previous	bacteria	0	0	0	0	6	6		0.0
+balanced	previous	fungi	0	0	0	0	2	2		0.0
+balanced	previous	green_plants	1050	398	0	652	415	17	37.9048	95.9036
+balanced	previous	haptophytes	700	165	4	531	169	4	23.5714	97.6331
+balanced	previous	stramenopiles	1050	171	21	858	174	3	16.2857	98.2759
+balanced	recovered	ALL	4900	426	10	4464	436	10	8.6939	97.7064
+balanced	recovered	Rhodophyta	1050	133	4	913	133	0	12.6667	100.0
+balanced	recovered	amoebozoans	0	0	0	0	2	2		0.0
+balanced	recovered	animals	1050	115	1	934	115	0	10.9524	100.0
+balanced	recovered	bacteria	0	0	0	0	1	1		0.0
+balanced	recovered	fungi	0	0	0	0	1	1		0.0
+balanced	recovered	green_plants	1050	66	0	984	70	4	6.2857	94.2857
+balanced	recovered	haptophytes	700	35	1	664	35	0	5.0	100.0
+balanced	recovered	stramenopiles	1050	77	4	969	79	2	7.3333	97.4684
+balanced	retained	ALL	4900	1251	9	3640	1260	9	25.5306	99.2857
+balanced	retained	Rhodophyta	1050	330	2	718	330	0	31.4286	100.0
+balanced	retained	animals	1050	333	3	714	333	0	31.7143	100.0
+balanced	retained	bacteria	0	0	0	0	1	1		0.0
+balanced	retained	green_plants	1050	332	0	718	340	8	31.619	97.6471
+balanced	retained	haptophytes	700	129	0	571	129	0	18.4286	100.0
+balanced	retained	stramenopiles	1050	127	4	919	127	0	12.0952	100.0
+coding	additional	ALL	9300	190	3	9107	193	3	2.043	98.4456
+coding	additional	Rhodophyta	1083	15	0	1068	15	0	1.385	100.0
+coding	additional	animals	2241	72	0	2169	72	0	3.2129	100.0
+coding	additional	green_plants	2241	13	0	2228	15	2	0.5801	86.6667
+coding	additional	haptophytes	1494	8	1	1485	9	1	0.5355	88.8889
+coding	additional	stramenopiles	2241	82	2	2157	82	0	3.6591	100.0
+coding	base_upper	ALL	9300	2365	48	6887	2413	48	25.4301	98.0108
+coding	base_upper	Rhodophyta	1083	356	2	725	358	2	32.8717	99.4413
+coding	base_upper	animals	2241	700	10	1531	703	3	31.2361	99.5733
+coding	base_upper	bacteria	0	0	0	0	8	8		0.0
+coding	base_upper	fungi	0	0	0	0	1	1		0.0
+coding	base_upper	green_plants	2241	737	3	1501	763	26	32.8871	96.5924
+coding	base_upper	haptophytes	1494	289	4	1201	292	3	19.344	98.9726
+coding	base_upper	stramenopiles	2241	283	29	1929	288	5	12.6283	98.2639
+coding	broad_sensitive	ALL	9300	3685	51	5564	3736	51	39.6237	98.6349
+coding	broad_sensitive	Rhodophyta	1083	500	8	575	501	1	46.1681	99.8004
+coding	broad_sensitive	amoebozoans	0	0	0	0	2	2		0.0
+coding	broad_sensitive	animals	2241	1017	10	1214	1022	5	45.3815	99.5108
+coding	broad_sensitive	bacteria	0	0	0	0	3	3		0.0
+coding	broad_sensitive	fungi	0	0	0	0	3	3		0.0
+coding	broad_sensitive	green_plants	2241	894	2	1345	915	21	39.8929	97.7049
+coding	broad_sensitive	haptophytes	1494	420	12	1062	423	3	28.1124	99.2908
+coding	broad_sensitive	stramenopiles	2241	854	19	1368	867	13	38.108	98.5006
+coding	broad_upper	ALL	9300	2924	27	6349	2951	27	31.4409	99.0851
+coding	broad_upper	Rhodophyta	1083	410	3	670	410	0	37.8578	100.0
+coding	broad_upper	animals	2241	752	7	1482	755	3	33.5564	99.6026
+coding	broad_upper	bacteria	0	0	0	0	2	2		0.0
+coding	broad_upper	fungi	0	0	0	0	1	1		0.0
+coding	broad_upper	green_plants	2241	757	0	1484	772	15	33.7796	98.057
+coding	broad_upper	haptophytes	1494	337	6	1151	337	0	22.5569	100.0
+coding	broad_upper	stramenopiles	2241	668	11	1562	674	6	29.8081	99.1098
+coding	paired	ALL	9300	3094	37	6169	3131	37	33.2688	98.8183
+coding	paired	Rhodophyta	1083	478	6	599	479	1	44.1367	99.7912
+coding	paired	amoebozoans	0	0	0	0	2	2		0.0
+coding	paired	animals	2241	937	10	1294	939	2	41.8117	99.787
+coding	paired	bacteria	0	0	0	0	3	3		0.0
+coding	paired	fungi	0	0	0	0	3	3		0.0
+coding	paired	green_plants	2241	867	0	1374	885	18	38.6881	97.9661
+coding	paired	haptophytes	1494	361	6	1127	363	2	24.1633	99.449
+coding	paired	stramenopiles	2241	451	15	1775	457	6	20.1249	98.6871
+coding	previous	ALL	9300	2967	86	6247	3053	86	31.9032	97.1831
+coding	previous	Rhodophyta	1083	483	8	592	495	12	44.5983	97.5758
+coding	previous	amoebozoans	0	0	0	0	3	3		0.0
+coding	previous	animals	2241	880	14	1347	883	3	39.2682	99.6602
+coding	previous	bacteria	0	0	0	0	10	10		0.0
+coding	previous	fungi	0	0	0	0	4	4		0.0
+coding	previous	green_plants	2241	864	5	1372	897	33	38.5542	96.3211
+coding	previous	haptophytes	1494	362	11	1121	373	11	24.2303	97.0509
+coding	previous	stramenopiles	2241	378	48	1815	388	10	16.8675	97.4227
+coding	recovered	ALL	9300	775	17	8508	792	17	8.3333	97.8535
+coding	recovered	Rhodophyta	1083	135	4	944	136	1	12.4654	99.2647
+coding	recovered	amoebozoans	0	0	0	0	2	2		0.0
+coding	recovered	animals	2241	248	3	1990	248	0	11.0665	100.0
+coding	recovered	bacteria	0	0	0	0	1	1		0.0
+coding	recovered	fungi	0	0	0	0	2	2		0.0
+coding	recovered	green_plants	2241	137	0	2104	142	5	6.1133	96.4789
+coding	recovered	haptophytes	1494	80	4	1410	82	2	5.3548	97.561
+coding	recovered	stramenopiles	2241	175	6	2060	179	4	7.809	97.7654
+coding	retained	ALL	9300	2319	20	6961	2339	20	24.9355	99.1449
+coding	retained	Rhodophyta	1083	343	2	738	343	0	31.6713	100.0
+coding	retained	animals	2241	689	7	1545	691	2	30.7452	99.7106
+coding	retained	bacteria	0	0	0	0	2	2		0.0
+coding	retained	fungi	0	0	0	0	1	1		0.0
+coding	retained	green_plants	2241	730	0	1511	743	13	32.5747	98.2503
+coding	retained	haptophytes	1494	281	2	1211	281	0	18.8086	100.0
+coding	retained	stramenopiles	2241	276	9	1956	278	2	12.3159	99.2806
+outside	additional	ALL	700	0	0	700	0	0		
+outside	additional	Rhodophyta	0	0	0	0	0	0		
+outside	additional	outside	700	0	0	700	0	0		
+outside	base_upper	ALL	700	0	50	650	50	50		
+outside	base_upper	Rhodophyta	0	0	0	0	0	0		
+outside	base_upper	amoebozoans	0	0	0	0	1	1		
+outside	base_upper	animals	0	0	0	0	33	33		
+outside	base_upper	fungi	0	0	0	0	1	1		
+outside	base_upper	green_plants	0	0	0	0	11	11		
+outside	base_upper	haptophytes	0	0	0	0	1	1		
+outside	base_upper	outside	700	0	50	650	0	0		
+outside	base_upper	stramenopiles	0	0	0	0	3	3		
+outside	broad_sensitive	ALL	700	0	69	631	69	69		
+outside	broad_sensitive	Rhodophyta	0	0	0	0	2	2		
+outside	broad_sensitive	animals	0	0	0	0	42	42		
+outside	broad_sensitive	bacteria	0	0	0	0	1	1		
+outside	broad_sensitive	fungi	0	0	0	0	2	2		
+outside	broad_sensitive	green_plants	0	0	0	0	15	15		
+outside	broad_sensitive	haptophytes	0	0	0	0	1	1		
+outside	broad_sensitive	outside	700	0	69	631	0	0		
+outside	broad_sensitive	stramenopiles	0	0	0	0	6	6		
+outside	broad_upper	ALL	700	0	49	651	49	49		
+outside	broad_upper	Rhodophyta	0	0	0	0	0	0		
+outside	broad_upper	animals	0	0	0	0	31	31		
+outside	broad_upper	fungi	0	0	0	0	1	1		
+outside	broad_upper	green_plants	0	0	0	0	14	14		
+outside	broad_upper	outside	700	0	49	651	0	0		
+outside	broad_upper	stramenopiles	0	0	0	0	3	3		
+outside	paired	ALL	700	0	53	647	53	53		
+outside	paired	Rhodophyta	0	0	0	0	1	1		
+outside	paired	animals	0	0	0	0	35	35		
+outside	paired	bacteria	0	0	0	0	1	1		
+outside	paired	fungi	0	0	0	0	2	2		
+outside	paired	green_plants	0	0	0	0	12	12		
+outside	paired	outside	700	0	53	647	0	0		
+outside	paired	stramenopiles	0	0	0	0	2	2		
+outside	previous	ALL	700	0	63	637	63	63		
+outside	previous	Rhodophyta	0	0	0	0	1	1		
+outside	previous	amoebozoans	0	0	0	0	1	1		
+outside	previous	animals	0	0	0	0	39	39		
+outside	previous	bacteria	0	0	0	0	1	1		
+outside	previous	fungi	0	0	0	0	3	3		
+outside	previous	green_plants	0	0	0	0	13	13		
+outside	previous	haptophytes	0	0	0	0	2	2		
+outside	previous	outside	700	0	63	637	0	0		
+outside	previous	stramenopiles	0	0	0	0	3	3		
+outside	recovered	ALL	700	0	9	691	9	9		
+outside	recovered	Rhodophyta	0	0	0	0	1	1		
+outside	recovered	animals	0	0	0	0	5	5		
+outside	recovered	bacteria	0	0	0	0	1	1		
+outside	recovered	fungi	0	0	0	0	1	1		
+outside	recovered	green_plants	0	0	0	0	1	1		
+outside	recovered	outside	700	0	9	691	0	0		
+outside	retained	ALL	700	0	44	656	44	44		
+outside	retained	Rhodophyta	0	0	0	0	0	0		
+outside	retained	animals	0	0	0	0	30	30		
+outside	retained	fungi	0	0	0	0	1	1		
+outside	retained	green_plants	0	0	0	0	11	11		
+outside	retained	outside	700	0	44	656	0	0		
+outside	retained	stramenopiles	0	0	0	0	2	2		
+rare	additional	ALL	3300	79	2	3219	81	2	2.3939	97.5309
+rare	additional	Rhodophyta	33	0	0	33	0	0	0.0	
+rare	additional	animals	891	34	0	857	34	0	3.8159	100.0
+rare	additional	green_plants	891	6	0	885	7	1	0.6734	85.7143
+rare	additional	haptophytes	594	3	1	590	4	1	0.5051	75.0
+rare	additional	stramenopiles	891	36	1	854	36	0	4.0404	100.0
+rare	base_upper	ALL	3300	820	26	2454	846	26	24.8485	96.9267
+rare	base_upper	Rhodophyta	33	14	0	19	15	1	42.4242	93.3333
+rare	base_upper	animals	891	266	6	619	268	2	29.8541	99.2537
+rare	base_upper	bacteria	0	0	0	0	4	4		0.0
+rare	base_upper	fungi	0	0	0	0	1	1		0.0
+rare	base_upper	green_plants	891	306	2	583	317	11	34.3434	96.53
+rare	base_upper	haptophytes	594	114	3	477	117	3	19.1919	97.4359
+rare	base_upper	stramenopiles	891	120	15	756	124	4	13.468	96.7742
+rare	broad_sensitive	ALL	3300	1307	19	1974	1326	19	39.6061	98.5671
+rare	broad_sensitive	Rhodophyta	33	15	0	18	16	1	45.4545	93.75
+rare	broad_sensitive	animals	891	402	5	484	405	3	45.1178	99.2593
+rare	broad_sensitive	bacteria	0	0	0	0	1	1		0.0
+rare	broad_sensitive	fungi	0	0	0	0	1	1		0.0
+rare	broad_sensitive	green_plants	891	370	1	520	377	7	41.5264	98.1432
+rare	broad_sensitive	haptophytes	594	169	6	419	170	1	28.4512	99.4118
+rare	broad_sensitive	stramenopiles	891	351	7	533	356	5	39.3939	98.5955
+rare	broad_upper	ALL	3300	1026	13	2261	1039	13	31.0909	98.7488
+rare	broad_upper	Rhodophyta	33	14	0	19	14	0	42.4242	100.0
+rare	broad_upper	animals	891	287	4	600	289	2	32.211	99.308
+rare	broad_upper	bacteria	0	0	0	0	1	1		0.0
+rare	broad_upper	fungi	0	0	0	0	1	1		0.0
+rare	broad_upper	green_plants	891	317	0	574	322	5	35.578	98.4472
+rare	broad_upper	haptophytes	594	133	4	457	133	0	22.3906	100.0
+rare	broad_upper	stramenopiles	891	275	5	611	279	4	30.8642	98.5663
+rare	paired	ALL	3300	1075	16	2209	1091	16	32.5758	98.5335
+rare	paired	Rhodophyta	33	15	0	18	16	1	45.4545	93.75
+rare	paired	animals	891	367	5	519	369	2	41.1897	99.458
+rare	paired	bacteria	0	0	0	0	1	1		0.0
+rare	paired	fungi	0	0	0	0	1	1		0.0
+rare	paired	green_plants	891	356	0	535	362	6	39.9551	98.3425
+rare	paired	haptophytes	594	146	5	443	147	1	24.5791	99.3197
+rare	paired	stramenopiles	891	191	6	694	195	4	21.4366	97.9487
+rare	previous	ALL	3300	1014	36	2250	1050	36	30.7273	96.5714
+rare	previous	Rhodophyta	33	18	0	15	23	5	54.5455	78.2609
+rare	previous	amoebozoans	0	0	0	0	1	1		0.0
+rare	previous	animals	891	338	7	546	340	2	37.9349	99.4118
+rare	previous	bacteria	0	0	0	0	4	4		0.0
+rare	previous	fungi	0	0	0	0	1	1		0.0
+rare	previous	green_plants	891	353	4	534	365	12	39.6184	96.7123
+rare	previous	haptophytes	594	145	6	443	149	4	24.4108	97.3154
+rare	previous	stramenopiles	891	160	19	712	167	7	17.9574	95.8084
+rare	recovered	ALL	3300	268	5	3027	273	5	8.1212	98.1685
+rare	recovered	Rhodophyta	33	2	0	31	3	1	6.0606	66.6667
+rare	recovered	animals	891	104	1	786	104	0	11.6723	100.0
+rare	recovered	green_plants	891	52	0	839	53	1	5.8361	98.1132
+rare	recovered	haptophytes	594	34	3	557	35	1	5.7239	97.1429
+rare	recovered	stramenopiles	891	76	1	814	78	2	8.5297	97.4359
+rare	retained	ALL	3300	807	11	2482	818	11	24.4545	98.6553
+rare	retained	Rhodophyta	33	13	0	20	13	0	39.3939	100.0
+rare	retained	animals	891	263	4	624	265	2	29.5174	99.2453
+rare	retained	bacteria	0	0	0	0	1	1		0.0
+rare	retained	fungi	0	0	0	0	1	1		0.0
+rare	retained	green_plants	891	304	0	587	309	5	34.119	98.3819
+rare	retained	haptophytes	594	112	2	480	112	0	18.8552	100.0
+rare	retained	stramenopiles	891	115	5	771	117	2	12.9068	98.2906
+short	additional	ALL	4900	67	0	4833	67	0	1.3673	100.0
+short	additional	Rhodophyta	1050	8	0	1042	8	0	0.7619	100.0
+short	additional	animals	1050	19	0	1031	19	0	1.8095	100.0
+short	additional	green_plants	1050	9	0	1041	9	0	0.8571	100.0
+short	additional	haptophytes	700	1	0	699	1	0	0.1429	100.0
+short	additional	stramenopiles	1050	30	0	1020	30	0	2.8571	100.0
+short	base_upper	ALL	4900	672	16	4212	688	16	13.7143	97.6744
+short	base_upper	Rhodophyta	1050	191	3	856	193	2	18.1905	98.9637
+short	base_upper	animals	1050	152	1	897	153	1	14.4762	99.3464
+short	base_upper	bacteria	0	0	0	0	1	1		0.0
+short	base_upper	green_plants	1050	176	1	873	184	8	16.7619	95.6522
+short	base_upper	haptophytes	700	73	2	625	76	3	10.4286	96.0526
+short	base_upper	stramenopiles	1050	80	9	961	81	1	7.619	98.7654
+short	broad_sensitive	ALL	4900	1352	25	3523	1377	25	27.5918	98.1845
+short	broad_sensitive	Rhodophyta	1050	315	7	728	315	0	30.0	100.0
+short	broad_sensitive	amoebozoans	0	0	0	0	1	1		0.0
+short	broad_sensitive	animals	1050	321	3	726	325	4	30.5714	98.7692
+short	broad_sensitive	bacteria	0	0	0	0	1	1		0.0
+short	broad_sensitive	green_plants	1050	293	1	756	305	12	27.9048	96.0656
+short	broad_sensitive	haptophytes	700	154	5	541	158	4	22.0	97.4684
+short	broad_sensitive	stramenopiles	1050	269	9	772	272	3	25.619	98.8971
+short	broad_upper	ALL	4900	801	12	4087	813	12	16.3469	98.524
+short	broad_upper	Rhodophyta	1050	198	4	848	198	0	18.8571	100.0
+short	broad_upper	animals	1050	174	1	875	178	4	16.5714	97.7528
+short	broad_upper	bacteria	0	0	0	0	1	1		0.0
+short	broad_upper	green_plants	1050	177	1	872	182	5	16.8571	97.2527
+short	broad_upper	haptophytes	700	80	2	618	82	2	11.4286	97.561
+short	broad_upper	stramenopiles	1050	172	4	874	172	0	16.381	100.0
+short	paired	ALL	4900	1156	19	3725	1175	19	23.5918	98.383
+short	paired	Rhodophyta	1050	299	6	745	299	0	28.4762	100.0
+short	paired	amoebozoans	0	0	0	0	1	1		0.0
+short	paired	animals	1050	291	3	756	292	1	27.7143	99.6575
+short	paired	bacteria	0	0	0	0	1	1		0.0
+short	paired	green_plants	1050	281	0	769	291	10	26.7619	96.5636
+short	paired	haptophytes	700	142	3	555	146	4	20.2857	97.2603
+short	paired	stramenopiles	1050	143	7	900	145	2	13.619	98.6207
+short	previous	ALL	4900	1122	42	3736	1164	42	22.898	96.3918
+short	previous	Rhodophyta	1050	301	9	740	305	4	28.6667	98.6885
+short	previous	amoebozoans	0	0	0	0	1	1		0.0
+short	previous	animals	1050	274	5	771	277	3	26.0952	98.917
+short	previous	bacteria	0	0	0	0	3	3		0.0
+short	previous	fungi	0	0	0	0	1	1		0.0
+short	previous	green_plants	1050	285	3	762	302	17	27.1429	94.3709
+short	previous	haptophytes	700	145	4	551	155	10	20.7143	93.5484
+short	previous	stramenopiles	1050	117	21	912	120	3	11.1429	97.5
+short	recovered	ALL	4900	508	10	4382	518	10	10.3673	98.0695
+short	recovered	Rhodophyta	1050	115	3	932	115	0	10.9524	100.0
+short	recovered	amoebozoans	0	0	0	0	1	1		0.0
+short	recovered	animals	1050	141	2	907	141	0	13.4286	100.0
+short	recovered	green_plants	1050	114	0	936	119	5	10.8571	95.7983
+short	recovered	haptophytes	700	72	2	626	74	2	10.2857	97.2973
+short	recovered	stramenopiles	1050	66	3	981	68	2	6.2857	97.0588
+short	retained	ALL	4900	648	9	4243	657	9	13.2245	98.6301
+short	retained	Rhodophyta	1050	184	3	863	184	0	17.5238	100.0
+short	retained	animals	1050	150	1	899	151	1	14.2857	99.3377
+short	retained	bacteria	0	0	0	0	1	1		0.0
+short	retained	green_plants	1050	167	0	883	172	5	15.9048	97.093
+short	retained	haptophytes	700	70	1	629	72	2	10.0	97.2222
+short	retained	stramenopiles	1050	77	4	969	77	0	7.3333	100.0
+shuffled	additional	ALL	4900	0	0	4900	0	0		
+shuffled	additional	Rhodophyta	0	0	0	0	0	0		
+shuffled	additional	control	4900	0	0	4900	0	0		
+shuffled	base_upper	ALL	4900	0	0	4900	0	0		
+shuffled	base_upper	Rhodophyta	0	0	0	0	0	0		
+shuffled	base_upper	control	4900	0	0	4900	0	0		
+shuffled	broad_sensitive	ALL	4900	0	0	4900	0	0		
+shuffled	broad_sensitive	Rhodophyta	0	0	0	0	0	0		
+shuffled	broad_sensitive	control	4900	0	0	4900	0	0		
+shuffled	broad_upper	ALL	4900	0	0	4900	0	0		
+shuffled	broad_upper	Rhodophyta	0	0	0	0	0	0		
+shuffled	broad_upper	control	4900	0	0	4900	0	0		
+shuffled	paired	ALL	4900	0	0	4900	0	0		
+shuffled	paired	Rhodophyta	0	0	0	0	0	0		
+shuffled	paired	control	4900	0	0	4900	0	0		
+shuffled	previous	ALL	4900	0	0	4900	0	0		
+shuffled	previous	Rhodophyta	0	0	0	0	0	0		
+shuffled	previous	control	4900	0	0	4900	0	0		
+shuffled	recovered	ALL	4900	0	0	4900	0	0		
+shuffled	recovered	Rhodophyta	0	0	0	0	0	0		
+shuffled	recovered	control	4900	0	0	4900	0	0		
+shuffled	retained	ALL	4900	0	0	4900	0	0		
+shuffled	retained	Rhodophyta	0	0	0	0	0	0		
+shuffled	retained	control	4900	0	0	4900	0	0		

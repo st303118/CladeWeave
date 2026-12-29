@@ -1,0 +1,26 @@
+{
+  "adjustment": "across fitted groups by method and contrast",
+  "baseline": "48hr",
+  "inputs": {
+    "assignments": "c8637065c53bfcad5c7247dce8004d7478945c8a0880b1ef3f71b6b562cd1be3",
+    "counts": "f023c1b520316df1de51a85139ad871db180f2cefb31ef782188b7f23520f48e",
+    "driver": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+    "lengths": "df75a53b5b041c91a756bc271845b5bfcb9c9a95e50e8d87c78d5a669d7b25c8",
+    "model": "74d5b016dc1e95703a791a72f08f2a90d76ca0c8ffa6d9a9a97f09b2e752b447",
+    "rank_receipt": "b3328013ad0ad5e9d50e2f50e58890e00db7ddcdbf87db998dd6210c62c691dc",
+    "samples": "1ab14ce6ed976839b3805f6aff97447a4bd98a5cadcfbbd9bccd651fb9093959"
+  },
+  "mode": "exploratory",
+  "outputs": {
+    "de.tsv": "939d2e570d3af4cc8117ac4620aa3c64d9a4cdb436eaf85c665d7785d679abee",
+    "fit/groups.tsv": "5d60c3b9f4ca58110fb2a9c21c3d87292a764021be2a75884e5ea17f570f68c2",
+    "fit/session.txt": "7572a2a302969cc02f919ebeb723267f965e7f3e4ec8641eeb05fefa5e6767fc",
+    "fit/tests.tsv": "c0ec1afc6d3105fa2c7d994544bdba7c79fce29d7d418673e473f9c5099c372d",
+    "labels.tsv": "4103d8ff0f7147ae0a74725163c53c9c1f924f515fe0ff314234b87c8d4288cf",
+    "summary.tsv": "43b7be8df4b7ffb06cb7aedb0c0b0698dc93c3d8d2564b431c061ffe980e9035"
+  },
+  "rank": "order",
+  "scope": "relative transcript abundance within the assigned lineage, sensitive to species turnover",
+  "taxid": null,
+  "version": "0.9.0-dev"
+}

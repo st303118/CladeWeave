@@ -1,0 +1,54 @@
+{
+  "audit": "e8e1b2d6df989b1f180201d18b07cc739544ceada95542298a94b4faeee90ecf",
+  "checked_catalogs": 8,
+  "checks": {
+    "absent_false_calls": true,
+    "coding_ALL_precision": true,
+    "coding_Rhodophyta_precision": true,
+    "coding_recall": true,
+    "outside_false_calls": true,
+    "short_ALL_precision": true,
+    "short_Rhodophyta_precision": true,
+    "short_recall": true,
+    "shuffled_false_calls": true
+  },
+  "code": "14b7a5f877a1da48e88b05b610a2c5bc10641f966c1d9557e86646403ae3dea0",
+  "method": {
+    "expanded": "8aa898922da8e56122338e5385823cfc7f976b8cce26f1eeac9d53f9285accd4",
+    "files": {
+      "decisions.tsv.gz": "d8aaa486e3127c77ce6d1b2631125877c0b4ef2507318d4a9d3ec6412e7e8797",
+      "exploratory.tsv": "ca402409f0f8ef648b996fbd2b1465170b82f17856691f811764a32c49c077e7",
+      "focal.tsv": "3ca2dbe8571a087cf4702b4dceb6157196a985b14df2aca4bfe9b0bf2fe184f4",
+      "recovered.tsv.gz": "12f6c178d32c4638e34416d664b84f89457e7ea3bdd786310c1de5f8e52fb8d7"
+    },
+    "mode": "both",
+    "original": "fd39c61d1b4b176c8b7c941d155c6df5f096123fbda9d59a846e4a0d72da62cc",
+    "queries": 19800,
+    "rule_sha256": "136ee8d0454acaecb69ef6f409de1e824ee3406eac2d37047326218e3b0ae19d",
+    "target": "Rhodophyta",
+    "version": "0.5.0-dev"
+  },
+  "panel": "59cbdd0de3ab893966ff2c02eeb3aada3adf728b3a8950926943d515a7116cbc",
+  "protocol_sha256": "5f4db44fe354dd30aa8d983a50766d46a291f193b541b231660f04d40f53e10d",
+  "queries": 12951,
+  "scores": {
+    "metrics.tsv": "fa388994b548f96374ceb5cd06000eb02542134ed732d660db0091ddd052c82a",
+    "predictions.tsv": "8bd543f861339a5acf34e5cfbad1e48390cfd42df2ab59e1d6f88271c1cb3bd7",
+    "species.tsv": "93ad53a3d87b664a41a9eb95184c9b6d12e1c123b867d7ff4477754692935cad",
+    "transitions.tsv": "ef657a0a79c4bcc2fa365067094a0e118178720812787d08a903b7adcb68c5e9"
+  },
+  "species": [
+    2771,
+    2876,
+    6082,
+    35135,
+    69332,
+    113505,
+    145522,
+    172961,
+    574566,
+    595528,
+    905079
+  ],
+  "split": "confirmation"
+}

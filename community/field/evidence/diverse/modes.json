@@ -1,0 +1,92 @@
+{
+  "base_exploratory": {
+    "checked": 13979,
+    "lineages": {
+      "Rhodophyta": 3,
+      "alveolates": 32,
+      "animals": 657,
+      "bacteria": 41,
+      "fungi": 4,
+      "green_plants": 77,
+      "haptophytes": 151,
+      "stramenopiles": 199,
+      "unresolved": 12815
+    },
+    "run": "1503041b023f7a6fab564bbc99176ab3d4d4663d728a277d0c013fa0811acef0"
+  },
+  "base_green_plants": {
+    "checked": 13979,
+    "lineages": {
+      "Rhodophyta": 3,
+      "alveolates": 32,
+      "animals": 657,
+      "bacteria": 41,
+      "fungi": 4,
+      "green_plants": 77,
+      "haptophytes": 151,
+      "stramenopiles": 199,
+      "unresolved": 12815
+    },
+    "run": "1503041b023f7a6fab564bbc99176ab3d4d4663d728a277d0c013fa0811acef0"
+  },
+  "base_stramenopiles": {
+    "checked": 13979,
+    "lineages": {
+      "Rhodophyta": 3,
+      "alveolates": 32,
+      "animals": 657,
+      "bacteria": 41,
+      "fungi": 4,
+      "green_plants": 77,
+      "haptophytes": 151,
+      "stramenopiles": 199,
+      "unresolved": 12815
+    },
+    "run": "1503041b023f7a6fab564bbc99176ab3d4d4663d728a277d0c013fa0811acef0"
+  },
+  "broad_exploratory": {
+    "checked": 13979,
+    "lineages": {
+      "Rhodophyta": 3,
+      "alveolates": 32,
+      "animals": 653,
+      "bacteria": 40,
+      "fungi": 4,
+      "green_plants": 72,
+      "haptophytes": 143,
+      "stramenopiles": 197,
+      "unresolved": 12835
+    },
+    "run": "84baad6e25c1557133bfbcdc08dd64f34e96c8c674df3c47766a73750837d647"
+  },
+  "broad_green_plants": {
+    "checked": 13979,
+    "lineages": {
+      "Rhodophyta": 3,
+      "alveolates": 32,
+      "animals": 653,
+      "bacteria": 40,
+      "fungi": 4,
+      "green_plants": 72,
+      "haptophytes": 143,
+      "stramenopiles": 197,
+      "unresolved": 12835
+    },
+    "run": "84baad6e25c1557133bfbcdc08dd64f34e96c8c674df3c47766a73750837d647"
+  },
+  "broad_stramenopiles": {
+    "checked": 13979,
+    "lineages": {
+      "Rhodophyta": 3,
+      "alveolates": 32,
+      "animals": 653,
+      "bacteria": 40,
+      "fungi": 4,
+      "green_plants": 72,
+      "haptophytes": 143,
+      "stramenopiles": 197,
+      "unresolved": 12835
+    },
+    "run": "84baad6e25c1557133bfbcdc08dd64f34e96c8c674df3c47766a73750837d647"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "comparisons": {
+    "diatom_exploratory": {
+      "groups": "1ed096bafaf61e7ee8ea852e3ffb3ffe3c33504e46eefcbdb581b27c2590b411",
+      "identical_sha256": "bc32f69e6e1409c94c28c2ec0cf6f43ff65c65cdba677987d988a05896159c6d",
+      "rows": 126,
+      "versions": {
+        "DESeq2": "1.50.2",
+        "R": "4.5.3",
+        "edgeR": "4.10.7",
+        "statmod": "1.5.2"
+      }
+    },
+    "diatom_focal": {
+      "groups": "9f8cecffe13a10576c10527c66b4dbdd53603edbe2f1ae0ec8a3e39d0a502cb7",
+      "identical_sha256": "bc32f69e6e1409c94c28c2ec0cf6f43ff65c65cdba677987d988a05896159c6d",
+      "rows": 126,
+      "versions": {
+        "DESeq2": "1.50.2",
+        "R": "4.5.3",
+        "edgeR": "4.10.7",
+        "statmod": "1.5.2"
+      }
+    },
+    "plant_exploratory": {
+      "groups": "588531bccff301bff804facbfdbdf1439aec5077e0728fc69e2662b077862ba4",
+      "identical_sha256": "9fa945cc96aafe8f7e90ce5f7e44c27f5cf0eeac09bfda2ef0dfd27b6bfeb888",
+      "rows": 142,
+      "versions": {
+        "DESeq2": "1.50.2",
+        "R": "4.5.3",
+        "edgeR": "4.10.7",
+        "statmod": "1.5.2"
+      }
+    },
+    "plant_focal": {
+      "groups": "48c458d385150ed595dfbbecbb0d771c22a8aea4924f3c33031421b87ce8a5e5",
+      "identical_sha256": "9fa945cc96aafe8f7e90ce5f7e44c27f5cf0eeac09bfda2ef0dfd27b6bfeb888",
+      "rows": 142,
+      "versions": {
+        "DESeq2": "1.50.2",
+        "R": "4.5.3",
+        "edgeR": "4.10.7",
+        "statmod": "1.5.2"
+      }
+    }
+  },
+  "inputs": "Archived fragment estimates and effective lengths",
+  "refit": "d38f3e0c75c19701d19e65614a704fe33cd3cc08cea328ff364e5963ea0cc609"
+}

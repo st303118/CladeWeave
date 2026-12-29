@@ -1,0 +1,7 @@
+{
+  "version":"0.7.0-dev",
+  "queries":{"represented":2400,"absent":2400,"chimeras":80,"per_species_intact":160,"per_species_partial":80,"withdraw":"267566"},
+  "rule":"Require a default lineage and a passing original species candidate, at least 300 nt, identity >=0.998, coverage >=0.95, at least four non-overlapping exclusive 31-mers with support in each third and no exclusive rival window. Use the full independent panel in both orientations. No truth inputs. Fail closed on ambiguity.",
+  "decision":{"min_precision_each":0.99,"min_recall_each":0.50,"max_absent_species_calls":0,"max_chimera_species_calls":0,"max_withdrawn_species_calls":0,"min_features_for_fit":20,"bh":0.05,"automatic_species_de":false},
+  "de":"Three trials of 18 independent libraries. Six per condition. Shift versus baseline changes only unrepresented species. Response versus baseline retains that shift and changes 20 percent of represented loci by log2 +/-1 or +/-2. Score per species and trial, with withdrawal as a paired reassignment test. Report failures and untested groups. This is a stress test, not a calibration guarantee."
+}

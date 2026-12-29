@@ -1,0 +1,14 @@
+assembly	taxid	organism	sample	class	order	url	role	group
+GCA_905231925.1	2951	Symbiodinium microadriaticum	SAMEA6358980	2864	89954	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/905/231/925/GCA_905231925.1_Smic_04-503SCI.03/	add	decoy
+GCA_905231905.1	2952	Symbiodinium pilosum	SAMEA6359027	2864	89954	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/905/231/905/GCA_905231905.1_Spil_CCMP2461/	holdout	decoy
+GCA_051942585.1	2961	Amphidinium carterae	SAMN47843969	2864	2922898	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/051/942/585/GCA_051942585.1_ASM5194258v1/	add	decoy
+GCA_905237085.1	89957	Polarella glacialis	SAMEA5987284	2864	89954	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/905/237/085/GCA_905237085.1_Pgla_CCMP1383/	add	decoy
+GCA_022925895.1	210448	Fragilaria crotonensis	SAMN25978007	33853	33855	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/925/895/GCA_022925895.1_ASM2292589v1/	add	decoy
+GCA_055048815.1	240364	Chaetoceros neogracilis	SAMD00914584	33836	265576	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/055/048/815/GCA_055048815.1_Chaetoceros_neogracilis_v2.0/	add	decoy
+GCA_905221605.1	878477	Symbiodinium natans	SAMEA7230740	2864	89954	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/905/221/605/GCA_905221605.1_Snat_CCMP2548/	holdout	decoy
+GCA_963969995.1	1381693	Durusdinium trenchii	SAMEA114375258	2864	89954	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/963/969/995/GCA_963969995.1_Durusdinium_trenchii_SCF082/	add	decoy
+GCA_963575745.1	2364126	Prorocentrum cordatum	SAMEA110403392	2864	2942	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/963/575/745/GCA_963575745.1_Prorocentrum_cordatum_CCMP1329/	add	decoy
+GCA_947184155.2	2562237	Cladocopium goreaui	SAMEA110465760	2864	89954	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/947/184/155/GCA_947184155.2_Cgoreaui_SCF055-01_v2.1/	holdout	decoy
+GCA_963377065.1	2562239	Effrenium voratum	SAMEA112879411	2864	89954	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/963/377/065/GCA_963377065.1_EvCCMP421/	holdout	decoy
+GCF_013753865.1	45264	Acropora millepora	SAMN14973899	6101	6125	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/753/865/GCF_013753865.1_Amil_v2.1/	add	decoy
+GCA_003704095.1	46731	Pocillopora damicornis	SAMN09007954	6101	6125	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/704/095/GCA_003704095.1_ASM370409v1/	add	decoy

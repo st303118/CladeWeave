@@ -1,0 +1,46 @@
+id	rank	organism	truth	assigned	represented	reason
+le6f19c5d1528de5c0d91f501	genus	Chlamydomonas incerta	3052	3066	1	protein
+l4370a16325466e2eae4e89bd	genus	Macrocystis pyrifera	35121	2879	0	protein
+lc6a773c0c7fcab0e58c6b8e1	family	Saccharina latissima	33636	2878	0	protein
+l8aebc7c20ef0fe29a882c792	family	Saccharina latissima	33636	2878	0	protein
+l430d81208af09eb712525130	family	Chlamydomonas incerta	3051	3065	1	protein
+l8554c875e6ea3d4570113889	family	Saccharina latissima	33636	2878	0	protein
+lc5ea15af2259172e61919809	family	Macrocystis pyrifera	33636	2878	0	protein
+l140cf631e0a96769b9671719	family	Saccharina latissima	33636	2878	0	protein
+l2022865254556c68bcb59f4a	family	Macrocystis pyrifera	33636	2878	0	protein
+led1ac775ae93bbc5b2aebf9e	family	Ectocarpus crouaniorum	2878	2874	1	protein
+l33a3f2cf94eb5c736b098aa2	family	Saccharina latissima	33636	2878	0	protein
+l8c3e91e3562a4749c9bb1185	family	Saccharina latissima	33636	2878	0	protein
+lf554d1a17e92dce211332e32	family	Saccharina latissima	33636	2878	0	protein
+l9975bb868845019c5e37907d	family	Macrocystis pyrifera	33636	2878	0	protein
+ldc3aaf76315bff8ff7e0113b	family	Volvox carteri f. nagariensis	3065	3051	1	protein
+le6f19c5d1528de5c0d91f501	family	Chlamydomonas incerta	3051	3065	1	protein
+l51e448d8f897cfd15e3707cb	family	Saccharina latissima	33636	2878	0	protein
+l29f042cd3391050a4f34f08e	family	Macrocystis pyrifera	33636	2878	0	protein
+l06a4a0f080e41f50e60c3640	family	Skeletonema marinoi	33848	1365474	1	protein
+l0fbafc40a0c633cbd32415a8	family	Gonium pectorale	3065	3051	1	both
+l30c706e8fac2f3a01ad6a05a	family	Volvox carteri f. nagariensis	3065	3051	1	protein
+le089a4fab9eeb1bac7e9b39c	family	Saccharina latissima	33636	2874	0	protein
+ledf8a29371d3431e97a9fc65	family	Macrocystis pyrifera	33636	2878	0	protein
+ldf0374f2189d5ee644a7635e	family	Saccharina latissima	33636	2878	0	protein
+ld15de2289c92bc86634722d4	family	Macrocystis pyrifera	33636	2878	0	protein
+l3a11c9a9a19acb53c41875da	family	Saccharina latissima	33636	2878	0	protein
+l55a38f2a740049681039f282	family	Saccharina latissima	33636	2878	0	protein
+l0a78575b0a7d245e934de461	family	Volvox carteri f. nagariensis	3065	3051	1	both
+l0674d000e3804b600217b755	family	Macrocystis pyrifera	33636	2878	0	protein
+l9d62fd4f21ad86519f97773f	family	Macrocystis pyrifera	33636	2878	0	protein
+l906590f1bb12c41c42a34e48	family	Saccharina latissima	33636	2878	0	protein
+l2fe05fecb1848f5b2e8470db	family	Saccharina latissima	33636	2878	0	protein
+ld424eeafdae832ec80dfc3d3	family	Macrocystis pyrifera	33636	2878	0	protein
+l3fe9e84102f613f5ad93e958	family	Saccharina latissima	33636	2878	0	protein
+l6d83cf2a6be768099a502c2d	family	Macrocystis pyrifera	33636	2878	0	protein
+lbd34cd428e129796ac6a02cc	family	Macrocystis pyrifera	33636	2878	0	protein
+l4f390faa31e4f506b42b86c0	family	Macrocystis pyrifera	33636	2878	0	protein
+l7452962a1e2fe0965030bca0	family	Saccharina latissima	33636	2878	0	protein
+l14a57a81c9d0f3d8f4c40388	family	Macrocystis pyrifera	33636	2878	0	protein
+lb8a194e267c267df42ee475c	family	Saccharina latissima	33636	2878	0	protein
+l4370a16325466e2eae4e89bd	family	Macrocystis pyrifera	33636	2878	0	both
+l3787b59924b3150e5d0c6e25	family	Macrocystis pyrifera	33636	2878	0	protein
+l6a004a8dd794dba7c297b704	family	Macrocystis pyrifera	33636	2878	0	protein
+lecb6bd176a8ad95a1dfdfa53	family	Saccharina latissima	33636	2878	0	protein
+l8e88a04a36bdbe9ca952aa19	family	Macrocystis pyrifera	33636	2878	0	protein

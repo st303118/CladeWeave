@@ -1,0 +1,61 @@
+{
+  "kept": {
+    "alga": 4011,
+    "holdout": 1600,
+    "host": 18302
+  },
+  "outputs": {
+    "counts.tsv": "f023c1b520316df1de51a85139ad871db180f2cefb31ef782188b7f23520f48e",
+    "labels.tsv": "dbd643777d299155c292c1acbe0c9764d8baa04c2b473b0f709cf10942464b6d",
+    "query0.fa": "e595a95a16e94865223d103c66f9a2099ed1a3dcae9b5722729a2edeb7452837",
+    "query1.fa": "fdb47e6bce0ca6516c645174df97d19e3bfafb0991e767b6b8513791226a830f",
+    "query2.fa": "508f4f14f78be3e2e6c0d8caf74f1dc72f8e271714c5e31a7f08d14d07d1fe67",
+    "query3.fa": "15e69e298e863162eec8b535ede0e25d49ec2e3bd85a97540e05afbce0d56ff6",
+    "query4.fa": "acbe63ae893d9ff4fe1471f51e6b5d185ac582839df1506377cf617db5514368",
+    "query5.fa": "ebb2701825c535e8226760c9e9aaeca50de48288c1e876cc73bc63a1ccece018",
+    "samples.tsv": "1ab14ce6ed976839b3805f6aff97447a4bd98a5cadcfbbd9bccd651fb9093959"
+  },
+  "parts": [
+    {
+      "bases": 13733932,
+      "records": 7756,
+      "sha256": "e595a95a16e94865223d103c66f9a2099ed1a3dcae9b5722729a2edeb7452837",
+      "shard": 0
+    },
+    {
+      "bases": 13733781,
+      "records": 7755,
+      "sha256": "fdb47e6bce0ca6516c645174df97d19e3bfafb0991e767b6b8513791226a830f",
+      "shard": 1
+    },
+    {
+      "bases": 13733929,
+      "records": 7756,
+      "sha256": "508f4f14f78be3e2e6c0d8caf74f1dc72f8e271714c5e31a7f08d14d07d1fe67",
+      "shard": 2
+    },
+    {
+      "bases": 13733931,
+      "records": 7757,
+      "sha256": "15e69e298e863162eec8b535ede0e25d49ec2e3bd85a97540e05afbce0d56ff6",
+      "shard": 3
+    },
+    {
+      "bases": 13733930,
+      "records": 7757,
+      "sha256": "acbe63ae893d9ff4fe1471f51e6b5d185ac582839df1506377cf617db5514368",
+      "shard": 4
+    },
+    {
+      "bases": 13733782,
+      "records": 7756,
+      "sha256": "ebb2701825c535e8226760c9e9aaeca50de48288c1e876cc73bc63a1ccece018",
+      "shard": 5
+    }
+  ],
+  "queries": 46537,
+  "raw": {
+    "alga": 119820,
+    "host": 25393
+  }
+}

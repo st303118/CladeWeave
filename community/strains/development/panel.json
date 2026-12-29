@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "faa_base": 1160708,
+    "faa_broad": 1288006,
+    "faa_overlap": 269,
+    "faa_taxon": 33961,
+    "fna_base": 452398,
+    "fna_broad": 579953,
+    "fna_taxon": 13304
+  },
+  "excluded": [
+    2843,
+    2880,
+    3702,
+    41457,
+    43935,
+    44689,
+    59689,
+    81970,
+    142830,
+    145522,
+    216823,
+    267566,
+    267567,
+    267982,
+    267983,
+    347883,
+    361072,
+    690460,
+    1535357,
+    3454433
+  ],
+  "original": "4aeabf120865f682b278a1b613ab00a38932948a815eeca44cddcef329059c7a",
+  "outputs": {
+    "base.faa": "79a1db1a3ddb9cc425c20eef7eacc6cee7cc197f79bc5f647b1490b79b305745",
+    "base.fna": "dcaf006b06c6ffa8094aacbd9b42928b70f40302352ae80227b94cc96a2b19ed",
+    "broad.faa": "325f555015a93d11bbc95601f23b7229e94df398fa7e313ce7cd1d8f31548a00",
+    "broad.fna": "d00c5f54b9b8721ec18eb2b951fd101a1313c6560ef8b38f861fbef20e4099c3"
+  },
+  "queries": {
+    "mask.tsv": "1717cf3cac322b0c22ab4c78cd3603b8135c27aebaaf88b1ab5696b71b3f8591",
+    "pool.fa": "a3dac3384f87c03b4a4c08ea1a612bcd6bc13d0b41104c0f1fe1dd72a75a7ea4",
+    "query.fa": "84a4f844a3bdc8faa39a76e19f151ca1e669f02a9fee28911b2f086b5fff1080",
+    "truth.tsv": "bb4109be6ea9044ce805499db0c36a788a58b74af2dc92f28ab2e5c281a306bb"
+  },
+  "retained_congeners": {
+    "faa_2879": 2,
+    "faa_5782": 18
+  }
+}

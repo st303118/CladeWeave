@@ -1,0 +1,5 @@
+rule	correct	wrong	absent_calls	chimera_calls	present_queries	precision	recall	pass_all
+first	208	68	68	0	2400	0.753623	0.086667	False
+second	192	55	55	0	2400	0.777328	0.08	False
+union	282	83	83	0	2400	0.772603	0.1175	False
+screened	281	88	88	0	2400	0.761518	0.117083	False

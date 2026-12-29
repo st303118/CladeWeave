@@ -1,0 +1,51 @@
+{
+  "channels": {
+    "coding": 9,
+    "primary": 2030,
+    "recovery_only": 8,
+    "unresolved": 493
+  },
+  "fasta": "a839703cd3e3f3b4e41873ffe9e1bff994d4a7f14e2055966e8ecfdb8162b569",
+  "output": "510d418cd5bd3cd9aaca6e0cfa9e055f6e01a5fd619af5e24b59f014d146d1b0",
+  "profile": "dc116b9fa218c59a1aebfcbe428271cccf90b197f3e72a4d8cf733bb8f1256b7",
+  "queries": 2540,
+  "ranks": {
+    "class": {
+      "1236": 2,
+      "28211": 1,
+      "2870": 2,
+      "33836": 5,
+      "33849": 1461,
+      "unassigned": 1069
+    },
+    "family": {
+      "38749": 1389,
+      "unassigned": 1151
+    },
+    "genus": {
+      "2849": 1346,
+      "unassigned": 1194
+    },
+    "order": {
+      "204455": 1,
+      "2886": 2,
+      "33847": 1,
+      "33851": 4,
+      "38748": 1408,
+      "72274": 1,
+      "unassigned": 1123
+    },
+    "phylum": {
+      "1224": 3,
+      "2836": 1762,
+      "unassigned": 775
+    }
+  },
+  "source": "4678b46c11c13882bd26f8e6ce0886671b8e27a50105fff77cbc3e18191dce26",
+  "taxonomy": {
+    "groups": "e4fc1850e298cca17b635a1b658c9099ab582336bd9eb152357b390b103b393a",
+    "merged": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+    "nodes": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+  },
+  "version": "0.9.0-dev"
+}

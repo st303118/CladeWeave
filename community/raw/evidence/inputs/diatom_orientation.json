@@ -1,0 +1,78 @@
+{
+  "reference": "89a4d999f9796e3445371e3689019c07c77abbb8ecefeb175caddcde8b00b9ef",
+  "unit": "independent CDS pair",
+  "data": [
+    {
+      "sample": "SRR16464594",
+      "sampled": 18000,
+      "FR": 248,
+      "RF": 5561,
+      "direction": "RF",
+      "r1_sha256": "e7882e2c584b68a9ae03a397812768ccc0408e74aff62bf933f35c7e94aac74c",
+      "r2_sha256": "cf873645bc5af402fae19866c7b871a69e9095ef5bdc9843c20d5ee2921e585d"
+    },
+    {
+      "sample": "SRR16464596",
+      "sampled": 18000,
+      "FR": 257,
+      "RF": 5603,
+      "direction": "RF",
+      "r1_sha256": "e1465d877c4f047341095155698dae6b6a184ee7af9d68e1f648b03ee41f105e",
+      "r2_sha256": "6411e933fe981036cf4d798d5f1e5250b3e50611cf56d649998111e9616aefa0"
+    },
+    {
+      "sample": "SRR16464598",
+      "sampled": 18000,
+      "FR": 286,
+      "RF": 5423,
+      "direction": "RF",
+      "r1_sha256": "f6399ed7f8c18820edb061ef2ad8401eddcfd0614c40dfd2adf89e56db906a67",
+      "r2_sha256": "e61fe4fce54c9a46cdcc870c3aa91c077fca878801bbb67f2241382b2bdac9d8"
+    },
+    {
+      "sample": "SRR16464600",
+      "sampled": 18000,
+      "FR": 218,
+      "RF": 5375,
+      "direction": "RF",
+      "r1_sha256": "fb6262415f83dc186f12bd3ff407ecc6ab530776c784082f792963247b30e960",
+      "r2_sha256": "00777930f286a593fdd230eb163df0f70f8266bc466dd2b19366a598f425a1aa"
+    },
+    {
+      "sample": "SRR16464602",
+      "sampled": 18000,
+      "FR": 235,
+      "RF": 5787,
+      "direction": "RF",
+      "r1_sha256": "b271cdbee4a54097679b290223f5b60c6163acb7cc0f02fe8d7cdd35e9f0e5b6",
+      "r2_sha256": "cd5e4dd0e1a5aaa7c4af8a5a95729fc824d9474cc6e8453417b408ac5204a948"
+    },
+    {
+      "sample": "SRR16464604",
+      "sampled": 18000,
+      "FR": 232,
+      "RF": 6109,
+      "direction": "RF",
+      "r1_sha256": "1a691229e66d4b2285ba39e4b169b3e13199df5d2ebc95769e1d41df639adc35",
+      "r2_sha256": "9d3b144cdbc633b3dbc155936a2d921a8b7d6f68facbb93800b2fa2c7672c86b"
+    },
+    {
+      "sample": "SRR16464606",
+      "sampled": 18000,
+      "FR": 209,
+      "RF": 5990,
+      "direction": "RF",
+      "r1_sha256": "1c9c2dc1c63d7f594e18096feaffadca6408a03f1a829a855437c6735dcc848d",
+      "r2_sha256": "55b2f0a70fe7b9684b350505b5e164ae78be5f940c1d716d658632e687b74cd2"
+    },
+    {
+      "sample": "SRR16464608",
+      "sampled": 18000,
+      "FR": 180,
+      "RF": 6045,
+      "direction": "RF",
+      "r1_sha256": "46be6cd8138f8b94f9051afccf84cafea5bedfae3931bdb53397f44d9632e972",
+      "r2_sha256": "a62229414d12f455e38303f573e1237dae4e0930963ebb387e9b54d19de95d56"
+    }
+  ]
+}

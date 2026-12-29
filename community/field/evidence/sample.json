@@ -1,0 +1,45 @@
+{
+  "available": {
+    "100DCM1GGMM14": 1196,
+    "100DCM1GGZZ14": 5068,
+    "100DCM1MMQQ14": 7344,
+    "100MES1GGKK14": 224,
+    "100MES2KKZZ14": 344,
+    "100SUR1GGMM14": 2423,
+    "100SUR1GGZZ14": 15878,
+    "100SUR1MMQQ14": 19855,
+    "102DCM1GGMM14": 1536
+  },
+  "downloads": {
+    "fna.part": [
+      33554432,
+      "39ba4a2471cc0492d99cf54b8add2fb5cc70f7612afb40ff513fe1dbc3310533"
+    ],
+    "meta2.part": [
+      176160768,
+      "ead624ad1fa11187424bae2223ab30d3961ec8057979a3fa58b05a02d2c5fc80"
+    ],
+    "meta3.part": [
+      335544320,
+      "18f78d6df3c37404afa2d117222e945d230e0b7d02a610e2cef06007d557a690"
+    ],
+    "metaT.occurrences.part": [
+      25165824,
+      "658d646b18b67231edb0c80a50655ad733150e5c2e5d0dabd267fc179abac57b"
+    ],
+    "taxonomy.tsv.part": [
+      4194304,
+      "fb1c228533b71ad1be2aebc5e9ce1f6f524d1a1771a0ba5e04c98cdee8a95c46"
+    ]
+  },
+  "products": {
+    "labels.tsv": "2d7212db9b6792f7e50687c64d2fae1bb83d74fefea1f0fe5bc5493e45af4694",
+    "libraries.tsv": "af3160ca6984762f26b67ea118620d4ae036441bb920fbab9f29b0d97cd25c7b",
+    "query.fa": "7b96e40ae67d2f96fac63ebb298e6890668f7e6011daee7519af0819028274da"
+  },
+  "taxonomy": {
+    "merged.dmp": "0932442b19b3d7595abd6c70667432cea613bef367d1590d8af7a17a093fdc26",
+    "nodes.dmp": "d783047c225815e24faec938e7fab4208d02f08199fa83d51b5a703d1e0c1304"
+  },
+  "unique": 13979
+}

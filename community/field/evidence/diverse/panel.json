@@ -1,0 +1,71 @@
+{
+  "additions": {
+    "faa_172961": 10837,
+    "faa_216823": 12523,
+    "faa_2788": 12787,
+    "faa_3076": 9933,
+    "faa_595528": 9677,
+    "faa_6082": 37457,
+    "faa_6669": 26975,
+    "faa_905079": 19638,
+    "fna_172961": 10839,
+    "fna_216823": 12539,
+    "fna_2788": 12787,
+    "fna_3076": 9939,
+    "fna_595528": 9677,
+    "fna_6082": 37613,
+    "fna_6669": 27062,
+    "fna_905079": 19638
+  },
+  "counts": {
+    "faa_base": 1237487,
+    "faa_broad": 1377314,
+    "faa_overlap": 367,
+    "faa_taxon": 45074,
+    "fna_base": 487181,
+    "fna_broad": 627275,
+    "fna_overlap": 1,
+    "fna_taxon": 16224
+  },
+  "excluded": [
+    2843,
+    2880,
+    6087,
+    41457,
+    51695,
+    72019,
+    120202,
+    136180,
+    267566,
+    267567,
+    690460,
+    946362,
+    1965095,
+    2026947,
+    2572395,
+    2649997,
+    3028027
+  ],
+  "inputs": {
+    "GCA_000151315.2": "43012705cc88100ae3178434ee7038ac13d5ce958491d328a70d3fd4b0b9643d",
+    "GCA_000315625.1": "c302cb01a5a7ef57787f078644adc2ac3b2c037b89d1227f3278822746d2165f",
+    "GCA_002245835.2": "2e391866ed5a20a463891bc6347163c84f78ca849eee44ba73d988b48f33a58a",
+    "GCA_009829735.1": "51b26eaa799d6c43117b8e5f63d29f2ad32498bd12456f2721816e12f3c5bddf",
+    "GCA_022539475.1": "c98b3a715feb5f019d335085b544a2fa23e70560f02f71eca8a760ac0bddeb26",
+    "GCA_059731335.1": "c0fb45a044e686f2812962e19ffac81bcf974256731fddb2e052709490cbdbad",
+    "GCF_021134715.1": "d7ec75be13ae95057b835bbf81db974883c95705694664ccfff562f34bb44c01",
+    "GCF_058129835.1": "eef0fb243ee547fa02ebb0c9eb4e106cb5cd01bcee7d291a2bf301adc0f28767"
+  },
+  "original": "efa1066780a8bd8d1889fe3649086823ba9b28466812231d8cb339dfcd7a48d2",
+  "outputs": {
+    "base.faa": "0f3a5f6ed6d054dfafbcad1e496d849c6d2af231fd43095df18e209fc4bf1779",
+    "base.fna": "4e4781aaed319bf2c017b62f51411c7c3bf46a5ce036dbdaa68f97d8deb28f1e",
+    "broad.faa": "54c289fc4fc54a658eb0ff2d5babd1b792da1045314a287490976c25d7d7d81f",
+    "broad.fna": "936519655de37d78ed69eb19ec0047d2757b2c14f3370babc1840943d9b14295"
+  },
+  "queries": {
+    "mask.tsv": "35a703c4d148f6fa5f80845007d878d8b03b1b89f3e9326a9fea11f6d5818fa7",
+    "query.fa": "31631613e72b7504aa42192b60345171525b5f15297f789343fc4970990a8ec2",
+    "truth.tsv": "33e39dd7e35e8030bb80d663e437b4bd909722756d3102071d398a44dc35ad1a"
+  }
+}
