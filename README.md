@@ -8,6 +8,15 @@ CladeWeave compares transcripts with protein and nucleotide references, keeps tr
 
 [Install](#install-on-linux-or-macos) · [Try the demo](#first-run) · [Prepare your files](#prepare-your-project) · [Run your data](#choose-a-starting-point) · [Read the results](#read-the-results)
 
+## Workflow and example output
+
+[![CladeWeave workflow from paired reads or a transcriptome to focal and exploratory analyses, with results from a simulated two-lineage mixture](CladeWeave-workflow.png)](CladeWeave-workflow.pdf)
+
+[Download the one-page PDF](CladeWeave-workflow.pdf) · [Run the demo](#first-run) · [Check the results](VALIDATION.md#results-on-apple-silicon-and-linux-x86_64)
+
+<details>
+<summary>Detailed flowchart of inputs and analysis steps</summary>
+
 ```mermaid
 flowchart TD
     A[Paired FASTQ] --> B[fastp QC and trimming]
@@ -29,6 +38,8 @@ flowchart TD
     J --> O
     N --> O
 ```
+
+</details>
 
 A FASTA alone is enough for classification. For expression tests, supply independent samples and either their paired reads or their Salmon estimates. You edit your sample sheet and command options. The standard workflows require no changes to Python, R or shell scripts.
 
